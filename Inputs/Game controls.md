@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Game controls**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Game controls**
 
 # Game controls
 
@@ -30,7 +30,7 @@ For iOS and iPadOS games, supporting touch interaction means that you can provid
 
 **Make sure controls are large enough.** Make sure frequently used controls are a minimum size of 44x44 pt, and less important controls, such as menus, are a minimum size of 28x28 pt to accommodate people’s fingers.
 
-**Always include visible and tactile press states.** A virtual control feels unresponsive without a visual and physical press state. Help players understand when they successfully interact with a button by adding a visual press state effect, such as a glow, that they can see even when their finger is covering the control. Combine this press state with sound and haptics to enhance the feeling of feedback. For guidance, see [Playing haptics](../Patterns/Playing%20haptics.md).
+**Always include visible and tactile press states.** A virtual control feels unresponsive without a visual and physical press state. Help players understand when they successfully interact with a button by adding a visual press state effect, such as a glow, that they can see even when their finger is covering the control. Combine this press state with sound and haptics to enhance the feeling of feedback. For guidance, see [Playing haptics](Playing-haptics).
 
 ![A right hand holding an iPhone in landscape orientation. The thumb is pressing down on a virtual button, and the button indicates its press state by increasing its opacity and showing a glow effect around it.](https://developer.apple.com/tutorials/images/com.apple.HIG/game-controls-press-state@2x.png)
 
@@ -79,7 +79,7 @@ For iOS and iPadOS games, supporting touch interaction means that you can provid
 
 **Support multiple connected controllers.** If there are multiple controllers connected, use labels and glyphs that match the one that the player is actively using. If your game supports multiplayer, use the appropriate labels and symbols when referring to a specific player’s controller. If you need to refer to buttons on multiple controllers, consider listing them together.
 
-**Prefer using symbols, not text, to refer to game controller elements.** The Game Controller framework makes [SF Symbols](../Foundations/SF%20Symbols.md) available for most elements, including the buttons on various brands of game controllers. Using symbols instead of text descriptions can be especially helpful for players who aren’t experienced with controllers because it doesn’t require them to hunt for a specific button label during gameplay.
+**Prefer using symbols, not text, to refer to game controller elements.** The Game Controller framework makes [SF Symbols](SF-Symbols) available for most elements, including the buttons on various brands of game controllers. Using symbols instead of text descriptions can be especially helpful for players who aren’t experienced with controllers because it doesn’t require them to hunt for a specific button label during gameplay.
 
 ![A screenshot of the SF Symbols app showing symbols in the Gaming category.](https://developer.apple.com/tutorials/images/com.apple.HIG/game-controls-sf-symbols-gaming-category@2x.png)
 
@@ -107,13 +107,13 @@ Keyboard players appreciate using keyboard bindings to speed up their interactio
 
 #### Related
 
-[Designing for games](../Getting%20started/Designing%20for%20games.md)
+[Designing for games](Designing-for-games)
 
-[Gestures](Gestures.md)
+[Gestures](Gestures)
 
-[Keyboards](Keyboards.md)
+[Keyboards](Keyboards)
 
-[Playing haptics](../Patterns/Playing%20haptics.md)
+[Playing haptics](Playing-haptics)
 
 #### Developer documentation
 

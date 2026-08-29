@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **SF Symbols**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **SF Symbols**
 
 # SF Symbols
 
@@ -205,7 +205,7 @@ The arrangement of layers within a symbol determines how variable color behaves 
 
 **Use symbol animations to communicate information more efficiently.** Animations provide visual feedback, reinforcing that something happened in your interface. You can use animations to present complex information in a simple way and without taking up a lot of visual space.
 
-**Consider your app’s tone when adding animations.** When animating a symbol, think about what the animation can convey and how that might align with your brand identity and your app’s overall style and tone. For guidance, see [Branding](Branding.md).
+**Consider your app’s tone when adding animations.** When animating a symbol, think about what the animation can convey and how that might align with your brand identity and your app’s overall style and tone. For guidance, see [Branding](Branding).
 
 ## Custom symbols
 
@@ -224,7 +224,7 @@ Using a process called *annotating*, you can assign a specific color — or a sp
 - Inclusive
 - Directly related to the action or content it represents
 
-For guidance, see [Icons](Icons.md).
+For guidance, see [Icons](Icons).
 
 **Assign negative side margins to your custom symbol if necessary.** SF Symbols supports negative side margins to aid optical horizontal alignment when a symbol contains a badge or other elements that increase its width. For example, negative side margins can help you horizontally align a stack of folder symbols, some of which include a badge. The name of each margin includes the relevant configuration  — such as “left-margin-Regular-M” — so be sure to use this naming pattern if you add margins to your custom symbols.
 
@@ -234,7 +234,7 @@ For guidance, see [Icons](Icons.md).
 
 **Avoid making custom symbols that include common variants, such as enclosures or badges.** The SF Symbols app offers a component library for creating variants of your custom symbol. Using the component library allows you to create commonly used variants of your custom symbol while maintaining design consistency with the included SF Symbols.
 
-**Provide alternative text labels for custom symbols.** Alternative text labels — or accessibility descriptions — let VoiceOver describe visible UI and content, making navigation easier for people with visual disabilities. For guidance, see [VoiceOver](../Technologies/VoiceOver.md).
+**Provide alternative text labels for custom symbols.** Alternative text labels — or accessibility descriptions — let VoiceOver describe visible UI and content, making navigation easier for people with visual disabilities. For guidance, see [VoiceOver](VoiceOver).
 
 **Don’t design replicas of Apple products.** Apple products are copyrighted and you can’t reproduce them in your custom symbols. Also, you can’t customize a symbol that SF Symbols identifies as representing an Apple feature or product.
 
@@ -248,9 +248,9 @@ For guidance, see [Icons](Icons.md).
 
 [SF Symbols](https://developer.apple.com/sf-symbols/)
 
-[Typography](Typography.md)
+[Typography](Typography)
 
-[Icons](Icons.md)
+[Icons](Icons)
 
 #### Developer documentation
 

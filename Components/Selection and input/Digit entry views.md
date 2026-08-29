@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Selection and input](../Selection%20and%20input.md) › **Digit entry views**
+[Human Interface Guidelines](Home) › [Components](Components) › [Selection and input](Selection-and-input) › **Digit entry views**
 
 # Digit entry views
 
@@ -22,7 +22,7 @@ You can add an optional title and prompt above the line of digits.
 
 #### Related
 
-[Virtual keyboards](Virtual%20keyboards.md)
+[Virtual keyboards](Virtual-keyboards)
 
 #### Developer documentation
 

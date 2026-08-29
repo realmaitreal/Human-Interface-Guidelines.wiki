@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Mac Catalyst**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Mac Catalyst**
 
 # Mac Catalyst
 
@@ -43,7 +43,7 @@ System-provided UI elements take on a more Mac-like appearance, too; for example
 - Contextual actions
 - Color picker
 
-To learn more about the characteristics that distinguish the Mac experience, see [Designing for macOS](../Getting%20started/Designing%20for%20macOS.md). For developer guidance, see [Mac Catalyst](https://developer.apple.com/documentation/uikit/mac-catalyst).
+To learn more about the characteristics that distinguish the Mac experience, see [Designing for macOS](Designing-for-macOS). For developer guidance, see [Mac Catalyst](https://developer.apple.com/documentation/uikit/mac-catalyst).
 
 > **Developer note**
 >
@@ -81,9 +81,9 @@ Many iPad and Mac apps organize data in similar ways, but they use different con
 
 Typically, iPad apps use the following components to organize their content and features:
 
-- [Split views](../Components/Layout%20and%20organization/Split%20views.md). A split view supports hierarchical navigation, which consists of a two- or three-column interface that shows a primary column, an optional supplementary column, and a secondary pane of content. Frequently, apps use the primary column to create a sidebar-based interface where changes in the sidebar drive changes in the optional supplementary column, which then affect the content in the content pane.
-- [Tab bars](../Components/Navigation%20and%20search/Tab%20bars.md). A tab bar supports flat navigation by displaying top-level categories in a persistent bar at the bottom of the screen.
-- [Page controls](../Components/Presentation/Page%20controls.md). A page control displays dots at the bottom of the screen that indicate the position of the current page in a flat list of pages.
+- [Split views](Split-views). A split view supports hierarchical navigation, which consists of a two- or three-column interface that shows a primary column, an optional supplementary column, and a secondary pane of content. Frequently, apps use the primary column to create a sidebar-based interface where changes in the sidebar drive changes in the optional supplementary column, which then affect the content in the content pane.
+- [Tab bars](Tab-bars). A tab bar supports flat navigation by displaying top-level categories in a persistent bar at the bottom of the screen.
+- [Page controls](Page-controls). A page control displays dots at the bottom of the screen that indicate the position of the current page in a flat list of pages.
 
 If you use a tab bar in your iPad app, consider using a split view with a sidebar or a segmented control. Both items are similar to macOS navigation conventions. To choose between a split view or a segmented control, consider the following:
 
@@ -144,7 +144,7 @@ Mac users are familiar with the persistent menu bar and expect to find all of an
 >
 > To support keyboard shortcuts for menu commands, use [UIKeyCommand](https://developer.apple.com/documentation/uikit/uikeycommand). For developer guidance, see [Adding menus and shortcuts to the menu bar and user interface](https://developer.apple.com/documentation/uikit/adding-menus-and-shortcuts-to-the-menu-bar-and-user-interface).
 
-If you provide [pop-up buttons](../Components/Menus%20and%20actions/Pop-up%20buttons.md) or [pull-down buttons](../Components/Menus%20and%20actions/Pull-down%20buttons.md) that reveal a menu in your iPad app, the menu automatically takes on a macOS appearance in the Mac app you create with Mac Catalyst.
+If you provide [pop-up buttons](Pop-up-buttons) or [pull-down buttons](Pull-down-buttons) that reveal a menu in your iPad app, the menu automatically takes on a macOS appearance in the Mac app you create with Mac Catalyst.
 
 > **Developer note**
 >
@@ -160,7 +160,7 @@ The system automatically converts the context menus in your iPad app to context 
 
 #### Related
 
-[Designing for macOS](../Getting%20started/Designing%20for%20macOS.md)
+[Designing for macOS](Designing-for-macOS)
 
 #### Developer documentation
 

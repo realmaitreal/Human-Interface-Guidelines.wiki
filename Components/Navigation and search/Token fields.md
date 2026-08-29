@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Navigation and search](../Navigation%20and%20search.md) › **Token fields**
+[Human Interface Guidelines](Home) › [Components](Components) › [Navigation and search](Navigation-and-search) › **Token fields**
 
 # Token fields
 
@@ -16,11 +16,11 @@ An individual token can also include a contextual menu that offers information a
 
 ![A partial screenshot of a Mail compose window in which one recipient token reveals a menu of commands.](https://developer.apple.com/tutorials/images/com.apple.HIG/token-fields-contextual@2x.png)
 
-Tokens can also represent search terms in some situations; for guidance, see [Search fields](Search%20fields.md).
+Tokens can also represent search terms in some situations; for guidance, see [Search fields](Search-fields).
 
 ## Best practices
 
-**Add value with a context menu.** People often benefit from a [context menu](../Menus%20and%20actions/Context%20menus.md) with additional options or information about a token.
+**Add value with a context menu.** People often benefit from a [context menu](Context-menus) with additional options or information about a token.
 
 **Consider providing additional ways to convert text into tokens.** By default, text people enter turns into a token whenever they type a comma. You can specify additional shortcuts, such as pressing Return, that also invoke this action.
 
@@ -34,11 +34,11 @@ Tokens can also represent search terms in some situations; for guidance, see [Se
 
 #### Related
 
-[Text fields](../Selection%20and%20input/Text%20fields.md)
+[Text fields](Text-fields)
 
-[Search fields](Search%20fields.md)
+[Search fields](Search-fields)
 
-[Context menus](../Menus%20and%20actions/Context%20menus.md)
+[Context menus](Context-menus)
 
 #### Developer documentation
 

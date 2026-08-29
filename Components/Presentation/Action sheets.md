@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Presentation](../Presentation.md) › **Action sheets**
+[Human Interface Guidelines](Home) › [Components](Components) › [Presentation](Presentation) › **Action sheets**
 
 # Action sheets
 
@@ -12,7 +12,7 @@
 
 ## Best practices
 
-**Use an action sheet — not an alert — to offer choices related to an intentional action.** For example, when people cancel the message they’re editing in Mail on iPhone, an action sheet provides two choices: delete the draft, or save the draft. Although an alert can also help people confirm or cancel an action that has destructive consequences, it doesn’t provide additional choices related to the action. More importantly, an alert is usually unexpected, generally telling people about a problem or a change in the current situation that might require them to act. For guidance, see [Alerts](Alerts.md).
+**Use an action sheet — not an alert — to offer choices related to an intentional action.** For example, when people cancel the message they’re editing in Mail on iPhone, an action sheet provides two choices: delete the draft, or save the draft. Although an alert can also help people confirm or cancel an action that has destructive consequences, it doesn’t provide additional choices related to the action. More importantly, an alert is usually unexpected, generally telling people about a problem or a change in the current situation that might require them to act. For guidance, see [Alerts](Alerts).
 
 <table>
 <tr>
@@ -69,11 +69,11 @@ Each button has an associated style that conveys information about the button’
 
 #### Related
 
-[Modality](../../Patterns/Modality.md)
+[Modality](Modality)
 
-[Sheets](Sheets.md)
+[Sheets](Sheets)
 
-[Alerts](Alerts.md)
+[Alerts](Alerts)
 
 #### Developer documentation
 

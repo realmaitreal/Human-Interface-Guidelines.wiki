@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Live-viewing apps**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Live-viewing apps**
 
 # Live-viewing apps
 
@@ -65,9 +65,9 @@ If you support digital video recording (DVR) in the cloud, follow these guidelin
 
 #### Related
 
-[Remotes](../Inputs/Remotes.md)
+[Remotes](Remotes)
 
-[Playing video](Playing%20video.md)
+[Playing video](Playing-video)
 
 ---
 *Source: [https://developer.apple.com/design/human-interface-guidelines/live-viewing-apps](https://developer.apple.com/design/human-interface-guidelines/live-viewing-apps)*

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Selection and input](../Selection%20and%20input.md) › **Steppers**
+[Human Interface Guidelines](Home) › [Components](Components) › [Selection and input](Selection-and-input) › **Steppers**
 
 # Steppers
 
@@ -26,9 +26,9 @@ A stepper sits next to a field that displays its current value, because the step
 
 #### Related
 
-[Pickers](Pickers.md)
+[Pickers](Pickers)
 
-[Text fields](Text%20fields.md)
+[Text fields](Text-fields)
 
 #### Developer documentation
 

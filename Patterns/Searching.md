@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Searching**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Searching**
 
 # Searching
 
@@ -10,7 +10,7 @@
 
 ![A sketch of a magnifying glass, suggesting the search for information. The image is overlaid with rectangular and circular grid lines and is tinted orange to subtly reflect the orange in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-searching-intro@2x.png)
 
-To search for content within an app, people generally expect to use a [Search fields](../Components/Navigation%20and%20search/Search%20fields.md). When it makes sense, you can personalize the search experience by using what you know about how people interact with your app. For example, you might display recent searches, search suggestions, completions, or corrections based on terms people searched earlier in your app.
+To search for content within an app, people generally expect to use a [Search fields](Search-fields). When it makes sense, you can personalize the search experience by using what you know about how people interact with your app. For example, you might display recent searches, search suggestions, completions, or corrections based on terms people searched earlier in your app.
 
 In some cases, people appreciate the ability to scope a search or filter the results. For example, people might want to search for items by specifying attributes like creation date, file size, or file type. For guidance, see [Scope bars and tokens](https://developer.apple.com/design/human-interface-guidelines/search-fields#Scope-bars-and-tokens). You can also help people find content within an open document or file by implementing ways to find content in a window or page in your iOS, iPadOS, or macOS app.
 
@@ -18,7 +18,7 @@ In iOS, iPadOS, and macOS, Spotlight helps people find content across all apps i
 
 ## Best practices
 
-**If search is important, give it a primary position in your app or view.** For example, in the Notes app, a search field is in the bottom [Toolbars](../Components/Menus%20and%20actions/Toolbars.md) alongside other important actions. In apps that use [Tab bars](../Components/Navigation%20and%20search/Tab%20bars.md), like Photos and Apple TV, search is a dedicated tab.
+**If search is important, give it a primary position in your app or view.** For example, in the Notes app, a search field is in the bottom [Toolbars](Toolbars) alongside other important actions. In apps that use [Tab bars](Tab-bars), like Photos and Apple TV, search is a dedicated tab.
 
 **Aim to make your app’s content searchable through a single location.** People appreciate having one clearly identified location they can use to find anything they’re looking for in your app. For apps with clearly distinct sections, it may still be useful to offer a local search. For example, search acts as a filter on the current view when searching your songs and albums in the iOS Music app.
 
@@ -36,7 +36,7 @@ In iOS, iPadOS, and macOS, Spotlight helps people find content across all apps i
 
 **Use Spotlight to offer advanced file-search capabilities within the context of your app.** For example, you might include a button that instantly initiates a Spotlight search based on the current selection. You might then display a custom view that presents the search results or a filtered subset of them.
 
-**Prefer using the system-provided open and save views.** The system-provided open and save views generally include a built-in search field that people can use to search and filter the entire system. For related guidance, see [File management](File%20management.md).
+**Prefer using the system-provided open and save views.** The system-provided open and save views generally include a built-in search field that people can use to search and filter the entire system. For related guidance, see [File management](File-management).
 
 **Implement a Quick Look generator if your app produces custom file types.** A Quick Look generator helps Spotlight and other apps show previews of your documents. For developer guidance, see [Quick Look](https://developer.apple.com/documentation/quicklook).
 
@@ -48,7 +48,7 @@ In iOS, iPadOS, and macOS, Spotlight helps people find content across all apps i
 
 #### Related
 
-[Search fields](../Components/Navigation%20and%20search/Search%20fields.md)
+[Search fields](Search-fields)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **NFC**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **NFC**
 
 # NFC
 

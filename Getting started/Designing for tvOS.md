@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Getting started](../Getting%20started.md) › **Designing for tvOS**
+[Human Interface Guidelines](Home) › [Getting started](Getting-started) › **Designing for tvOS**
 
 # Designing for tvOS
 
@@ -12,15 +12,15 @@ As you begin designing your app or game for tvOS, start by understanding the fol
 
 **Ergonomics.** Although people generally remain many feet away from their stationary TV — often 8 feet or more — they sometimes continue to interact with content as they move around the room.
 
-**Inputs.** People can use a [remote](../Inputs/Remotes.md), a [game controller](../Inputs/Game%20controls.md), their [voice](../Technologies/Siri.md), and apps running on their other devices to interact with Apple TV.
+**Inputs.** People can use a [remote](Remotes), a [game controller](Game-controls), their [voice](Siri), and apps running on their other devices to interact with Apple TV.
 
 **App interactions.** People can get deeply immersed in a single experience — often lasting hours — but they also appreciate using a picture-in-picture view to simultaneously follow an alternative app or video.
 
 **System features.** Apple TV users expect their apps and games to integrate well with the following system experiences.
 
 - [Integrating with the TV app](https://developer.apple.com/design/human-interface-guidelines/playing-video#Integrating-with-the-TV-app)
-- [SharePlay](../Technologies/SharePlay.md)
-- [Top Shelf](../Components/System%20experiences/Top%20Shelf.md)
+- [SharePlay](SharePlay)
+- [Top Shelf](Top-Shelf)
 - [TV provider accounts](https://developer.apple.com/design/human-interface-guidelines/managing-accounts#TV-provider-accounts)
 
 ## Best practices

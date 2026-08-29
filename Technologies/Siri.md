@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Siri**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Siri**
 
 # Siri
 
@@ -48,9 +48,9 @@ An app can also tell the system about actions a person takes while using it by d
 
 ## Customizing your app’s experience with Siri
 
-For apps with many common feature sets, existing [App schema domains](https://developer.apple.com/documentation/appintents/app-schema-domains) provide the built-in functionality that they need to expose their actions and content to Apple Intelligence and Siri without any additional work. If your app’s functionality falls outside of these areas, *App Shortcuts* offer a way to expose custom actions to the system for Siri to access. For design guidance, see [App Shortcuts](../Components/System%20experiences/App%20Shortcuts.md). For developer guidance, see [App Shortcuts](https://developer.apple.com/documentation/appintents/app-shortcuts).
+For apps with many common feature sets, existing [App schema domains](https://developer.apple.com/documentation/appintents/app-schema-domains) provide the built-in functionality that they need to expose their actions and content to Apple Intelligence and Siri without any additional work. If your app’s functionality falls outside of these areas, *App Shortcuts* offer a way to expose custom actions to the system for Siri to access. For design guidance, see [App Shortcuts](App-Shortcuts). For developer guidance, see [App Shortcuts](https://developer.apple.com/documentation/appintents/app-shortcuts).
 
-To customize the experience of an action or a piece of content associated with an existing schema, an app can define additional optional properties as part of an intent or entity that can contextually enhance the response that Siri provides. An app could present a playback control [Snippets](../Components/System%20experiences/Snippets.md) that Siri can display as an audio file plays, for example. For developer guidance, see [Displaying static and interactive snippets](https://developer.apple.com/documentation/appintents/displaying-static-and-interactive-snippets).
+To customize the experience of an action or a piece of content associated with an existing schema, an app can define additional optional properties as part of an intent or entity that can contextually enhance the response that Siri provides. An app could present a playback control [Snippets](Snippets) that Siri can display as an audio file plays, for example. For developer guidance, see [Displaying static and interactive snippets](https://developer.apple.com/documentation/appintents/displaying-static-and-interactive-snippets).
 
 > **Note**
 >
@@ -64,7 +64,7 @@ When you provide additional custom properties as part of your schema responses, 
 
 **Provide responses that Siri can deliver audibly and visually.** This lets Siri decide which communication method works best for the current situation. For example, if someone using iPhone asks for the weather, the forecast appears onscreen; if they’re using AirPods, Siri speaks the forecast instead. Make sure the voice response can stand alone and that it doesn’t depend on visual elements to fill in essential information.
 
-**Design inclusive interactions.** Create welcoming interactions for everyone by avoiding specific pronouns when they’re not necessary. For example, in response to “Send a message to my best friend,” instead of saying “What’s his or her name?” say “Who should I send it to?” or “To who?” For guidance, see [Writing](../Foundations/Writing.md) and [Inclusion](../Foundations/Inclusion.md).
+**Design inclusive interactions.** Create welcoming interactions for everyone by avoiding specific pronouns when they’re not necessary. For example, in response to “Send a message to my best friend,” instead of saying “What’s his or her name?” say “Who should I send it to?” or “To who?” For guidance, see [Writing](Writing) and [Inclusion](Inclusion).
 
 **Ask an open-ended question when the full list of options is too long.** If the full list of options is too long for Siri to read in a timely way, follow up with an open-ended question to narrow the scope or get additional detail. For example, “What kind of shoes are you interested in?” in response to a request for the available shoes in a shopping app.
 
@@ -112,9 +112,9 @@ When you provide additional custom properties as part of your schema responses, 
 
 #### Related
 
-[App Shortcuts](../Components/System%20experiences/App%20Shortcuts.md)
+[App Shortcuts](App-Shortcuts)
 
-[Snippets](../Components/System%20experiences/Snippets.md)
+[Snippets](Snippets)
 
 #### Developer documentation
 
@@ -157,7 +157,7 @@ Polish how your app works with Siri using advanced App Intents APIs. Learn techn
 | Date | Changes |
 | --- | --- |
 | June 8, 2026 | Revised for Siri AI. |
-| June 5, 2023 | Removed Add to Siri guidance. Added references to the new [App Shortcuts](../Components/System%20experiences/App%20Shortcuts.md) page. |
+| June 5, 2023 | Removed Add to Siri guidance. Added references to the new [App Shortcuts](App-Shortcuts) page. |
 | May 2, 2023 | Consolidated guidance into one page. |
 
 ---

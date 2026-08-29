@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Layout and organization](../Layout%20and%20organization.md) › **Outline views**
+[Human Interface Guidelines](Home) › [Components](Components) › [Layout and organization](Layout-and-organization) › **Outline views**
 
 # Outline views
 
@@ -12,9 +12,9 @@ Finder windows offer an outline view for navigating the file system.
 
 ## Best practices
 
-Outline views work well to display text-based content and often appear in the leading side of a [split view](Split%20views.md), with related content on the opposite side.
+Outline views work well to display text-based content and often appear in the leading side of a [split view](Split-views), with related content on the opposite side.
 
-**Use a table instead of an outline view to present data that’s not hierarchical.** For guidance, see [Lists and tables](Lists%20and%20tables.md).
+**Use a table instead of an outline view to present data that’s not hierarchical.** For guidance, see [Lists and tables](Lists-and-tables).
 
 **Expose data hierarchy in the first column only.** Other columns can display attributes that apply to the hierarchical data in the primary column.
 
@@ -34,7 +34,7 @@ Outline views work well to display text-based content and often appear in the le
 
 **Consider using a centered ellipsis to truncate cell text instead of clipping it.** An ellipsis in the middle preserves the beginning and end of the cell text, which can make the content more distinct and recognizable than clipped text.
 
-**Consider offering a search field to help people find values quickly in a lengthy outline view.** Windows with an outline view as the primary feature often include a search field in the toolbar. For guidance, see [Search fields](../Navigation%20and%20search/Search%20fields.md).
+**Consider offering a search field to help people find values quickly in a lengthy outline view.** Windows with an outline view as the primary feature often include a search field in the toolbar. For guidance, see [Search fields](Search-fields).
 
 ## Platform considerations
 
@@ -44,11 +44,11 @@ Outline views work well to display text-based content and often appear in the le
 
 #### Related
 
-[Column views](Column%20views.md)
+[Column views](Column-views)
 
-[Lists and tables](Lists%20and%20tables.md)
+[Lists and tables](Lists-and-tables)
 
-[Split views](Split%20views.md)
+[Split views](Split-views)
 
 #### Developer documentation
 

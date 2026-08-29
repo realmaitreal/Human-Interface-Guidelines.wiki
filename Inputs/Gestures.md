@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Gestures**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Gestures**
 
 # Gestures
 
@@ -16,7 +16,7 @@ Every platform supports basic gestures like tap, swipe, and drag. Although the p
 
 ## Best practices
 
-**Give people more than one way to interact with your app.** People commonly prefer or need to use other inputs — such as their voice, keyboard, or Switch Control — to interact with their devices. Don’t assume that people can use a specific gesture to perform a given task. For guidance, see [Accessibility](../Foundations/Accessibility.md).
+**Give people more than one way to interact with your app.** People commonly prefer or need to use other inputs — such as their voice, keyboard, or Switch Control — to interact with their devices. Don’t assume that people can use a specific gesture to perform a given task. For guidance, see [Accessibility](Accessibility).
 
 **In general, respond to gestures in ways that are consistent with people’s expectations.** People expect most gestures to work the same regardless of their current context. For example, people expect tap to activate or select an object. Avoid using a familiar gesture like tap or swipe to perform an action that’s unique to your app; similarly, avoid creating a unique gesture to perform a standard action like activating a button or scrolling a long view.
 
@@ -52,15 +52,15 @@ In addition to the [Standard gestures](https://developer.apple.com/design/human-
 | Four-finger swipe (iPadOS only) | Switch between apps. |
 | Shake | Initiate undo; initiate redo. |
 
-**Consider allowing simultaneous recognition of multiple gestures if it enhances the experience.** Although simultaneous gestures are unlikely to be useful in nongame apps, a game might include multiple onscreen controls — such as a joystick and firing buttons — that people can operate at the same time. For guidance on integrating touchscreen input with Apple Pencil input in your iPadOS app, see [Apple Pencil and Scribble](Apple%20Pencil%20and%20Scribble.md).
+**Consider allowing simultaneous recognition of multiple gestures if it enhances the experience.** Although simultaneous gestures are unlikely to be useful in nongame apps, a game might include multiple onscreen controls — such as a joystick and firing buttons — that people can operate at the same time. For guidance on integrating touchscreen input with Apple Pencil input in your iPadOS app, see [Apple Pencil and Scribble](Apple-Pencil-and-Scribble).
 
 ### macOS
 
-People primarily interact with macOS using a [Keyboards](Keyboards.md) and mouse. In addition, they can make [Standard gestures](https://developer.apple.com/design/human-interface-guidelines/gestures#Standard-gestures) on a Magic Trackpad, Magic Mouse, or a [Game controls](Game%20controls.md) that includes a touch surface.
+People primarily interact with macOS using a [Keyboards](Keyboards) and mouse. In addition, they can make [Standard gestures](https://developer.apple.com/design/human-interface-guidelines/gestures#Standard-gestures) on a Magic Trackpad, Magic Mouse, or a [Game controls](Game-controls) that includes a touch surface.
 
 ### tvOS
 
-People expect to use [Standard gestures](https://developer.apple.com/design/human-interface-guidelines/gestures#Standard-gestures) to navigate tvOS apps and games with a compatible remote, Siri Remote, or [Game controls](Game%20controls.md) that includes a touch surface. For guidance, see [Remotes](Remotes.md).
+People expect to use [Standard gestures](https://developer.apple.com/design/human-interface-guidelines/gestures#Standard-gestures) to navigate tvOS apps and games with a compatible remote, Siri Remote, or [Game controls](Game-controls) that includes a touch surface. For guidance, see [Remotes](Remotes).
 
 ### visionOS
 
@@ -170,7 +170,7 @@ When designing apps and games that use custom gestures or anchor content to a pe
 
 #### Double tap
 
-In watchOS 11 and later, people can use the double-tap gesture to scroll through lists and scroll views, and to advance between vertical tab views. Additionally, you can specify a toggle or button as the primary action in your app, or in your widget or Live Activity when the system displays it in the Smart Stack. Double-tapping in a view with a primary action highlights the control and then performs the action. The system also supports double tap for custom actions that you offer in [Notifications](../Components/System%20experiences/Notifications.md), where it acts on the first nondestructive action in the notification.
+In watchOS 11 and later, people can use the double-tap gesture to scroll through lists and scroll views, and to advance between vertical tab views. Additionally, you can specify a toggle or button as the primary action in your app, or in your widget or Live Activity when the system displays it in the Smart Stack. Double-tapping in a view with a primary action highlights the control and then performs the action. The system also supports double tap for custom actions that you offer in [Notifications](Notifications), where it acts on the first nondestructive action in the notification.
 
 **Avoid setting a primary action in views with lists, scroll views, or vertical tabs.** This conflicts with the default navigation behaviors that people expect when they double-tap.
 
@@ -192,17 +192,17 @@ The system provides APIs that support the familiar gestures people use with thei
 | Zoom | iOS, iPadOS, macOS, tvOS, visionOS | Zoom a view; magnify content. |
 | Rotate | iOS, iPadOS, macOS, tvOS, visionOS | Rotate a selected item. |
 
-For guidance on supporting additional gestures and button presses on specific input devices, see [Pointing devices](Pointing%20devices.md), [Remotes](Remotes.md), and [Game controls](Game%20controls.md).
+For guidance on supporting additional gestures and button presses on specific input devices, see [Pointing devices](Pointing-devices), [Remotes](Remotes), and [Game controls](Game-controls).
 
 ## Resources
 
 #### Related
 
-[Feedback](../Patterns/Feedback.md)
+[Feedback](Feedback)
 
-[Eyes](Eyes.md)
+[Eyes](Eyes)
 
-[Playing haptics](../Patterns/Playing%20haptics.md)
+[Playing haptics](Playing-haptics)
 
 #### Developer documentation
 

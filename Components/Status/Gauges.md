@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Status](../Status.md) › **Gauges**
+[Human Interface Guidelines](Home) › [Components](Components) › [Status](Status) › **Gauges**
 
 # Gauges
 
@@ -60,7 +60,7 @@ The capacity style can depict discrete or continuous values.
 ![An image of a continuous capacity indicator in which the leftmost one-eigth is red, the next three-eighths are yellow, the next one-fourth is green, and the last one-fourth is unfilled.](https://developer.apple.com/tutorials/images/com.apple.HIG/indicators-continuous-tiered@2x.png)  
 *Tiered level appearance*
 
-For guidance using the rating style to help people rank something, see [Rating indicators](Rating%20indicators.md).
+For guidance using the rating style to help people rank something, see [Rating indicators](Rating-indicators).
 
 Although rarely used, the relevance style can communicate relevancy using a shaded horizontal bar. For example, a relevance indicator might appear in a list of search results, helping people visualize the relevancy of the results when sorting or comparing multiple items.
 
@@ -68,7 +68,7 @@ Although rarely used, the relevance style can communicate relevancy using a shad
 
 #### Related
 
-[Ratings and reviews](../../Patterns/Ratings%20and%20reviews.md)
+[Ratings and reviews](Ratings-and-reviews)
 
 #### Developer documentation
 

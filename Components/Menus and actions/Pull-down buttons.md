@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Menus and actions](../Menus%20and%20actions.md) › **Pull-down buttons**
+[Human Interface Guidelines](Home) › [Components](Components) › [Menus and actions](Menus-and-actions) › **Pull-down buttons**
 
 # Pull-down buttons
 
@@ -16,7 +16,7 @@ After people choose an item in a pull-down button’s menu, the menu closes, and
 - A Sort button could use a menu to let people select an attribute on which to sort.
 - A Back button could let people choose a specific location to revisit instead of opening the previous one.
 
-If you need to provide a list of mutually exclusive choices that aren’t commands, use a [Pop-up buttons](Pop-up%20buttons.md) instead.
+If you need to provide a list of mutually exclusive choices that aren’t commands, use a [Pop-up buttons](Pop-up-buttons) instead.
 
 **Avoid putting all of a view’s actions in one pull-down button.** A view’s primary actions need to be easily discoverable, so you don’t want to hide them in a pull-down button that people have to open before they can do anything.
 
@@ -24,9 +24,9 @@ If you need to provide a list of mutually exclusive choices that aren’t comman
 
 **Display a succinct menu title only if it adds meaning.** In general, a pull-down button’s content — combined with descriptive menu items — provides all the context people need, making a menu title unnecessary.
 
-**Let people know when a pull-down button’s menu item is destructive, and ask them to confirm their intent.** Menus use red text to highlight actions that you identify as potentially destructive. When people choose a destructive action, the system displays an [Action sheets](../Presentation/Action%20sheets.md) (iOS) or [Popovers](../Presentation/Popovers.md) (iPadOS) in which they can confirm their choice or cancel the action. Because an action sheet appears in a different location from the menu and requires deliberate dismissal, it can help people avoid losing data by mistake.
+**Let people know when a pull-down button’s menu item is destructive, and ask them to confirm their intent.** Menus use red text to highlight actions that you identify as potentially destructive. When people choose a destructive action, the system displays an [Action sheets](Action-sheets) (iOS) or [Popovers](Popovers) (iPadOS) in which they can confirm their choice or cancel the action. Because an action sheet appears in a different location from the menu and requires deliberate dismissal, it can help people avoid losing data by mistake.
 
-**Include an interface icon with a menu item when it provides value.** If you need to clarify an item’s meaning, you can display an [Icons](../../Foundations/Icons.md) or image after its label. Using [SF Symbols](../../Foundations/SF%20Symbols.md) for this purpose can help you provide a familiar experience while ensuring that the symbol remains aligned with the text at every scale.
+**Include an interface icon with a menu item when it provides value.** If you need to clarify an item’s meaning, you can display an [Icons](Icons) or image after its label. Using [SF Symbols](SF-Symbols) for this purpose can help you provide a familiar experience while ensuring that the symbol remains aligned with the text at every scale.
 
 ## Platform considerations
 
@@ -59,11 +59,11 @@ If you need to provide a list of mutually exclusive choices that aren’t comman
 
 #### Related
 
-[Pop-up buttons](Pop-up%20buttons.md)
+[Pop-up buttons](Pop-up-buttons)
 
-[Buttons](Buttons.md)
+[Buttons](Buttons)
 
-[Menus](Menus.md)
+[Menus](Menus)
 
 #### Developer documentation
 

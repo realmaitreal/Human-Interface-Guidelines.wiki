@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Apple Pencil and Scribble**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Apple Pencil and Scribble**
 
 # Apple Pencil and Scribble
 
@@ -114,7 +114,7 @@ For details on Apple Pencil features and compatibility, see [Apple Pencil](https
 
 ## Squeeze
 
-Using Apple Pencil Pro, people can squeeze to perform an action. You can design a custom behavior that responds to squeeze, but recognize that people may choose to configure the squeeze gesture to run an [App Shortcuts](../Components/System%20experiences/App%20Shortcuts.md) instead of app-specific actions.
+Using Apple Pencil Pro, people can squeeze to perform an action. You can design a custom behavior that responds to squeeze, but recognize that people may choose to configure the squeeze gesture to run an [App Shortcuts](App-Shortcuts) instead of app-specific actions.
 
 > **Note**
 >
@@ -156,7 +156,7 @@ Using [PencilKit](https://developer.apple.com/documentation/pencilkit), you can 
 
 **Help people draw on top of existing content.** By default, the colors on your PencilKit canvas dynamically adjust to Dark Mode, so people can create content in either mode and the results will look great in both. However, when people draw on top of existing content like a PDF or a photo, you want to prevent the dynamic adjustment of colors so that the markup remains sharp and visible.
 
-**Consider displaying custom undo and redo buttons when your app runs in a compact environment.** In a regular environment, the tool picker includes undo and redo buttons, but in a compact environment it doesn’t. In a compact environment, you could display undo and redo buttons in a toolbar. You might also consider supporting the standard 3-finger undo/redo gesture, so people can use it in any environment. For guidance, see [Undo and redo](../Patterns/Undo%20and%20redo.md).
+**Consider displaying custom undo and redo buttons when your app runs in a compact environment.** In a regular environment, the tool picker includes undo and redo buttons, but in a compact environment it doesn’t. In a compact environment, you could display undo and redo buttons in a toolbar. You might also consider supporting the standard 3-finger undo/redo gesture, so people can use it in any environment. For guidance, see [Undo and redo](Undo-and-redo).
 
 ![An illustration of an iPad screen in landscape on the left and an iPhone screen in portrait on the right. Both screens show the tool picker at the bottom edge of the screen. The iPad screen shows the standard undo and redo buttons in the left end of the tool picker, and the iPhone screen shows the undo button in the top toolbar.](https://developer.apple.com/tutorials/images/com.apple.HIG/apple-pencil-undo-redo-buttons@2x.png)
 
@@ -168,7 +168,7 @@ Using [PencilKit](https://developer.apple.com/documentation/pencilkit), you can 
 
 #### Related
 
-[Entering data](../Patterns/Entering%20data.md)
+[Entering data](Entering-data)
 
 #### Developer documentation
 

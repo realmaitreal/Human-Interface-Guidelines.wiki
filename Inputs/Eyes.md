@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Eyes**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Eyes**
 
 # Eyes
 
@@ -18,11 +18,11 @@ In some cases, the system can automatically display an expanded view of a compon
 >
 > To help preserve people’s privacy, visionOS doesn’t provide direct information about where people are looking before they tap. When you use system-provided components, visionOS automatically tells you when people tap the component. For developer guidance, see [Adopting best practices for privacy and user preferences](https://developer.apple.com/documentation/visionos/adopting-best-practices-for-privacy).
 
-visionOS also supports *focus effects* that help people navigate apps and the system using a connected input device like a keyboard or game controller. Focus effects are unrelated to the hover effect; to learn more, see [Focus and selection](Focus%20and%20selection.md).
+visionOS also supports *focus effects* that help people navigate apps and the system using a connected input device like a keyboard or game controller. Focus effects are unrelated to the hover effect; to learn more, see [Focus and selection](Focus-and-selection).
 
 ## Best practices
 
-**Always give people multiple ways to interact with your app.** Design your app to support the accessibility features people use to personalize the ways they interact with their devices. For guidance, see [Accessibility](../Foundations/Accessibility.md).
+**Always give people multiple ways to interact with your app.** Design your app to support the accessibility features people use to personalize the ways they interact with their devices. For guidance, see [Accessibility](Accessibility).
 
 **Design for visual comfort.** Help people accomplish their primary task by making sure that the objects they need to use are within their [Field of view](https://developer.apple.com/design/human-interface-guidelines/spatial-layout#Field-of-view). When your app or game is running in the Shared Space or a Full Space, the system automatically places the first window or volume people open in a convenient location in front of them. While running in a Full Space, your app or game can also request access to information about a person’s head pose to help you place 3D content appropriately. In all cases, you can improve the visual comfort of your experience when you avoid requiring people to make multiple quick eye adjustments, either over a large area or through multiple levels of depth. For guidance, see [Depth](https://developer.apple.com/design/human-interface-guidelines/spatial-layout#Depth).
 
@@ -34,7 +34,7 @@ visionOS also supports *focus effects* that help people navigate apps and the sy
 
 **Minimize visual distractions.** When there’s a lot of visual noise, it can be difficult for people to find the object they’re looking for. Visual movement can be even more distracting: When people sense movement — especially in their peripheral vision — they tend to respond automatically by looking at it, making it hard to keep looking at the object they’re interested in. For example, revealing content near a button people are looking at can cause them to involuntarily look at the new content instead of the button.
 
-**Make it easy for people to look at an item by providing enough space around it.** Because eyes naturally tend to make small, quick adjustments in direction even while people are looking at one place, crowding UI objects together can make it difficult for people to look at one of them without jumping to another. You can help ensure that there’s enough space between interactive items by using a margin of at least 16 points around the bounds of each item or by placing items so that their centers are always at least 60 points apart. For additional layout guidance, see [Layout](../Foundations/Layout.md) and [Spatial layout](../Foundations/Spatial%20layout.md).
+**Make it easy for people to look at an item by providing enough space around it.** Because eyes naturally tend to make small, quick adjustments in direction even while people are looking at one place, crowding UI objects together can make it difficult for people to look at one of them without jumping to another. You can help ensure that there’s enough space between interactive items by using a margin of at least 16 points around the bounds of each item or by placing items so that their centers are always at least 60 points apart. For additional layout guidance, see [Layout](Layout) and [Spatial layout](Spatial-layout).
 
 **Avoid using a repeating pattern or texture that fills the field of view.** In some cases, people’s eyes can lock onto different elements in a pattern or texture, making the elements appear to have different depths. To avoid this effect, consider using the pattern in a smaller area.
 
@@ -93,11 +93,11 @@ As an example that shows what a custom hover effect can and can’t do, consider
 
 #### Related
 
-[Immersive experiences](../Foundations/Immersive%20experiences.md)
+[Immersive experiences](Immersive-experiences)
 
-[Gestures](Gestures.md)
+[Gestures](Gestures)
 
-[Spatial layout](../Foundations/Spatial%20layout.md)
+[Spatial layout](Spatial-layout)
 
 #### Developer documentation
 

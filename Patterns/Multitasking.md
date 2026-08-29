@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Multitasking**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Multitasking**
 
 # Multitasking
 
@@ -25,11 +25,11 @@ A great multitasking experience helps people accomplish tasks in multiple apps b
 - Pause audio indefinitely for primary audio interruptions, such as playing music, podcasts, or audiobooks.
 - Temporarily lower the volume or pause the audio for shorter interruptions, such as GPS directional notifications, and resume the original volume or playback when the interruption ends.
 
-For guidance, see [Playing audio](Playing%20audio.md).
+For guidance, see [Playing audio](Playing-audio).
 
 **Finish user-initiated tasks in the background.** When someone starts a task like downloading assets or processing a video file, they expect it to finish even if they switch away from your app. If your app is in the middle of performing a task that doesn’t need additional input, complete it in the background before suspending.
 
-**Use notifications sparingly.** Your app can send notifications when it’s suspended or running in the background. If people start an important or time-sensitive task in your app, and then switch away from it, they might appreciate receiving a notification when the task completes so they can switch back to your app and take the next step. In contrast, people don’t generally need to know the moment a routine or secondary task completes. In this scenario, avoid sending an unnecessary notification; instead, let people check on the task when they return to your app. For guidance, see [Managing notifications](Managing%20notifications.md).
+**Use notifications sparingly.** Your app can send notifications when it’s suspended or running in the background. If people start an important or time-sensitive task in your app, and then switch away from it, they might appreciate receiving a notification when the task completes so they can switch back to your app and take the next step. In contrast, people don’t generally need to know the moment a routine or secondary task completes. In this scenario, avoid sending an unnecessary notification; instead, let people check on the task when they return to your app. For guidance, see [Managing notifications](Managing-notifications).
 
 ## Platform considerations
 
@@ -58,7 +58,7 @@ On iPhone, multitasking lets people use FaceTime or watch a video in Picture in 
 
 ### iPadOS
 
-On iPad, people can view and interact with the [Windows](../Components/Presentation/Windows.md) of several different apps at the same time. An individual app can also support multiple open windows, which lets people view and interact with more than one window in the same app at one time.
+On iPad, people can view and interact with the [Windows](Windows) of several different apps at the same time. An individual app can also support multiple open windows, which lets people view and interact with more than one window in the same app at one time.
 
 People can use iPad with either full-screen or windowed apps. When full screen, apps occupy the full screen, and people can switch between individual app windows using the app switcher.
 
@@ -74,7 +74,7 @@ Additionally, videos and FaceTime calls can also play in a Picture in Picture ov
 >
 > Apps don’t control multitasking configurations or receive any indication of the ones that people choose.
 
-To help your app respond correctly when people open it while windowed, make sure it adapts gracefully to different screen sizes. For guidance, see [Layout](../Foundations/Layout.md) and [Windows](../Components/Presentation/Windows.md); for developer guidance, see [Multitasking on iPad, Mac, and Apple Vision Pro](https://developer.apple.com/documentation/uikit/multitasking-on-ipad-mac-and-apple-vision-pro). To learn more about how people use iPad multitasking features, see [Use multitasking on your iPad](https://support.apple.com/en-us/HT207582).
+To help your app respond correctly when people open it while windowed, make sure it adapts gracefully to different screen sizes. For guidance, see [Layout](Layout) and [Windows](Windows); for developer guidance, see [Multitasking on iPad, Mac, and Apple Vision Pro](https://developer.apple.com/documentation/uikit/multitasking-on-ipad-mac-and-apple-vision-pro). To learn more about how people use iPad multitasking features, see [Use multitasking on your iPad](https://support.apple.com/en-us/HT207582).
 
 ### macOS
 
@@ -104,11 +104,11 @@ Only one window is active at a time in the Shared Space. When people look from o
 
 #### Related
 
-[Layout](../Foundations/Layout.md)
+[Layout](Layout)
 
-[Windows](../Components/Presentation/Windows.md)
+[Windows](Windows)
 
-[Playing video](Playing%20video.md)
+[Playing video](Playing-video)
 
 #### Developer documentation
 

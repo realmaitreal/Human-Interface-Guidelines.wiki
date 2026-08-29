@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Presentation](../Presentation.md) › **Scroll views**
+[Human Interface Guidelines](Home) › [Components](Components) › [Presentation](Presentation) › **Scroll views**
 
 # Scroll views
 
@@ -35,7 +35,7 @@ In all cases, automatically scroll the content only as much as necessary to help
 
 ## Scroll edge effects
 
-In iOS, iPadOS, and macOS, a *scroll edge effect* provides a visual separation between certain interface elements, such as [Toolbars](../Menus%20and%20actions/Toolbars.md), and the scrolling content area behind them. If you use custom bars, you might want to add this effect manually if the top layer of your interface needs extra clarity, or adjust its style from automatic to the hard or soft style.
+In iOS, iPadOS, and macOS, a *scroll edge effect* provides a visual separation between certain interface elements, such as [Toolbars](Toolbars), and the scrolling content area behind them. If you use custom bars, you might want to add this effect manually if the top layer of your interface needs extra clarity, or adjust its style from automatic to the hard or soft style.
 
 <table>
 <tr>
@@ -66,7 +66,7 @@ For developer guidance, see [ScrollEdgeEffectStyle](https://developer.apple.com/
 
 ### iOS, iPadOS
 
-**Consider showing a page control when a scroll view is in page-by-page mode.** [Page controls](Page%20controls.md) show how many pages, screens, or other chunks of content are available and indicates which one is currently visible. For example, Weather uses a page control to indicate movement between people’s saved locations. If you show a page control with a scroll view, don’t show the scrolling indicator on the same axis to avoid confusing people with redundant controls.
+**Consider showing a page control when a scroll view is in page-by-page mode.** [Page controls](Page-controls) show how many pages, screens, or other chunks of content are available and indicates which one is currently visible. For example, Weather uses a page control to indicate movement between people’s saved locations. If you show a page control with a scroll view, don’t show the scrolling indicator on the same axis to avoid confusing people with redundant controls.
 
 ### macOS
 
@@ -104,7 +104,7 @@ In views that support Look to Scroll, people can scroll using only their eyes. S
 
 **Prefer vertically scrolling content.** People are accustomed to using the Digital Crown to navigate to and within apps on Apple Watch. If your app contains a single list or content view, rotating the Digital Crown scrolls vertically when your app’s content is taller than the height of the display.
 
-**Use tab views to provide page-by-page scrolling.** watchOS displays tab views as pages. If you place tab views in a vertical stack, people can rotate the Digital Crown to move vertically through full-screen pages of content. In this scenario, the system displays a page indicator next to the Digital Crown that shows people where they are in the content, both within the current page and within a set of pages. For guidance, see [Tab views](../Layout%20and%20organization/Tab%20views.md).
+**Use tab views to provide page-by-page scrolling.** watchOS displays tab views as pages. If you place tab views in a vertical stack, people can rotate the Digital Crown to move vertically through full-screen pages of content. In this scenario, the system displays a page indicator next to the Digital Crown that shows people where they are in the content, both within the current page and within a set of pages. For guidance, see [Tab views](Tab-views).
 
 **When displaying paged content, consider limiting the content of an individual page to a single screen height.** Embracing this constraint clarifies the purpose of each page, helping you create a more glanceable design. However, if your app has long pages, people can still use the Digital Crown both to navigate between shorter pages and to scroll content in a longer page because the page indicator expands into a scroll indicator when necessary. Use variable-height pages judiciously and place them after fixed-height pages when possible.
 
@@ -112,11 +112,11 @@ In views that support Look to Scroll, people can scroll using only their eyes. S
 
 #### Related
 
-[Page controls](Page%20controls.md)
+[Page controls](Page-controls)
 
-[Gestures](../../Inputs/Gestures.md)
+[Gestures](Gestures)
 
-[Pointing devices](../../Inputs/Pointing%20devices.md)
+[Pointing devices](Pointing-devices)
 
 #### Developer documentation
 

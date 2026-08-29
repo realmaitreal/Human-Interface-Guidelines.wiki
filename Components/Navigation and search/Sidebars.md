@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Navigation and search](../Navigation%20and%20search.md) › **Sidebars**
+[Human Interface Guidelines](Home) › [Components](Components) › [Navigation and search](Navigation-and-search) › **Sidebars**
 
 # Sidebars
 
@@ -10,7 +10,7 @@
 
 ![A stylized representation of the top portion of a window's sidebar displaying a section and some folders. The image is tinted red to subtly reflect the red in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/components-sidebar-intro@2x.png)
 
-A sidebar requires a large amount of vertical and horizontal space. When space is limited or you want to devote more of the screen to other information or functionality, a more compact control such as a tab bar may provide a better navigation experience. For many apps, you don’t need to choose between a tab bar or sidebar for navigation; instead, you can adopt a style of tab bar that provides both. For guidance, see [Tab bars](Tab%20bars.md) and [Layout](../../Foundations/Layout.md).
+A sidebar requires a large amount of vertical and horizontal space. When space is limited or you want to devote more of the screen to other information or functionality, a more compact control such as a tab bar may provide a better navigation experience. For many apps, you don’t need to choose between a tab bar or sidebar for navigation; instead, you can adopt a style of tab bar that provides both. For guidance, see [Tab bars](Tab-bars) and [Layout](Layout).
 
 ## Best practices
 
@@ -37,9 +37,9 @@ A sidebar requires a large amount of vertical and horizontal space. When space i
 
 **When possible, let people customize the contents of a sidebar.** A sidebar lets people navigate to important areas in your app, so it works well when people can decide which areas are most important and in what order they appear.
 
-**Group hierarchy with disclosure controls if your app has a lot of content.** Using [Disclosure controls](../Layout%20and%20organization/Disclosure%20controls.md) helps keep the sidebar’s vertical space to a manageable level.
+**Group hierarchy with disclosure controls if your app has a lot of content.** Using [Disclosure controls](Disclosure-controls) helps keep the sidebar’s vertical space to a manageable level.
 
-**Consider using familiar symbols to represent items in the sidebar.** [SF Symbols](../../Foundations/SF%20Symbols.md) provides a wide range of customizable symbols you can use to represent items in your app. If you need to use a custom icon, consider creating a [Custom symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols#Custom-symbols) rather than using a bitmap image. Download the SF Symbols app from [Apple Design Resources](https://developer.apple.com/design/resources/#sf-symbols).
+**Consider using familiar symbols to represent items in the sidebar.** [SF Symbols](SF-Symbols) provides a wide range of customizable symbols you can use to represent items in your app. If you need to use a custom icon, consider creating a [Custom symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols#Custom-symbols) rather than using a bitmap image. Download the SF Symbols app from [Apple Design Resources](https://developer.apple.com/design/resources/#sf-symbols).
 
 **Consider letting people hide the sidebar.** People sometimes want to hide the sidebar to create more room for content details or to reduce distraction. When possible, let people hide and show the sidebar using the platform-specific interactions they already know. For example, in iPadOS, people expect to use the built-in edge swipe gesture; in macOS, you can include a show/hide button or add Show Sidebar and Hide Sidebar commands to your app’s View menu. In visionOS, a window typically expands to accommodate a sidebar, so people rarely need to hide it. Avoid hiding the sidebar by default to ensure that it remains discoverable.
 
@@ -61,7 +61,7 @@ When you use the [sidebarAdaptable](https://developer.apple.com/documentation/sw
 >
 > To display a sidebar only, use [NavigationSplitView](https://developer.apple.com/documentation/swiftui/navigationsplitview) to present a sidebar in the primary pane of a split view, or use [UISplitViewController](https://developer.apple.com/documentation/uikit/uisplitviewcontroller).
 
-**Consider using a tab bar first.** A tab bar provides more space to feature content, and offers enough flexibility to navigate between many apps’ main areas. If you need to expose more areas than fit in a tab bar, the tab bar’s convertible sidebar-style appearance can provide access to content that people use less frequently. For guidance, see [Tab bars](Tab%20bars.md).
+**Consider using a tab bar first.** A tab bar provides more space to feature content, and offers enough flexibility to navigate between many apps’ main areas. If you need to expose more areas than fit in a tab bar, the tab bar’s convertible sidebar-style appearance can provide access to content that people use less frequently. For guidance, see [Tab bars](Tab-bars).
 
 **If necessary, apply the correct appearance to a sidebar.** If you’re not using SwiftUI to create a sidebar, you can use the [UICollectionLayoutListConfiguration.Appearance.sidebar](https://developer.apple.com/documentation/uikit/uicollectionlayoutlistconfiguration-swift.struct/appearance-swift.enum/sidebar) appearance of a collection view list layout. For developer guidance, see [UICollectionLayoutListConfiguration.Appearance](https://developer.apple.com/documentation/uikit/uicollectionlayoutlistconfiguration-swift.struct/appearance-swift.enum).
 
@@ -83,11 +83,11 @@ A sidebar’s row height, text, and glyph size depend on its overall size, which
 
 #### Related
 
-[Split views](../Layout%20and%20organization/Split%20views.md)
+[Split views](Split-views)
 
-[Tab bars](Tab%20bars.md)
+[Tab bars](Tab-bars)
 
-[Layout](../../Foundations/Layout.md)
+[Layout](Layout)
 
 #### Developer documentation
 

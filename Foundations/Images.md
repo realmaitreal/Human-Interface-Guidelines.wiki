@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Images**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Images**
 
 # Images
 
@@ -41,7 +41,7 @@ When creating bitmap images, you specify a *scale factor* which determines the r
 </tr>
 </table>
 
-**Provide high-resolution assets for all bitmap images in your app, for every device you support.** As you add each image to your project’s asset catalog, identify its scale factor by appending “@1x,” “@2x,” or “@3x” to its filename. Use the following values for guidance; for additional scale factors, see [Layout](Layout.md).
+**Provide high-resolution assets for all bitmap images in your app, for every device you support.** As you add each image to your project’s asset catalog, identify its scale factor by appending “@1x,” “@2x,” or “@3x” to its filename. Use the following values for guidance; for additional scale factors, see [Layout](Layout).
 
 | Platform | Scale factors |
 | --- | --- |
@@ -90,7 +90,7 @@ A *layered image* consists of two to five distinct layers that come together to 
 
 > **Important**
 >
-> Your tvOS [tvOS](https://developer.apple.com/design/human-interface-guidelines/app-icons#tvOS) must use a layered image. For other focusable images in your app, including [Top Shelf](../Components/System%20experiences/Top%20Shelf.md) images, layered images are strongly encouraged, but optional.
+> Your tvOS [tvOS](https://developer.apple.com/design/human-interface-guidelines/app-icons#tvOS) must use a layered image. For other focusable images in your app, including [Top Shelf](Top-Shelf) images, layered images are strongly encouraged, but optional.
 
 You can embed layered images in your app or retrieve them from a content server at runtime. For guidance on adding layered images to your app, see the [Parallax Previewer User Guide](https://help.apple.com/itc/parallaxpreviewer/).
 
@@ -108,7 +108,7 @@ You can embed layered images in your app or retrieve them from a content server 
 
 **Keep layering simple and subtle.** Parallax is designed to be almost unnoticeable. Excessive 3D effects can appear unrealistic and jarring. Keep depth simple to bring your content to life and add delight.
 
-**Leave a safe zone around the foreground layers of your image.** When focused, content on some layers may be cropped as the layered image scales and moves. To ensure that essential content is always visible, keep it within a safe zone. For guidance, see [App icons](App%20icons.md).
+**Leave a safe zone around the foreground layers of your image.** When focused, content on some layers may be cropped as the layered image scales and moves. To ensure that essential content is always visible, keep it within a safe zone. For guidance, see [App icons](App-icons).
 
 **Always preview layered images.** To ensure your layered images look great on Apple TV, preview them throughout your design process using Xcode, the Parallax Previewer app for macOS, or the Parallax Exporter plug-in for Adobe Photoshop. Pay special attention as scaling and clipping occur, and readjust your images as needed to keep important content safe. After your layered images are final, preview them on an actual TV for the most accurate representation of what people will see. To download Parallax Previewer and Parallax Exporter, see [Resources](https://developer.apple.com/design/resources/#parallax-previewer).
 

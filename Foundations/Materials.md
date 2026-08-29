@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Materials**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Materials**
 
 # Materials
 
@@ -18,7 +18,7 @@ Apple platforms feature two types of materials: Liquid Glass, and standard mater
 
 Liquid Glass forms a distinct functional layer for controls and navigation elements — like tab bars and sidebars — that floats above the content layer, establishing a clear visual hierarchy between functional elements and content. Liquid Glass allows content to scroll and peek through from beneath these elements to give the interface a sense of dynamism and depth, all while maintaining legibility for controls and navigation.
 
-**Don’t use Liquid Glass in the content layer.** Liquid Glass works best when it provides a clear distinction between interactive elements and content, and including it in the content layer can result in unnecessary complexity and a confusing visual hierarchy. Instead, use [Standard materials](https://developer.apple.com/design/human-interface-guidelines/materials#Standard-materials) for elements in the content layer, such as app backgrounds. An exception to this is for controls in the content layer with a transient interactive element like [Sliders](../Components/Selection%20and%20input/Sliders.md) and [Toggles](../Components/Selection%20and%20input/Toggles.md); in these cases, the element takes on a Liquid Glass appearance to emphasize its interactivity when a person activates it.
+**Don’t use Liquid Glass in the content layer.** Liquid Glass works best when it provides a clear distinction between interactive elements and content, and including it in the content layer can result in unnecessary complexity and a confusing visual hierarchy. Instead, use [Standard materials](https://developer.apple.com/design/human-interface-guidelines/materials#Standard-materials) for elements in the content layer, such as app backgrounds. An exception to this is for controls in the content layer with a transient interactive element like [Sliders](Sliders) and [Toggles](Toggles); in these cases, the element takes on a Liquid Glass appearance to emphasize its interactivity when a person activates it.
 
 **Use Liquid Glass effects sparingly.** Standard components from system frameworks pick up the appearance and behavior of this material automatically. If you apply Liquid Glass effects to a custom control, do so sparingly. Liquid Glass seeks to bring attention to the underlying content, and overusing this material in multiple custom controls can provide a subpar user experience by distracting from that content. Limit these effects to the most important functional elements in your app. For developer guidance, see [Applying Liquid Glass to custom views](https://developer.apple.com/documentation/swiftui/applying-liquid-glass-to-custom-views).
 
@@ -248,11 +248,11 @@ visionOS defines three vibrancy values that help you communicate a hierarchy of 
 
 #### Related
 
-[Color](Color.md)
+[Color](Color)
 
-[Accessibility](Accessibility.md)
+[Accessibility](Accessibility)
 
-[Dark Mode](Dark%20Mode.md)
+[Dark Mode](Dark-Mode)
 
 #### Developer documentation
 

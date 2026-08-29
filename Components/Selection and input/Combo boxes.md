@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Selection and input](../Selection%20and%20input.md) › **Combo boxes**
+[Human Interface Guidelines](Home) › [Components](Components) › [Selection and input](Selection-and-input) › **Combo boxes**
 
 # Combo boxes
 
@@ -12,13 +12,13 @@ People can enter a custom value into the field or click the button to choose fro
 
 **Populate the field with a meaningful default value from the list.** Although the field can be empty by default, it’s best when the default value refers to the hidden choices. The default value doesn’t have to be the first item in the list.
 
-**Use an introductory label to let people know what types of items to expect.** Generally, use title-style capitalization for labels and end them with a colon. For related guidance, see [Labels](../Layout%20and%20organization/Labels.md).
+**Use an introductory label to let people know what types of items to expect.** Generally, use title-style capitalization for labels and end them with a colon. For related guidance, see [Labels](Labels).
 
 **Provide relevant choices.** People appreciate the ability to enter a custom value, as well as the convenience of choosing from a list of the most likely choices.
 
 **Make sure list items aren’t wider than the text field.** If an item is too wide, the text field might truncate it, which is hard for people to read.
 
-For guidance, see [Text fields](Text%20fields.md) and [Pull-down buttons](../Menus%20and%20actions/Pull-down%20buttons.md).
+For guidance, see [Text fields](Text-fields) and [Pull-down buttons](Pull-down-buttons).
 
 ## Platform considerations
 
@@ -28,9 +28,9 @@ For guidance, see [Text fields](Text%20fields.md) and [Pull-down buttons](../Men
 
 #### Related
 
-[Text fields](Text%20fields.md)
+[Text fields](Text-fields)
 
-[Pull-down buttons](../Menus%20and%20actions/Pull-down%20buttons.md)
+[Pull-down buttons](Pull-down-buttons)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Drag and drop**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Drag and drop**
 
 # Drag and drop
 

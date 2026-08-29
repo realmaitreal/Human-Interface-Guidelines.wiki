@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **HealthKit**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **HealthKit**
 
 # HealthKit
 
@@ -98,7 +98,7 @@ The Apple Health icon shows that an app works with HealthKit and the Health app.
 
 [Works with Apple Health](https://developer.apple.com/health-fitness/works-with-apple-health/)
 
-[Activity rings](../Components/Status/Activity%20rings.md)
+[Activity rings](Activity-rings)
 
 [Apple Design Resources](https://developer.apple.com/design/resources/#technologies)
 

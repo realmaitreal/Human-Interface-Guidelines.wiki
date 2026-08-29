@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Layout and organization](../Layout%20and%20organization.md) › **Lockups**
+[Human Interface Guidelines](Home) › [Components](Components) › [Layout and organization](Layout-and-organization) › **Lockups**
 
 # Lockups
 
@@ -12,7 +12,7 @@ According to the needs of your app, you can combine four types of lockup: cards,
 
 ## Best practices
 
-**Allow adequate space between lockups.** A focused lockup expands in size, so leave enough room between lockups to avoid overlapping or displacing other lockups. For guidance, see [Layout](../../Foundations/Layout.md).
+**Allow adequate space between lockups.** A focused lockup expands in size, so leave enough room between lockups to avoid overlapping or displacing other lockups. For guidance, see [Layout](Layout).
 
 ![An illustration showing three rows of five equally spaced lockups. In each row, the middle lockup is in focus and slightly larger than the others.](https://developer.apple.com/tutorials/images/com.apple.HIG/lockups-generic@2x.png)
 
@@ -50,7 +50,7 @@ For developer guidance, see [TVMonogramContentView](https://developer.apple.com/
 
 ## Posters
 
-Posters consist of an image and an optional title and subtitle, which are hidden until the poster comes into focus. Posters can be any size, but the size needs to be appropriate for their content. For related guidance, see [Image views](../Content/Image%20views.md).
+Posters consist of an image and an optional title and subtitle, which are hidden until the poster comes into focus. Posters can be any size, but the size needs to be appropriate for their content. For related guidance, see [Image views](Image-views).
 
 ![An illustration of an Apple TV screen that shows a row of several posters near the bottom edge. One poster is focused and below it is placeholder content that represents a line of text.](https://developer.apple.com/tutorials/images/com.apple.HIG/lockups-poster@2x.png)
 
@@ -64,9 +64,9 @@ For developer guidance, see [TVPosterView](https://developer.apple.com/documenta
 
 #### Related
 
-[Designing for tvOS](../../Getting%20started/Designing%20for%20tvOS.md)
+[Designing for tvOS](Designing-for-tvOS)
 
-[Layout](../../Foundations/Layout.md)
+[Layout](Layout)
 
 #### Developer documentation
 

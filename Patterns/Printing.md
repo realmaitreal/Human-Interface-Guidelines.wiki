@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Printing**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Printing**
 
 # Printing
 
@@ -8,7 +8,7 @@
 
 ## Best practices
 
-**Make printing discoverable.** Help people find your print action by placing it in standard system locations. For example, include a Print item in your macOS app’s File menu; in your iOS or iPadOS app, add a toolbar button that opens an [action sheet](../Components/Presentation/Action%20sheets.md). If your macOS app has a toolbar, you might want to put a Print button there, too, but consider making it an optional button that people can add when they customize the toolbar.
+**Make printing discoverable.** Help people find your print action by placing it in standard system locations. For example, include a Print item in your macOS app’s File menu; in your iOS or iPadOS app, add a toolbar button that opens an [action sheet](Action-sheets). If your macOS app has a toolbar, you might want to put a Print button there, too, but consider making it an optional button that people can add when they customize the toolbar.
 
 **Present a printing option only when it’s possible.** If there’s nothing onscreen to print, or no printers are available, dim the Print item in a macOS app’s File menu and remove the Print action from the Action sheet in an iOS or iPadOS app. If you implement a custom print button, dim or hide it when printing isn’t possible.
 
@@ -36,7 +36,7 @@
 
 #### Related
 
-[File management](File%20management.md)
+[File management](File-management)
 
 [File menu](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar#File-menu)
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Onboarding**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Onboarding**
 
 # Onboarding
 
@@ -10,7 +10,7 @@
 
 ![A sketch of a waving hand, suggesting a gesture of welcoming. The image is overlaid with rectangular and circular grid lines and is tinted orange to subtly reflect the orange in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-onboarding-intro@2x.png)
 
-Ideally, people can understand your app or game simply by experiencing it, but if onboarding is necessary, design a flow that’s fast, fun, and optional. When available, onboarding occurs after [Launching](Launching.md) is complete — it isn’t part of the launch experience.
+Ideally, people can understand your app or game simply by experiencing it, but if onboarding is necessary, design a flow that’s fast, fun, and optional. When available, onboarding occurs after [Launching](Launching) is complete — it isn’t part of the launch experience.
 
 ## Best practices
 
@@ -28,7 +28,7 @@ Ideally, people can understand your app or game simply by experiencing it, but i
 
 **Briefly display a splash screen if necessary.** If you need to include a splash screen, design a beautiful graphic that communicates succinctly. Aim to display your splash screen just long enough for people to absorb the information at a glance without feeling that it’s delaying their experience.
 
-**Don’t let large downloads hinder onboarding.** People want to start using your app or game immediately after first launching it, whether they participate in an onboarding flow or skip it. Consider including enough media and other content in your software package to prevent people from having to wait for downloads to complete before they can start interacting with your app or game. For guidance, see [Launching](Launching.md).
+**Don’t let large downloads hinder onboarding.** People want to start using your app or game immediately after first launching it, whether they participate in an onboarding flow or skip it. Consider including enough media and other content in your software package to prevent people from having to wait for downloads to complete before they can start interacting with your app or game. For guidance, see [Launching](Launching).
 
 **Avoid displaying licensing details within your onboarding flow.** Let the App Store display agreements and disclaimers so people can read them before downloading your app or game. If you must include these items within the onboarding flow, integrate them in a balanced way that doesn’t disrupt the experience.
 
@@ -48,11 +48,11 @@ Ideally, people can understand your app or game simply by experiencing it, but i
 
 #### Related
 
-[Launching](Launching.md)
+[Launching](Launching)
 
-[Feedback](Feedback.md)
+[Feedback](Feedback)
 
-[Offering help](Offering%20help.md)
+[Offering help](Offering-help)
 
 #### Videos
 

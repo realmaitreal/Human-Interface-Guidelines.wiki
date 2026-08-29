@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Maps**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Maps**
 
 # Maps
 
@@ -107,11 +107,11 @@ The system defines several place card styles, which specify the size, appearance
 - The *automatic* style lets the system determine the place card style based on the size of your map view.
 - The *callout* style displays a place card in a popover style next to the selected place. You can further specify the style of a callout — the *full* callout style displays a large, detailed place card, and the *compact* callout style displays a space-saving, more concise place card. If you don’t specify a callout style, the system defaults to the *automatic* callout style, which determines the callout style based on your map’s view size.
 - The *caption* style displays an “Open in Apple Maps” link.
-- The *sheet* style displays a place card in a [sheet](../Components/Presentation/Sheets.md).
+- The *sheet* style displays a place card in a [sheet](Sheets).
 
 For developer guidance, see [MapItemDetailSelectionAccessoryStyle](https://developer.apple.com/documentation/mapkit/mapitemdetailselectionaccessorystyle), [MKSelectionAccessory.MapItemDetailPresentationStyle](https://developer.apple.com/documentation/mapkit/mkselectionaccessory/mapitemdetailpresentationstyle), and [PlaceSelectionAccessoryStyle](https://developer.apple.com/documentation/mapkitjs/placeselectionaccessorystyle).
 
-Full callout style place cards appear differently depending on a person’s device. The system presents the full callout style place card in a popover style in iPadOS and macOS, and as a [sheet](../Components/Presentation/Sheets.md) in iOS.
+Full callout style place cards appear differently depending on a person’s device. The system presents the full callout style place card in a popover style in iPadOS and macOS, and as a [sheet](Sheets) in iOS.
 
 ![A screenshot of the full callout style place card in a map on iPhone. The place card appears as a sheet from the bottom edge of the device.](https://developer.apple.com/tutorials/images/com.apple.HIG/maps-place-card-iphone-full@2x.png)
 

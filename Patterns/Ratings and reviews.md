@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Ratings and reviews**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Ratings and reviews**
 
 # Ratings and reviews
 

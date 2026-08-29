@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Navigation and search](../Navigation%20and%20search.md) › **Search fields**
+[Human Interface Guidelines](Home) › [Components](Components) › [Navigation and search](Navigation-and-search) › **Search fields**
 
 # Search fields
 
@@ -12,7 +12,7 @@
 
 A search field is an editable text field that displays a Search icon, a Clear button, and placeholder text where people can enter what they are searching for. Search fields can use a [Scope bars and tokens](https://developer.apple.com/design/human-interface-guidelines/search-fields#Scope-bars-and-tokens) as well as [Scope bars and tokens](https://developer.apple.com/design/human-interface-guidelines/search-fields#Scope-bars-and-tokens) to help filter and refine the scope of their search. Across each platform, there are different patterns for accessing search based on the goals and design of your app.
 
-For developer guidance, see [Adding a search interface to your app](https://developer.apple.com/documentation/swiftui/adding-a-search-interface-to-your-app); for guidance related to systemwide search, see [Searching](../../Patterns/Searching.md).
+For developer guidance, see [Adding a search interface to your app](https://developer.apple.com/documentation/swiftui/adding-a-search-interface-to-your-app); for guidance related to systemwide search, see [Searching](Searching).
 
 ## Best practices
 
@@ -39,7 +39,7 @@ Scope bars and tokens are components you can use to let someone narrow the param
 
 **Default to a broader scope and let people refine it as they need.** A broader scope provides context for the full set of available results, which helps guide people in a useful direction when they choose to narrow the scope.
 
-**Use tokens to filter by common search terms or items.** When you define a token, the term it represents gains a visual treatment that encapsulates it, indicating that people can select and edit it as a single item. Tokens can clarify a search term, like filtering by a specific contact in Mail, or focus a search to a specific set of attributes, like filtering by photos in Messages. For the related macOS component, see [Token fields](Token%20fields.md).
+**Use tokens to filter by common search terms or items.** When you define a token, the term it represents gains a visual treatment that encapsulates it, indicating that people can select and edit it as a single item. Tokens can clarify a search term, like filtering by a specific contact in Mail, or focus a search to a specific set of attributes, like filtering by photos in Messages. For the related macOS component, see [Token fields](Token-fields).
 
 **Consider pairing tokens with search suggestions.** People may not know which tokens are available, so pairing them with search suggestions can help people learn how to use them.
 
@@ -172,9 +172,9 @@ When someone taps the search field, the system displays a text-input control tha
 
 #### Related
 
-[Searching](../../Patterns/Searching.md)
+[Searching](Searching)
 
-[Token fields](Token%20fields.md)
+[Token fields](Token-fields)
 
 #### Developer documentation
 

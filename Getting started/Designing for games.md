@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Getting started](../Getting%20started.md) › **Designing for games**
+[Human Interface Guidelines](Home) › [Getting started](Getting-started) › **Designing for games**
 
 # Designing for games
 
@@ -10,38 +10,38 @@
 
 ![A stylized representation of a game controller shown on top of a grid. The image is overlaid with rectangular and circular grid lines and is tinted green to subtly reflect the green in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/platforms-games-intro@2x.png)
 
-As you create or adapt a game for Apple platforms, learn how to integrate the fundamental platform characteristics and patterns that help your game feel at home on all Apple devices. To learn what makes each platform unique, see [Designing for iOS](Designing%20for%20iOS.md), [Designing for iPadOS](Designing%20for%20iPadOS.md), [Designing for macOS](Designing%20for%20macOS.md), [Designing for tvOS](Designing%20for%20tvOS.md), [Designing for visionOS](Designing%20for%20visionOS.md), and [Designing for watchOS](Designing%20for%20watchOS.md). For developer guidance, see [Games Pathway](https://developer.apple.com/games/pathway/).
+As you create or adapt a game for Apple platforms, learn how to integrate the fundamental platform characteristics and patterns that help your game feel at home on all Apple devices. To learn what makes each platform unique, see [Designing for iOS](Designing-for-iOS), [Designing for iPadOS](Designing-for-iPadOS), [Designing for macOS](Designing-for-macOS), [Designing for tvOS](Designing-for-tvOS), [Designing for visionOS](Designing-for-visionOS), and [Designing for watchOS](Designing-for-watchOS). For developer guidance, see [Games Pathway](https://developer.apple.com/games/pathway/).
 
 ## Jump into gameplay
 
-**Let people play as soon as installation completes.**  You don’t want a player’s first experience with your game to be waiting for a lengthy download. Include as much playable content as you can in your game’s initial installation while keeping the download time to 30 minutes or less. Download additional content in the background. For guidance, see [Loading](../Patterns/Loading.md).
+**Let people play as soon as installation completes.**  You don’t want a player’s first experience with your game to be waiting for a lengthy download. Include as much playable content as you can in your game’s initial installation while keeping the download time to 30 minutes or less. Download additional content in the background. For guidance, see [Loading](Loading).
 
-**Provide great default settings.**  People appreciate being able to start playing without first having to change a lot of settings. Use information about a player’s device to choose the best defaults for your game, such as the device resolution that makes your graphics look great, automatic recognition of paired accessories and game controllers, and the player’s accessibility settings. Also, make sure your game supports the platform’s most common interaction methods. For guidance, see [Settings](../Patterns/Settings.md).
+**Provide great default settings.**  People appreciate being able to start playing without first having to change a lot of settings. Use information about a player’s device to choose the best defaults for your game, such as the device resolution that makes your graphics look great, automatic recognition of paired accessories and game controllers, and the player’s accessibility settings. Also, make sure your game supports the platform’s most common interaction methods. For guidance, see [Settings](Settings).
 
-**Teach through play.**  Players often learn better when they discover new information and mechanics in the context of your game’s world, so it can work well to integrate configuration and onboarding flows into a playable tutorial that engages people quickly and helps them feel successful right away. If you also have a written tutorial, consider offering it as a resource players can refer to when they have questions instead of making it a prerequisite for gameplay. For guidance, see [Onboarding](../Patterns/Onboarding.md).
+**Teach through play.**  Players often learn better when they discover new information and mechanics in the context of your game’s world, so it can work well to integrate configuration and onboarding flows into a playable tutorial that engages people quickly and helps them feel successful right away. If you also have a written tutorial, consider offering it as a resource players can refer to when they have questions instead of making it a prerequisite for gameplay. For guidance, see [Onboarding](Onboarding).
 
-**Defer requests until the right time.**  You don’t want to bombard people with too many requests before they start playing, but if your game uses certain sensors on an Apple device or personalizes gameplay by accessing data like hand-tracking, you must first get the player’s permission (for guidance, see [Privacy](../Foundations/Privacy.md)). To help people understand why you’re making such a request, integrate it into the scenario that requires the data. For example, you could ask permission to track a player’s hands between an initial cutscene and the first time they can use their hands to control the action. Also, make sure people spend quality time with your game before you ask them for a rating or review (for guidance, see [Ratings and reviews](../Patterns/Ratings%20and%20reviews.md)).
+**Defer requests until the right time.**  You don’t want to bombard people with too many requests before they start playing, but if your game uses certain sensors on an Apple device or personalizes gameplay by accessing data like hand-tracking, you must first get the player’s permission (for guidance, see [Privacy](Privacy)). To help people understand why you’re making such a request, integrate it into the scenario that requires the data. For example, you could ask permission to track a player’s hands between an initial cutscene and the first time they can use their hands to control the action. Also, make sure people spend quality time with your game before you ask them for a rating or review (for guidance, see [Ratings and reviews](Ratings-and-reviews)).
 
 <table>
 <tr>
 <td valign="top">
 
-<a href="../Patterns/Launching.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-launching-thumbnail@2x.png" alt="A sketch of a square containing an arrow pointing to the upper-right corner, suggesting a transition to a new state. The image is tinted orange to subtly reflect the orange in the original six-color Apple logo." width="100%"></a>  
-**[Launching](../Patterns/Launching.md)**  
+<a href="Launching"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-launching-thumbnail@2x.png" alt="A sketch of a square containing an arrow pointing to the upper-right corner, suggesting a transition to a new state. The image is tinted orange to subtly reflect the orange in the original six-color Apple logo." width="100%"></a>  
+**[Launching](Launching)**  
 A streamlined launch experience helps people start using your app or game immediately.
 
 </td>
 <td valign="top">
 
-<a href="../Patterns/Onboarding.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-onboarding-thumbnail@2x.png" alt="A sketch of a waving hand, suggesting a gesture of welcoming. The image is tinted orange to subtly reflect the orange in the original six-color Apple logo." width="100%"></a>  
-**[Onboarding](../Patterns/Onboarding.md)**  
+<a href="Onboarding"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-onboarding-thumbnail@2x.png" alt="A sketch of a waving hand, suggesting a gesture of welcoming. The image is tinted orange to subtly reflect the orange in the original six-color Apple logo." width="100%"></a>  
+**[Onboarding](Onboarding)**  
 Onboarding can help people get a quick start using your app or game.
 
 </td>
 <td valign="top">
 
-<a href="../Patterns/Loading.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-loading-thumbnail@2x.png" alt="A sketch of a spinning indeterminate activity indicator, suggesting data loading. The image is tinted orange to subtly reflect the orange in the original six-color Apple logo." width="100%"></a>  
-**[Loading](../Patterns/Loading.md)**  
+<a href="Loading"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-loading-thumbnail@2x.png" alt="A sketch of a spinning indeterminate activity indicator, suggesting data loading. The image is tinted orange to subtly reflect the orange in the original six-color Apple logo." width="100%"></a>  
+**[Loading](Loading)**  
 The best content-loading experience finishes before people become aware of it.
 
 </td>
@@ -50,7 +50,7 @@ The best content-loading experience finishes before people become aware of it.
 
 ## Look stunning on every display
 
-**Make sure text is always legible.**  When game text is hard to read, people can struggle to follow the narrative, understand important instructions and information, and stay engaged in the experience. To keep text comfortably legible on each device, ensure that it contrasts well with the background and uses at least the recommended minimum text size in each platform. For guidance, see [Typography](../Foundations/Typography.md); for developer guidance, see [Adapting your game interface for smaller screens](https://developer.apple.com/documentation/metal/adapting-your-game-interface-for-smaller-screens).
+**Make sure text is always legible.**  When game text is hard to read, people can struggle to follow the narrative, understand important instructions and information, and stay engaged in the experience. To keep text comfortably legible on each device, ensure that it contrasts well with the background and uses at least the recommended minimum text size in each platform. For guidance, see [Typography](Typography); for developer guidance, see [Adapting your game interface for smaller screens](https://developer.apple.com/documentation/metal/adapting-your-game-interface-for-smaller-screens).
 
 | Platform | Default text size | Minimum text size |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ The best content-loading experience finishes before people become aware of it.
 | visionOS | 17 pt | 12 pt |
 | watchOS | 16 pt | 12 pt |
 
-**Make sure buttons are always easy to use.**  Buttons that are too small or too close together can frustrate players and make gameplay less fun. Each platform defines a recommended minimum button size based on its default interaction method. For example, buttons in iOS must be at least 44x44 pt to accommodate touch interaction. For guidance, see [Buttons](../Components/Menus%20and%20actions/Buttons.md).
+**Make sure buttons are always easy to use.**  Buttons that are too small or too close together can frustrate players and make gameplay less fun. Each platform defines a recommended minimum button size based on its default interaction method. For example, buttons in iOS must be at least 44x44 pt to accommodate touch interaction. For guidance, see [Buttons](Buttons).
 
 | Platform | Default button size | Minimum button size |
 | --- | --- | --- |
@@ -70,34 +70,34 @@ The best content-loading experience finishes before people become aware of it.
 | visionOS | 60x60 pt | 28x28 pt |
 | watchOS | 44x44 pt | 28x28 pt |
 
-**Prefer resolution-independent textures and graphics.**  If creating resolution-independent assets isn’t possible, match the resolution of your game to the resolution of the device. In visionOS, prefer vector-based art that can continue to look good when the system dynamically scales it as people view it from different distances and angles. For guidance, see [Images](../Foundations/Images.md).
+**Prefer resolution-independent textures and graphics.**  If creating resolution-independent assets isn’t possible, match the resolution of your game to the resolution of the device. In visionOS, prefer vector-based art that can continue to look good when the system dynamically scales it as people view it from different distances and angles. For guidance, see [Images](Images).
 
-**Integrate device features into your layout.**  For example, a device may have rounded corners or a camera housing that can affect parts of your interface. To help your game look at home on each device, accommodate such features during layout, relying on platform-provided safe areas when possible (for developer guidance, see [Positioning content relative to the safe area](https://developer.apple.com/documentation/uikit/positioning-content-relative-to-the-safe-area)). For guidance, see [Layout](../Foundations/Layout.md); for templates that include safe-area guides, see [Apple Design Resources](https://developer.apple.com/design/resources/).
+**Integrate device features into your layout.**  For example, a device may have rounded corners or a camera housing that can affect parts of your interface. To help your game look at home on each device, accommodate such features during layout, relying on platform-provided safe areas when possible (for developer guidance, see [Positioning content relative to the safe area](https://developer.apple.com/documentation/uikit/positioning-content-relative-to-the-safe-area)). For guidance, see [Layout](Layout); for templates that include safe-area guides, see [Apple Design Resources](https://developer.apple.com/design/resources/).
 
 **Make sure in-game menus adapt to different aspect ratios.**  Games need to look good and behave well at various aspect ratios, such as 16:10, 19.5:9, and 4:3. In particular, in-game menus need to remain legible and easy to use on every device — and, if you support them, in both orientations on iPhone and iPad — without obscuring other content. To help ensure your in-game menus render correctly, consider using dynamic layouts that rely on relative constraints to adjust to different contexts. Avoid fixed layouts as much as possible, and aim to create a custom, device-specific layout only when necessary. For guidance, see [In-game menus](https://developer.apple.com/design/human-interface-guidelines/menus#In-game-menus).
 
-**Design for the full-screen experience.**  People often enjoy playing a game in a distraction-free, full-screen context. In macOS, iOS, and iPadOS, full-screen mode lets people hide other apps and parts of the system UI; in visionOS, a game running in a Full Space can completely surround people, transporting them somewhere else. For guidance, see [Going full screen](../Patterns/Going%20full%20screen.md).
+**Design for the full-screen experience.**  People often enjoy playing a game in a distraction-free, full-screen context. In macOS, iOS, and iPadOS, full-screen mode lets people hide other apps and parts of the system UI; in visionOS, a game running in a Full Space can completely surround people, transporting them somewhere else. For guidance, see [Going full screen](Going-full-screen).
 
 <table>
 <tr>
 <td valign="top">
 
-<a href="../Foundations/Layout.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-layout-thumbnail@2x.png" alt="A sketch of a small rectangle in the upper-left quadrant of a larger rectangle, suggesting the position of a user interface element within a window. The image is overlaid with rectangular and circular grid lines and is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[Layout](../Foundations/Layout.md)**  
+<a href="Layout"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-layout-thumbnail@2x.png" alt="A sketch of a small rectangle in the upper-left quadrant of a larger rectangle, suggesting the position of a user interface element within a window. The image is overlaid with rectangular and circular grid lines and is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[Layout](Layout)**  
 A consistent layout that adapts to various contexts makes your experience more approachable and helps people enjoy their favorite apps and games on all their devices.
 
 </td>
 <td valign="top">
 
-<a href="../Foundations/Typography.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-typography-thumbnail@2x.png" alt="A sketch of a small letter A to the left of a large letter A, suggesting the use of typography to convey hierarchical information. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[Typography](../Foundations/Typography.md)**  
+<a href="Typography"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-typography-thumbnail@2x.png" alt="A sketch of a small letter A to the left of a large letter A, suggesting the use of typography to convey hierarchical information. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[Typography](Typography)**  
 Your typographic choices can help you display legible text, convey an information hierarchy, communicate important content, and express your brand or style.
 
 </td>
 <td valign="top">
 
-<a href="../Patterns/Going%20full%20screen.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-going-full-screen-thumbnail@2x.png" alt="A sketch of two outward-pointing arrows arranged in a vertical line extending from the upper-left to the bottom-right, suggesting expansion. The image is tinted orange to subtly reflect the orange in the original six-color Apple logo." width="100%"></a>  
-**[Going full screen](../Patterns/Going%20full%20screen.md)**  
+<a href="Going-full-screen"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-going-full-screen-thumbnail@2x.png" alt="A sketch of two outward-pointing arrows arranged in a vertical line extending from the upper-left to the bottom-right, suggesting expansion. The image is tinted orange to subtly reflect the orange in the original six-color Apple logo." width="100%"></a>  
+**[Going full screen](Going-full-screen)**  
 iPhone, iPad, and Mac offer full-screen modes that let people expand a window to fill the screen, hiding system controls and providing a distraction-free environment.
 
 </td>
@@ -125,22 +125,22 @@ iPhone, iPad, and Mac offer full-screen modes that let people expand a window to
 <tr>
 <td valign="top">
 
-<a href="../Inputs/Game%20controls.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/inputs-game-controls-thumbnail@2x.png" alt="A sketch of a D-pad control from a game controller, suggesting gameplay. The image is tinted purple to subtly reflect the purple in the original six-color Apple logo." width="100%"></a>  
-**[Game controls](../Inputs/Game%20controls.md)**  
+<a href="Game-controls"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/inputs-game-controls-thumbnail@2x.png" alt="A sketch of a D-pad control from a game controller, suggesting gameplay. The image is tinted purple to subtly reflect the purple in the original six-color Apple logo." width="100%"></a>  
+**[Game controls](Game-controls)**  
 Precise, intuitive game controls enhance gameplay and can increase a player’s immersion in the game.
 
 </td>
 <td valign="top">
 
-<a href="../Inputs/Gestures.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/inputs-gestures-thumbnail@2x.png" alt="A sketch of a pointing hand swiping in a curved motion toward the right, suggesting touch interaction with a device. The image is tinted purple to subtly reflect the purple in the original six-color Apple logo." width="100%"></a>  
-**[Gestures](../Inputs/Gestures.md)**  
+<a href="Gestures"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/inputs-gestures-thumbnail@2x.png" alt="A sketch of a pointing hand swiping in a curved motion toward the right, suggesting touch interaction with a device. The image is tinted purple to subtly reflect the purple in the original six-color Apple logo." width="100%"></a>  
+**[Gestures](Gestures)**  
 A gesture is a physical motion that a person uses to directly affect an object in an app or game on their device.
 
 </td>
 <td valign="top">
 
-<a href="../Inputs/Pointing%20devices.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/inputs-pointing-devices-thumbnail@2x.png" alt="A sketch of an arrow-shaped pointer, suggesting use of a mouse or trackpad. The image is tinted purple to subtly reflect the purple in the original six-color Apple logo." width="100%"></a>  
-**[Pointing devices](../Inputs/Pointing%20devices.md)**  
+<a href="Pointing-devices"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/inputs-pointing-devices-thumbnail@2x.png" alt="A sketch of an arrow-shaped pointer, suggesting use of a mouse or trackpad. The image is tinted purple to subtly reflect the purple in the original six-color Apple logo." width="100%"></a>  
+**[Pointing devices](Pointing-devices)**  
 People can use a pointing device like a trackpad or mouse to navigate the interface and initiate actions.
 
 </td>
@@ -167,15 +167,15 @@ People can use a pointing device like a trackpad or mouse to navigate the interf
 <tr>
 <td valign="top">
 
-<a href="../Foundations/Accessibility.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-accessibility-thumbnail@2x.png" alt="A sketch of the Accessibility icon. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[Accessibility](../Foundations/Accessibility.md)**  
+<a href="Accessibility"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-accessibility-thumbnail@2x.png" alt="A sketch of the Accessibility icon. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[Accessibility](Accessibility)**  
 Accessible user interfaces empower everyone to have a great experience with your app or game.
 
 </td>
 <td valign="top">
 
-<a href="../Foundations/Inclusion.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-inclusion-thumbnail@2x.png" alt="A sketch of two people, suggesting inclusion. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[Inclusion](../Foundations/Inclusion.md)**  
+<a href="Inclusion"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-inclusion-thumbnail@2x.png" alt="A sketch of two people, suggesting inclusion. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[Inclusion](Inclusion)**  
 Inclusive apps and games put people first by prioritizing respectful communication and presenting content and functionality in ways that everyone can access and understand.
 
 </td>
@@ -184,36 +184,36 @@ Inclusive apps and games put people first by prioritizing respectful communicati
 
 ## Adopt Apple technologies
 
-**Integrate Game Center to help players discover your game across their devices and connect with their friends.**  [Game Center](https://developer.apple.com/game-center/) is Apple’s social gaming network, available on all platforms. Game Center lets players keep track of their progress and achievements and allows you to set up leaderboards, challenges, and multiplayer activities in your game. For design guidance, see [Game Center](../Technologies/Game%20Center.md); for developer guidance, see [GameKit](https://developer.apple.com/documentation/gamekit).
+**Integrate Game Center to help players discover your game across their devices and connect with their friends.**  [Game Center](https://developer.apple.com/game-center/) is Apple’s social gaming network, available on all platforms. Game Center lets players keep track of their progress and achievements and allows you to set up leaderboards, challenges, and multiplayer activities in your game. For design guidance, see [Game Center](Game-Center); for developer guidance, see [GameKit](https://developer.apple.com/documentation/gamekit).
 
 **Let players pick up their game on any of their devices.**  People often have a single iCloud account that they use across multiple Apple devices. When you support [GameSave](https://developer.apple.com/documentation/gamesave), you can help people save their game state and start back up exactly where they left off on a different device.
 
-**Support haptics to help players feel the action.**  When you adopt Core Haptics, you can compose and play custom haptic patterns, optionally combined with custom audio content. Core Haptics is available in iOS, iPadOS, tvOS, and visionOS, and supported on many game controllers. For guidance, see [Playing haptics](../Patterns/Playing%20haptics.md); for developer guidance, see [Core Haptics](https://developer.apple.com/documentation/corehaptics) and [Playing Haptics on Game Controllers](https://developer.apple.com/documentation/corehaptics/playing-haptics-on-game-controllers).
+**Support haptics to help players feel the action.**  When you adopt Core Haptics, you can compose and play custom haptic patterns, optionally combined with custom audio content. Core Haptics is available in iOS, iPadOS, tvOS, and visionOS, and supported on many game controllers. For guidance, see [Playing haptics](Playing-haptics); for developer guidance, see [Core Haptics](https://developer.apple.com/documentation/corehaptics) and [Playing Haptics on Game Controllers](https://developer.apple.com/documentation/corehaptics/playing-haptics-on-game-controllers).
 
 **Use Spatial Audio to immerse players in your game’s soundscape.**  Providing multichannel audio can help your game’s audio adapt automatically to the current device, enabling an immersive Spatial Audio experience where supported. For guidance, see [visionOS](https://developer.apple.com/design/human-interface-guidelines/playing-audio#visionOS); for developer guidance, see [Explore Spatial Audio](https://developer.apple.com/news/?id=fakg1z5b).
 
-**Take advantage of Apple technologies to enable unique gameplay mechanics.**  For example, you can integrate technologies like augmented reality, machine learning, and [HealthKit](https://developer.apple.com/documentation/healthkit), and request access to location data and functionality like camera and microphone. For a full list of Apple technologies, features, and services, see [Technologies](../Technologies.md).
+**Take advantage of Apple technologies to enable unique gameplay mechanics.**  For example, you can integrate technologies like augmented reality, machine learning, and [HealthKit](https://developer.apple.com/documentation/healthkit), and request access to location data and functionality like camera and microphone. For a full list of Apple technologies, features, and services, see [Technologies](Technologies).
 
 <table>
 <tr>
 <td valign="top">
 
-<a href="../Technologies/Game%20Center.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/technologies-game-center-thumbnail@2x.png" alt="A sketch of the Game Center icon. The image is tinted blue to subtly reflect the blue in the original six-color Apple logo." width="100%"></a>  
-**[Game Center](../Technologies/Game%20Center.md)**  
+<a href="Game-Center"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/technologies-game-center-thumbnail@2x.png" alt="A sketch of the Game Center icon. The image is tinted blue to subtly reflect the blue in the original six-color Apple logo." width="100%"></a>  
+**[Game Center](Game-Center)**  
 Game Center is Apple’s social gaming network, which lets players track their progress and connect with friends across Apple platforms, and boosts the discovery of your game across players’ devices.
 
 </td>
 <td valign="top">
 
-<a href="../Technologies/iCloud.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/technologies-icloud-thumbnail@2x.png" alt="A sketch of the iCloud icon. The image is tinted blue to subtly reflect the blue in the original six-color Apple logo." width="100%"></a>  
-**[iCloud](../Technologies/iCloud.md)**  
+<a href="iCloud"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/technologies-icloud-thumbnail@2x.png" alt="A sketch of the iCloud icon. The image is tinted blue to subtly reflect the blue in the original six-color Apple logo." width="100%"></a>  
+**[iCloud](iCloud)**  
 iCloud is a service that lets people seamlessly access the content they care about — photos, videos, documents, and more — from any device, without performing explicit synchronization.
 
 </td>
 <td valign="top">
 
-<a href="../Technologies/In-app%20purchase.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/technologies-in-app-purchase-thumbnail@2x.png" alt="A sketch of an add button, suggesting the purchase of additional digital assets within an app. The image is tinted blue to subtly reflect the blue in the original six-color Apple logo." width="100%"></a>  
-**[In-app purchase](../Technologies/In-app%20purchase.md)**  
+<a href="In-app-purchase"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/technologies-in-app-purchase-thumbnail@2x.png" alt="A sketch of an add button, suggesting the purchase of additional digital assets within an app. The image is tinted blue to subtly reflect the blue in the original six-color Apple logo." width="100%"></a>  
+**[In-app purchase](In-app-purchase)**  
 People can use in-app purchase to pay for virtual goods — like premium content, digital goods, and subscriptions — securely within your app.
 
 </td>
@@ -224,9 +224,9 @@ People can use in-app purchase to pay for virtual goods — like premium content
 
 #### Related
 
-[Game Center](../Technologies/Game%20Center.md)
+[Game Center](Game-Center)
 
-[Game controls](../Inputs/Game%20controls.md)
+[Game controls](Game-controls)
 
 #### Developer documentation
 

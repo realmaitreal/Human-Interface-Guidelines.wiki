@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Navigation and search](../Navigation%20and%20search.md) › **Path controls**
+[Human Interface Guidelines](Home) › [Components](Components) › [Navigation and search](Navigation-and-search) › **Path controls**
 
 # Path controls
 
@@ -23,7 +23,7 @@ There are two styles of path control.
 
 ![A screenshot of a path control showing a folder icon and a pop-up control.](https://developer.apple.com/tutorials/images/com.apple.HIG/path-controls-popup@2x.png)
 
-**Pop up.** A control similar to a [pop-up button](../Menus%20and%20actions/Pop-up%20buttons.md) that shows the icon and name of the selected item. People can click the item to open a menu containing the root disk, parent folders, and selected item. If you make the control editable, the menu contains an additional Choose command that people can use to select an item and display it in the control. They can also drag an item onto the control to select it and display its path.
+**Pop up.** A control similar to a [pop-up button](Pop-up-buttons) that shows the icon and name of the selected item. People can click the item to open a menu containing the root disk, parent folders, and selected item. If you make the control editable, the menu contains an additional Choose command that people can use to select an item and display it in the control. They can also drag an item onto the control to select it and display its path.
 
 </td>
 </tr>
@@ -41,7 +41,7 @@ There are two styles of path control.
 
 #### Related
 
-[File management](../../Patterns/File%20management.md)
+[File management](File-management)
 
 #### Developer documentation
 

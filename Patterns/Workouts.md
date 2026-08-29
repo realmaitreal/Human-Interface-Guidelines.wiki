@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Workouts**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Workouts**
 
 # Workouts
 
@@ -67,7 +67,7 @@ You can create a workout experience for Apple Watch, iPhone, or iPad that helps 
 
 #### Related
 
-[Activity rings](../Components/Status/Activity%20rings.md)
+[Activity rings](Activity-rings)
 
 #### Developer documentation
 

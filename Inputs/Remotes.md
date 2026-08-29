@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Remotes**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Remotes**
 
 # Remotes
 
@@ -12,7 +12,7 @@ In addition to several specific buttons, the Siri Remote combines a clickpad and
 
 **Prefer using standard gestures to perform standard actions.** Unless people are actively playing a game, they expect the remote to behave in standard ways in every app they use. Redefining or repurposing standard remote behaviors can cause confusion and add complexity to your experience. For guidance, see [Gestures](https://developer.apple.com/design/human-interface-guidelines/remotes#Gestures).
 
-**Be consistent with the tvOS focus experience.** The [Focus and selection](Focus%20and%20selection.md) forges a strong connection between people and the content they’re viewing. Reinforce this link in your app by ensuring that you combine gestures with the focus experience in ways that are familiar to people, such as always moving focus in the same direction as the gesture.
+**Be consistent with the tvOS focus experience.** The [Focus and selection](Focus-and-selection) forges a strong connection between people and the content they’re viewing. Reinforce this link in your app by ensuring that you combine gestures with the focus experience in ways that are familiar to people, such as always moving focus in the same direction as the gesture.
 
 **Provide clear feedback that shows people what happens when they make gestures in your app.** For example, lightly resting a thumb on the remote shows people where to swipe down so that they can reveal an info area.
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Tap to Pay on iPhone**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Tap to Pay on iPhone**
 
 # Tap to Pay on iPhone
 
@@ -100,7 +100,7 @@ Checking out is a time-sensitive action, and merchants need the process to work 
 
 **Avoid making merchants wait to use Tap to Pay on iPhone.** In addition to performing the initial configuration for each device, you need to perform a subsequent configuration each time your app becomes frontmost. To minimize potential wait times, prepare the feature as soon as your app starts and immediately after each transition to the foreground. For developer guidance, see [prepare(using:)](https://developer.apple.com/documentation/proximityreader/paymentcardreader/prepare(using:)).
 
-**Make sure the Tap to Pay on iPhone checkout option is available even if configuration is continuing in the background.** Merchants must always be able to select the Tap to Pay on iPhone checkout option in a checkout flow. During configuration, let merchants select the checkout option and then display a progress indicator — avoid waiting for configuration to complete before making the option available. In most scenarios, you can display an indeterminate progress indicator, but if ProximityReader API shows that configuration is ongoing, display a determinate progress indicator. For guidance, see [Progress indicators](../Components/Status/Progress%20indicators.md); for developer guidance see [PaymentCardReader.Event.updateProgress(_:)](https://developer.apple.com/documentation/proximityreader/paymentcardreader/event/updateprogress(_:)).
+**Make sure the Tap to Pay on iPhone checkout option is available even if configuration is continuing in the background.** Merchants must always be able to select the Tap to Pay on iPhone checkout option in a checkout flow. During configuration, let merchants select the checkout option and then display a progress indicator — avoid waiting for configuration to complete before making the option available. In most scenarios, you can display an indeterminate progress indicator, but if ProximityReader API shows that configuration is ongoing, display a determinate progress indicator. For guidance, see [Progress indicators](Progress-indicators); for developer guidance see [PaymentCardReader.Event.updateProgress(_:)](https://developer.apple.com/documentation/proximityreader/paymentcardreader/event/updateprogress(_:)).
 
 <table>
 <tr>
@@ -123,7 +123,7 @@ Checking out is a time-sensitive action, and merchants need the process to work 
 
 **Make it easy for merchants to switch between Tap to Pay on iPhone and the hardware accessories you support.** Even though your support for Tap to Pay on iPhone is separate from your support for a hardware accessory, such as a Bluetooth chip and PIN card reader, you can streamline the user experience by helping merchants set up both methods at the same time. After setup, make sure merchants can choose the appropriate payment-acceptance method during the checkout flow without having to visit your app settings.
 
-**For the label of the button that activates the feature, use “Tap to Pay on iPhone” or, if space is constrained, “Tap to Pay.”** The exception is if Tap to Pay on iPhone is the only payment-acceptance method you support. In this case, you can reuse your existing Charge or Checkout buttons to activate Tap to Pay on iPhone. If you support multiple payment-acceptance methods and you use icons in the buttons that activate them, use the `wave.3.right.circle` or `wave.3.right.circle.fill` [SF Symbols](../Foundations/SF%20Symbols.md) in your Tap to Pay on iPhone button. Always avoid including the Apple logo in Tap to Pay on iPhone buttons.
+**For the label of the button that activates the feature, use “Tap to Pay on iPhone” or, if space is constrained, “Tap to Pay.”** The exception is if Tap to Pay on iPhone is the only payment-acceptance method you support. In this case, you can reuse your existing Charge or Checkout buttons to activate Tap to Pay on iPhone. If you support multiple payment-acceptance methods and you use icons in the buttons that activate them, use the `wave.3.right.circle` or `wave.3.right.circle.fill` [SF Symbols](SF-Symbols) in your Tap to Pay on iPhone button. Always avoid including the Apple logo in Tap to Pay on iPhone buttons.
 
 <table>
 <tr>
@@ -160,7 +160,7 @@ Customers pay by *tapping* — that is, bringing a contactless card or digital w
 
 **Start processing a transaction as soon as possible.** The system provides API you can use to request the result of a successful tap before the Tap to Pay on iPhone screen finishes displaying the checkmark animation that indicates tap completion. For developer guidance, see [returnReadResultImmediately](https://developer.apple.com/documentation/proximityreader/paymentcardreader/options-swift.struct/returnreadresultimmediately).
 
-**Display a progress indicator while payment is authorizing before you show your transaction result screen.** Transaction authorization can take several seconds to complete, depending on factors like connectivity for both the PSP and the merchant’s device. To ensure a smooth visual transition, display your authorization [Progress indicators](../Components/Status/Progress%20indicators.md) after the Tap to Pay on iPhone screen animation finishes (for developer guidance, see [PaymentCardReader.Event.readyForTap](https://developer.apple.com/documentation/proximityreader/paymentcardreader/event/readyfortap)).
+**Display a progress indicator while payment is authorizing before you show your transaction result screen.** Transaction authorization can take several seconds to complete, depending on factors like connectivity for both the PSP and the merchant’s device. To ensure a smooth visual transition, display your authorization [Progress indicators](Progress-indicators) after the Tap to Pay on iPhone screen animation finishes (for developer guidance, see [PaymentCardReader.Event.readyForTap](https://developer.apple.com/documentation/proximityreader/paymentcardreader/event/readyfortap)).
 
 ![An illustration of an app's checkout screen showing an indeterminate progress indicator followed by the text 'Authorizing' above a purchase total.](https://developer.apple.com/tutorials/images/com.apple.HIG/tap-to-pay-authorizing-payment@2x.png)
 
@@ -194,7 +194,7 @@ After you receive payment card data, you might also encounter scenarios like the
 - Some regions require Strong Customer Authentication (SCA) support, which means that although the payment card might not require a card PIN during a tap, the bank that issues the card can request a PIN after receiving the transaction processing request. In this scenario, your app may need to display the PIN entry screen instead of the transaction result.
 - In some regions your app may need to meet additional requirements to address the limitations of some cards, such as those in Offline PIN markets. Some PSPs support additional PIN fallback functionality to collect partial data from a tap, letting merchants continue the payment with another method such as a payment link.
 
-**If the system returns an error that the merchant must address, display a clear description of the problem and recommend an appropriate resolution.** For example, if the device’s version of iOS doesn’t support Tap to Pay on iPhone, present an [Alerts](../Components/Presentation/Alerts.md) that recommends updating to the latest version. For developer guidance, see [PaymentCardReaderSession.ReadError](https://developer.apple.com/documentation/proximityreader/paymentcardreadersession/readerror).
+**If the system returns an error that the merchant must address, display a clear description of the problem and recommend an appropriate resolution.** For example, if the device’s version of iOS doesn’t support Tap to Pay on iPhone, present an [Alerts](Alerts) that recommends updating to the latest version. For developer guidance, see [PaymentCardReaderSession.ReadError](https://developer.apple.com/documentation/proximityreader/paymentcardreadersession/readerror).
 
 **Make it easy for merchants to get help with issues they can’t resolve.** For example, direct merchants to the help content in your app or on your website, and provide an action that contacts your support team.
 

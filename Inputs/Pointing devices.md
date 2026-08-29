@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Pointing devices**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Pointing devices**
 
 # Pointing devices
 
@@ -188,9 +188,9 @@ When people use an attached pointing device that supports gestures, like a track
 
 #### Related
 
-[Entering data](../Patterns/Entering%20data.md)
+[Entering data](Entering-data)
 
-[Keyboards](Keyboards.md)
+[Keyboards](Keyboards)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Presentation](../Presentation.md) › **Panels**
+[Human Interface Guidelines](Home) › [Components](Components) › [Presentation](Presentation) › **Panels**
 
 # Panels
 
@@ -8,13 +8,13 @@
 
 In general, a panel has a less prominent appearance than an app’s [macOS window states](https://developer.apple.com/design/human-interface-guidelines/windows#macOS-window-states). When the situation calls for it, a panel can also use a dark, translucent style to support a heads-up display (or *HUD*) experience.
 
-When your app runs in other platforms, consider using a modal view to present supplementary content that’s relevant to the current task or selection. For guidance, see [Modality](../../Patterns/Modality.md).
+When your app runs in other platforms, consider using a modal view to present supplementary content that’s relevant to the current task or selection. For guidance, see [Modality](Modality).
 
 ## Best practices
 
 **Use a panel to give people quick access to important controls or information related to the content they’re working with.** For example, you might use a panel to provide controls or settings that affect the selected item in the active document or window.
 
-**Consider using a panel to present inspector functionality.** An *inspector* displays the details of the currently selected item, automatically updating its contents when the item changes or when people select a new item. In contrast, if you need to present an *Info* window — which always maintains the same contents, even when the selected item changes — use a regular window, not a panel. Depending on the layout of your app, you might also consider using a [Split views](../Layout%20and%20organization/Split%20views.md) pane to present an inspector.
+**Consider using a panel to present inspector functionality.** An *inspector* displays the details of the currently selected item, automatically updating its contents when the item changes or when people select a new item. In contrast, if you need to present an *Info* window — which always maintains the same contents, even when the selected item changes — use a regular window, not a panel. Depending on the layout of your app, you might also consider using a [Split views](Split-views) pane to present an inspector.
 
 **Prefer simple adjustment controls in a panel.** As much as possible, avoid including controls that require typing text or selecting items to act upon because these actions can require multiple steps. Instead, consider using controls like sliders and steppers because these components can give people more direct control.
 
@@ -56,9 +56,9 @@ For developer guidance, see [hudWindow](https://developer.apple.com/documentatio
 
 #### Related
 
-[Windows](Windows.md)
+[Windows](Windows)
 
-[Modality](../../Patterns/Modality.md)
+[Modality](Modality)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Selection and input](../Selection%20and%20input.md) › **Virtual keyboards**
+[Human Interface Guidelines](Home) › [Components](Components) › [Selection and input](Selection-and-input) › **Virtual keyboards**
 
 # Virtual keyboards
 
@@ -89,7 +89,7 @@ tvOS displays a linear virtual keyboard when people select a text field using th
 >
 > A grid keyboard screen appears when people use devices other than the Siri Remote, and the layout of content automatically adapts to the keyboard.
 
-When people activate a digit entry view, tvOS displays a digit-specific keyboard. For guidance, see [Digit entry views](Digit%20entry%20views.md).
+When people activate a digit entry view, tvOS displays a digit-specific keyboard. For guidance, see [Digit entry views](Digit-entry-views).
 
 ### visionOS
 
@@ -105,11 +105,11 @@ People can also use a nearby paired iPhone to enter text on Apple Watch.
 
 #### Related
 
-[Entering data](../../Patterns/Entering%20data.md)
+[Entering data](Entering-data)
 
-[Keyboards](../../Inputs/Keyboards.md)
+[Keyboards](Keyboards)
 
-[Layout](../../Foundations/Layout.md)
+[Layout](Layout)
 
 #### Developer documentation
 

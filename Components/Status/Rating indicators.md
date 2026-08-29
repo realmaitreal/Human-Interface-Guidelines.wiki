@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Status](../Status.md) › **Rating indicators**
+[Human Interface Guidelines](Home) › [Components](Components) › [Status](Status) › **Rating indicators**
 
 # Rating indicators
 
@@ -22,7 +22,7 @@ A rating indicator doesn’t display partial symbols; it rounds the value to dis
 
 #### Related
 
-[Ratings and reviews](../../Patterns/Ratings%20and%20reviews.md)
+[Ratings and reviews](Ratings-and-reviews)
 
 #### Developer documentation
 

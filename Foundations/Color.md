@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Color**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Color**
 
 # Color
 
@@ -18,7 +18,7 @@ You may also want to use custom colors to enhance the visual experience of your 
 
 **Avoid using the same color to mean different things.** Use color consistently throughout your interface, especially when you use it to help communicate information like status or interactivity. For example, if you use your brand color to indicate that a borderless button is interactive, using the same or similar color to stylize noninteractive text is confusing.
 
-**Make sure all your app’s colors work well in light, dark, and increased contrast contexts.** iOS, iPadOS, macOS, and tvOS offer both light and [Dark Mode](Dark%20Mode.md) appearance settings. [System colors](https://developer.apple.com/design/human-interface-guidelines/color#System-colors) vary subtly depending on the system appearance, adjusting to ensure proper color differentiation and contrast for text, symbols, and other elements. With the Increase Contrast setting turned on, the color differences become far more apparent. When possible, use system colors, which already define variants for all these contexts. If you define a custom color, make sure to supply light and dark variants, and an increased contrast option for each variant that provides a significantly higher amount of visual differentiation. Even if your app ships in a single appearance mode, provide both light and dark colors to support Liquid Glass adaptivity in these contexts.
+**Make sure all your app’s colors work well in light, dark, and increased contrast contexts.** iOS, iPadOS, macOS, and tvOS offer both light and [Dark Mode](Dark-Mode) appearance settings. [System colors](https://developer.apple.com/design/human-interface-guidelines/color#System-colors) vary subtly depending on the system appearance, adjusting to ensure proper color differentiation and contrast for text, symbols, and other elements. With the Increase Contrast setting turned on, the color differences become far more apparent. When possible, use system colors, which already define variants for all these contexts. If you define a custom color, make sure to supply light and dark variants, and an increased contrast option for each variant that provides a significantly higher amount of visual differentiation. Even if your app ships in a single appearance mode, provide both light and dark colors to support Liquid Glass adaptivity in these contexts.
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ You may also want to use custom colors to enhance the visual experience of your 
 
 **Avoid relying solely on color to differentiate between objects, indicate interactivity, or communicate essential information.** When you use color to convey information, be sure to provide the same information in alternative ways so people with color blindness or other visual disabilities can understand it. For example, you can use text labels or glyph shapes to identify objects or states.
 
-**Avoid using colors that make it hard to perceive content in your app.** For example,  insufficient contrast can cause icons and text to blend with the background and make content hard to read, and people who are color blind might not be able to distinguish some color combinations. For guidance, see [Accessibility](Accessibility.md).
+**Avoid using colors that make it hard to perceive content in your app.** For example,  insufficient contrast can cause icons and text to blend with the background and make content hard to read, and people who are color blind might not be able to distinguish some color combinations. For guidance, see [Accessibility](Accessibility).
 
 **Consider how the colors you use might be perceived in other countries and cultures.** For example, red communicates danger in some cultures, but has positive connotations in other cultures. Make sure the colors in your app send the message you intend.
 
@@ -231,7 +231,7 @@ Beginning in macOS 11, you can specify an *accent color* to customize the appea
 
 ![A screenshot of the accent color picker in the System Settings app.](https://developer.apple.com/tutorials/images/com.apple.HIG/colors-accent-colors-picker-multicolor@2x.png)
 
-If people set their accent color setting to a value other than multicolor, the system applies their chosen color to the relevant items throughout your app, replacing your accent color. The exception is a sidebar icon that uses a fixed color you specify. Because a fixed-color sidebar icon uses a specific color to provide meaning, the system doesn’t override its color when people change the value of accent color settings. For guidance, see [Sidebars](../Components/Navigation%20and%20search/Sidebars.md).
+If people set their accent color setting to a value other than multicolor, the system applies their chosen color to the relevant items throughout your app, replacing your accent color. The exception is a sidebar icon that uses a fixed color you specify. Because a fixed-color sidebar icon uses a specific color to provide meaning, the system doesn’t override its color when people change the value of accent color settings. For guidance, see [Sidebars](Sidebars).
 
 ### tvOS
 
@@ -241,7 +241,7 @@ If people set their accent color setting to a value other than multicolor, the s
 
 ### visionOS
 
-**Use color sparingly, especially on glass.** Standard visionOS windows typically use the system-defined glass [Materials](Materials.md), which lets light and objects from people’s physical surroundings and their space show through. Because the colors in these physical and virtual objects are visible through the glass, they can affect the legibility of colorful app content in the window. Prefer using color in places where it can help call attention to important information or show the relationship between parts of the interface.
+**Use color sparingly, especially on glass.** Standard visionOS windows typically use the system-defined glass [Materials](Materials), which lets light and objects from people’s physical surroundings and their space show through. Because the colors in these physical and virtual objects are visible through the glass, they can affect the legibility of colorful app content in the window. Prefer using color in places where it can help call attention to important information or show the relationship between parts of the interface.
 
 **Prefer using color in bold text and large areas.** Color in lightweight text or small areas can make them harder to see and understand.
 
@@ -251,7 +251,7 @@ If people set their accent color setting to a value other than multicolor, the s
 
 **Use background color to support existing content or supply additional information.** Background color can establish a sense of place and help people recognize key content. For example, in Activity, each infographic view for the Move, Exercise, and Stand Activity rings has a background that matches the color of the ring. Use background color when you have something to communicate, rather than as a solely visual flourish. Avoid using full-screen background color in views that are likely to remain onscreen for long periods of time, such as in a workout or audio-playing app.
 
-**Recognize that people might prefer graphic complications to use tinted mode instead of full color.** The system can use a single color that’s based on the wearer’s selected color in a graphic complication’s images, gauges, and text. For guidance, see [Complications](../Components/System%20experiences/Complications.md).
+**Recognize that people might prefer graphic complications to use tinted mode instead of full color.** The system can use a single color that’s based on the wearer’s selected color in a graphic complication’s images, gauges, and text. For guidance, see [Complications](Complications).
 
 ## Specifications
 
@@ -291,11 +291,11 @@ In SwiftUI, the equivalent of `systemGray` is [gray](https://developer.apple.com
 
 #### Related
 
-[Dark Mode](Dark%20Mode.md)
+[Dark Mode](Dark-Mode)
 
-[Accessibility](Accessibility.md)
+[Accessibility](Accessibility)
 
-[Materials](Materials.md)
+[Materials](Materials)
 
 [Apple Design Resources](https://developer.apple.com/design/resources/)
 

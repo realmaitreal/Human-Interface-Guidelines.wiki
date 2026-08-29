@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Machine learning**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Machine learning**
 
 # Machine learning
 
@@ -12,7 +12,7 @@
 
 In addition to providing familiar features like image recognition and content recommendations, your app can use machine learning to forge deep connections with people and help them accomplish more with less effort.
 
-For related guidance on how to use machine learning models to enable intelligent experiences, see [Generative AI](Generative%20AI.md).
+For related guidance on how to use machine learning models to enable intelligent experiences, see [Generative AI](Generative-AI).
 
 ## Planning your design
 
@@ -89,7 +89,7 @@ Explicit feedback provides actionable information your app can use to improve th
 - Suggest more thrillers
 - Mute politics for a week
 
-**Add icons to an option description if it helps people understand it.** [Icons](../Foundations/Icons.md) can help clarify or emphasize part of an option description. Avoid using an icon by itself, because it might not be clear enough to communicate granularity or consequences.
+**Add icons to an option description if it helps people understand it.** [Icons](Icons) can help clarify or emphasize part of an option description. Avoid using an icon by itself, because it might not be clear enough to communicate granularity or consequences.
 
 **Consider offering multiple options when requesting explicit feedback.** Providing [multiple options](#Multiple-options) can give people a sense of control and help them identify unwanted suggestions and remove them from your app. To help people provide feedback, consider offering options that become progressively more specific so that it’s easy for people to clarify their response.
 
@@ -298,9 +298,9 @@ An important part of the design process is to identify the scenarios where limit
 
 #### Related
 
-[Generative AI](Generative%20AI.md)
+[Generative AI](Generative-AI)
 
-[Privacy](../Foundations/Privacy.md)
+[Privacy](Privacy)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Managing accounts**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Managing accounts**
 
 # Managing accounts
 
@@ -6,7 +6,7 @@
 
 ![A sketch of a person, suggesting personal information. The image is overlaid with rectangular and circular grid lines and is tinted orange to subtly reflect the orange in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-managing-accounts-intro@2x.png)
 
-Ask people to create an account only if your core functionality requires it; otherwise, let people enjoy your app or game without one. If you require an account, consider using [Sign in with Apple](../Technologies/Sign%20in%20with%20Apple.md) to give people a consistent sign-in experience they can trust and the convenience of not having to remember multiple accounts and authentication methods.
+Ask people to create an account only if your core functionality requires it; otherwise, let people enjoy your app or game without one. If you require an account, consider using [Sign in with Apple](Sign-in-with-Apple) to give people a consistent sign-in experience they can trust and the convenience of not having to remember multiple accounts and authentication methods.
 
 ## Best practices
 
@@ -36,7 +36,7 @@ If you help people create an account within your app or game, you must also help
 
 > **Developer note**
 >
-> If people used [Sign in with Apple](../Technologies/Sign%20in%20with%20Apple.md) to create an account within your app, you revoke the associated tokens when they delete their account. See [Token revocation](https://developer.apple.com/documentation/signinwithapplerestapi/revoke-tokens).
+> If people used [Sign in with Apple](Sign-in-with-Apple) to create an account within your app, you revoke the associated tokens when they delete their account. See [Token revocation](https://developer.apple.com/documentation/signinwithapplerestapi/revoke-tokens).
 
 **Provide a consistent account-deletion experience whether people perform it within your app or game or on the website.** For example, avoid making one version of the deletion flow longer or more complicated than the other.
 
@@ -71,7 +71,7 @@ Many popular TV providers let people sign in to their accounts at the system lev
 
 Most people interact with Apple TV using a remote, not a keyboard, so ask for the minimum amount of information necessary.
 
-**Prefer letting people use another device to sign up or authenticate.** When you configure your app’s associated domains, Apple TV can work with other devices to safely suggest sign-in credentials, including [Sign in with Apple](../Technologies/Sign%20in%20with%20Apple.md). For developer guidance, see [Configuring an associated domain](https://developer.apple.com/documentation/xcode/configuring-an-associated-domain).
+**Prefer letting people use another device to sign up or authenticate.** When you configure your app’s associated domains, Apple TV can work with other devices to safely suggest sign-in credentials, including [Sign in with Apple](Sign-in-with-Apple). For developer guidance, see [Configuring an associated domain](https://developer.apple.com/documentation/xcode/configuring-an-associated-domain).
 
 **When people are signed in to a shared account, avoid asking them to choose their profile every time they become the current user.** In tvOS 16 and later, your app can share its credentials with all users while storing each individual’s profile and user data separately. When you support this type of sharing, your app can automatically use the current user’s profile without asking each person to sign in separately to a shared account. For developer guidance, see [kSecUseUserIndependentKeychain](https://developer.apple.com/documentation/security/ksecuseuserindependentkeychain) and [User Management Entitlement](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.user-management).
 
@@ -85,9 +85,9 @@ Use iCloud synchronization to provide access to the Keychain, letting people aut
 
 #### Related
 
-[Onboarding](Onboarding.md)
+[Onboarding](Onboarding)
 
-[Sign in with Apple](../Technologies/Sign%20in%20with%20Apple.md)
+[Sign in with Apple](Sign-in-with-Apple)
 
 #### Developer documentation
 

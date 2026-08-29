@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Playing video**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Playing video**
 
 # Playing video
 
@@ -17,7 +17,7 @@ The system-provided video players support different aspect-ratio playback modes 
 - In full-screen — or *aspect-fill* — mode, the video scales to fill the display, and some edge cropping may occur. This mode is the default for wide video (2:1 through 2.40:1). For developer guidance, see [resizeAspectFill](https://developer.apple.com/documentation/avfoundation/avlayervideogravity/resizeaspectfill).
 - In fit-to-screen — or *aspect* — mode, the entire video is visible onscreen, and letterboxing or pillarboxing occurs as needed. This mode is the default for standard video (4:3, 16:9, and anything up to 2:1) and ultrawide video (anything above 2.40:1). For developer guidance, see [resizeAspect](https://developer.apple.com/documentation/avfoundation/avlayervideogravity/resizeaspect).
 
-In visionOS and tvOS, the built-in video player also provides *transport controls,* which let people perform playback tasks, like turning on subtitles or changing the audio language, and actions, like adding a show to a library or favoriting a clip. Below the transport controls, the video player displays *content tabs*, like Info, Episodes, or Chapters, that can provide supporting information and help streamline navigation. In visionOS, the transport controls appear as an [Ornaments](../Components/Menus%20and%20actions/Ornaments.md).
+In visionOS and tvOS, the built-in video player also provides *transport controls,* which let people perform playback tasks, like turning on subtitles or changing the audio language, and actions, like adding a show to a library or favoriting a clip. Below the transport controls, the video player displays *content tabs*, like Info, Episodes, or Chapters, that can provide supporting information and help streamline navigation. In visionOS, the transport controls appear as an [Ornaments](Ornaments).
 
 ## Best practices
 
@@ -119,9 +119,9 @@ In watchOS, the system manages video playback. Apps can play short video clips w
 
 #### Related
 
-[Playing audio](Playing%20audio.md)
+[Playing audio](Playing-audio)
 
-[Feedback](Feedback.md)
+[Feedback](Feedback)
 
 #### Developer documentation
 

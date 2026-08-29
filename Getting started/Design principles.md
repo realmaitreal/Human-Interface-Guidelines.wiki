@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Getting started](../Getting%20started.md) › **Design principles**
+[Human Interface Guidelines](Home) › [Getting started](Getting-started) › **Design principles**
 
 # Design principles
 

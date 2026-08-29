@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Charting data**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Charting data**
 
 # Charting data
 
@@ -6,7 +6,7 @@
 
 ![A sketch of a bar chart, suggesting data representation. The image is overlaid with rectangular and circular grid lines and is tinted orange to subtly reflect the orange in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-charting-data-intro@2x.png)
 
-Charts provide efficient ways to communicate complex information without requiring people to read and interpret a lot of text. The graphical nature of charts also gives you additional opportunities to express the personality of your experience and add visual interest to your interface. To learn about the components you use to create a chart, see [Charts](../Components/Content/Charts.md).
+Charts provide efficient ways to communicate complex information without requiring people to read and interpret a lot of text. The graphical nature of charts also gives you additional opportunities to express the personality of your experience and add visual interest to your interface. To learn about the components you use to create a chart, see [Charts](Charts).
 
 A chart can range from a simple graphic that provides glanceable information to a rich, interactive experience that can form the centerpiece of your app and encourage people to explore the data from various perspectives. Whether simple or complex, you can use charts to help people perform data-driven tasks that are important to them, such as:
 
@@ -26,7 +26,7 @@ Not every collection of data needs to be displayed in a chart. If you simply nee
 
 ## Designing effective charts
 
-**In general, prefer using common chart types.** People tend to be familiar with common chart types — such as bar charts and line charts — so using one of these types in your app can make it more likely that people will already know how to read your chart. For guidance, see [Charts](../Components/Content/Charts.md).
+**In general, prefer using common chart types.** People tend to be familiar with common chart types — such as bar charts and line charts — so using one of these types in your app can make it more likely that people will already know how to read your chart. For guidance, see [Charts](Charts).
 
 **If you need to create a chart that presents data in a novel way, help people learn how to interpret the chart.** For example, when a Watch pairs with iPhone, Activity introduces the Activity rings by animating them individually, showing people how each ring maps to the move, exercise, and stand metrics.
 
@@ -63,7 +63,7 @@ Not every collection of data needs to be displayed in a chart. If you simply nee
 
 #### Related
 
-[Charts](../Components/Content/Charts.md)
+[Charts](Charts)
 
 #### Developer documentation
 

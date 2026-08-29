@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Menus and actions](../Menus%20and%20actions.md) › **Dock menus**
+[Human Interface Guidelines](Home) › [Components](Components) › [Menus and actions](Menus-and-actions) › **Dock menus**
 
 # Dock menus
 
@@ -10,11 +10,11 @@ The system-provided Dock menu items can vary depending on whether the app is ope
 
 > **Note**
 >
-> Although iOS and iPadOS don’t support a Dock menu, people can reveal a similar menu of system-provided and custom items — called Home Screen quick actions — when they long press an app icon on the Home Screen or in the Dock. For guidance, see [Home Screen quick actions](Home%20Screen%20quick%20actions.md).
+> Although iOS and iPadOS don’t support a Dock menu, people can reveal a similar menu of system-provided and custom items — called Home Screen quick actions — when they long press an app icon on the Home Screen or in the Dock. For guidance, see [Home Screen quick actions](Home-Screen-quick-actions).
 
 ## Best practices
 
-As with all menus, you need to label Dock menu items succinctly and organize them logically. For guidance, see [Menus](Menus.md).
+As with all menus, you need to label Dock menu items succinctly and organize them logically. For guidance, see [Menus](Menus).
 
 **Make custom Dock menu items available in other places, too.** Not everyone uses a Dock menu, so it’s important to offer the same commands elsewhere, like in your menu bar menus or within your interface.
 
@@ -28,9 +28,9 @@ As with all menus, you need to label Dock menu items succinctly and organize the
 
 #### Related
 
-[Menus](Menus.md)
+[Menus](Menus)
 
-[Home Screen quick actions](Home%20Screen%20quick%20actions.md)
+[Home Screen quick actions](Home-Screen-quick-actions)
 
 #### Developer documentation
 

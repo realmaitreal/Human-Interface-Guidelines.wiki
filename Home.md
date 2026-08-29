@@ -6,28 +6,28 @@
 
 ## Design fundamentals
 
-Explore the principles that guide design across Apple platforms. For more, see [Getting started](Getting%20started.md).
+Explore the principles that guide design across Apple platforms. For more, see [Getting started](Getting-started).
 
 <table>
 <tr>
 <td valign="top">
 
-<a href="Getting%20started/Design%20principles.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/platforms-design-principles-thumbnail@2x.png" alt="A stylized representation of a building block. The image is tinted green to subtly reflect the green in the original six-color Apple logo." width="100%"></a>  
-**[Design principles](Getting%20started/Design%20principles.md)**  
+<a href="Design-principles"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/platforms-design-principles-thumbnail@2x.png" alt="A stylized representation of a building block. The image is tinted green to subtly reflect the green in the original six-color Apple logo." width="100%"></a>  
+**[Design principles](Design-principles)**  
 Explore fundamental principles that guide design across Apple platforms.
 
 </td>
 <td valign="top">
 
-<a href="Getting%20started/Designing%20for%20iOS.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/platforms-designing-for-ios-thumbnail@2x.png" alt="A stylized representation of an iPhone frame. The image is tinted green to subtly reflect the green in the original six-color Apple logo." width="100%"></a>  
-**[Designing for iOS](Getting%20started/Designing%20for%20iOS.md)**  
+<a href="Designing-for-iOS"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/platforms-designing-for-ios-thumbnail@2x.png" alt="A stylized representation of an iPhone frame. The image is tinted green to subtly reflect the green in the original six-color Apple logo." width="100%"></a>  
+**[Designing for iOS](Designing-for-iOS)**  
 People depend on their iPhone to help them stay connected, play games, view media, accomplish tasks, and track personal data in any location and while on the go.
 
 </td>
 <td valign="top">
 
-<a href="Getting%20started/Designing%20for%20macOS.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/platforms-designing-for-macos-thumbnail@2x.png" alt="A stylized representation of a Mac. The image is tinted green to subtly reflect the green in the original six-color Apple logo." width="100%"></a>  
-**[Designing for macOS](Getting%20started/Designing%20for%20macOS.md)**  
+<a href="Designing-for-macOS"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/platforms-designing-for-macos-thumbnail@2x.png" alt="A stylized representation of a Mac. The image is tinted green to subtly reflect the green in the original six-color Apple logo." width="100%"></a>  
+**[Designing for macOS](Designing-for-macOS)**  
 People rely on the power, spaciousness, and flexibility of a Mac as they perform in-depth productivity tasks, view media or content, and play games, often using several apps at once.
 
 </td>
@@ -36,28 +36,28 @@ People rely on the power, spaciousness, and flexibility of a Mac as they perform
 
 ## Foundations of design
 
-Discover key concepts that shape every great experience. For more, see [Foundations](Foundations.md).
+Discover key concepts that shape every great experience. For more, see [Foundations](Foundations).
 
 <table>
 <tr>
 <td valign="top">
 
-<a href="Foundations/Accessibility.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-accessibility-thumbnail@2x.png" alt="A sketch of the Accessibility icon. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[Accessibility](Foundations/Accessibility.md)**  
+<a href="Accessibility"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-accessibility-thumbnail@2x.png" alt="A sketch of the Accessibility icon. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[Accessibility](Accessibility)**  
 Accessible user interfaces empower everyone to have a great experience with your app or game.
 
 </td>
 <td valign="top">
 
-<a href="Foundations/App%20icons.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-app-icons-thumbnail@2x.png" alt="A sketch of the App Store icon. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[App icons](Foundations/App%20icons.md)**  
+<a href="App-icons"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-app-icons-thumbnail@2x.png" alt="A sketch of the App Store icon. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[App icons](App-icons)**  
 A unique, memorable icon expresses your app’s or game’s purpose and personality and helps people recognize it at a glance.
 
 </td>
 <td valign="top">
 
-<a href="Foundations/Color.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-color-thumbnail@2x.png" alt="A sketch of a paint palette, suggesting the use of color. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[Color](Foundations/Color.md)**  
+<a href="Color"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-color-thumbnail@2x.png" alt="A sketch of a paint palette, suggesting the use of color. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[Color](Color)**  
 Judicious use of color can enhance communication, evoke your brand, provide visual continuity, communicate status and feedback, and help people understand information.
 
 </td>
@@ -65,22 +65,22 @@ Judicious use of color can enhance communication, evoke your brand, provide visu
 <tr>
 <td valign="top">
 
-<a href="Foundations/Layout.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-layout-thumbnail@2x.png" alt="A sketch of a small rectangle in the upper-left quadrant of a larger rectangle, suggesting the position of a user interface element within a window. The image is overlaid with rectangular and circular grid lines and is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[Layout](Foundations/Layout.md)**  
+<a href="Layout"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-layout-thumbnail@2x.png" alt="A sketch of a small rectangle in the upper-left quadrant of a larger rectangle, suggesting the position of a user interface element within a window. The image is overlaid with rectangular and circular grid lines and is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[Layout](Layout)**  
 A consistent layout that adapts to various contexts makes your experience more approachable and helps people enjoy their favorite apps and games on all their devices.
 
 </td>
 <td valign="top">
 
-<a href="Foundations/Materials.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-materials-thumbnail@2x.png" alt="A sketch of a capsule shape overlapping a square. A subtle bend in the edges of the square that are beneath the capsule suggests the layering of the Liquid Glass material over background content. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[Materials](Foundations/Materials.md)**  
+<a href="Materials"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-materials-thumbnail@2x.png" alt="A sketch of a capsule shape overlapping a square. A subtle bend in the edges of the square that are beneath the capsule suggests the layering of the Liquid Glass material over background content. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[Materials](Materials)**  
 A material is a visual effect that creates a sense of depth, layering, and hierarchy between foreground and background elements.
 
 </td>
 <td valign="top">
 
-<a href="Foundations/Typography.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-typography-thumbnail@2x.png" alt="A sketch of a small letter A to the left of a large letter A, suggesting the use of typography to convey hierarchical information. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[Typography](Foundations/Typography.md)**  
+<a href="Typography"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-typography-thumbnail@2x.png" alt="A sketch of a small letter A to the left of a large letter A, suggesting the use of typography to convey hierarchical information. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[Typography](Typography)**  
 Your typographic choices can help you display legible text, convey an information hierarchy, communicate important content, and express your brand or style.
 
 </td>
@@ -95,22 +95,22 @@ Review recent additions and updates to design guidance. For more, see [What’s 
 <tr>
 <td valign="top">
 
-<a href="Components/Menus%20and%20actions/Menus.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-menus-thumbnail@2x.png" alt="A stylized representation of a menu containing a selected item and displaying a submenu. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
-**[Menus](Components/Menus%20and%20actions/Menus.md)**  
+<a href="Menus"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-menus-thumbnail@2x.png" alt="A stylized representation of a menu containing a selected item and displaying a submenu. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
+**[Menus](Menus)**  
 A menu reveals its options when people interact with it, making it a space-efficient way to present commands in your app or game.
 
 </td>
 <td valign="top">
 
-<a href="Components/Presentation/Scroll%20views.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-scroll-views-thumbnail@2x.png" alt="A stylized representation of a scrollable image view. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
-**[Scroll views](Components/Presentation/Scroll%20views.md)**  
+<a href="Scroll-views"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-scroll-views-thumbnail@2x.png" alt="A stylized representation of a scrollable image view. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
+**[Scroll views](Scroll-views)**  
 A scroll view lets people view content that’s larger than the view’s boundaries by moving the content vertically or horizontally.
 
 </td>
 <td valign="top">
 
-<a href="Components/Navigation%20and%20search/Search%20fields.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-search-fields-thumbnail@2x.png" alt="A stylized representation of a search field containing placeholder text and a dictation icon. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
-**[Search fields](Components/Navigation%20and%20search/Search%20fields.md)**  
+<a href="Search-fields"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-search-fields-thumbnail@2x.png" alt="A stylized representation of a search field containing placeholder text and a dictation icon. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
+**[Search fields](Search-fields)**  
 A search field lets people search a collection of content for specific terms they enter.
 
 </td>
@@ -118,22 +118,22 @@ A search field lets people search a collection of content for specific terms the
 <tr>
 <td valign="top">
 
-<a href="Components/Navigation%20and%20search/Sidebars.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-sidebars-thumbnail@2x.png" alt="A stylized representation of a portion of a window's sidebar displaying a section and some folders. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
-**[Sidebars](Components/Navigation%20and%20search/Sidebars.md)**  
+<a href="Sidebars"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-sidebars-thumbnail@2x.png" alt="A stylized representation of a portion of a window's sidebar displaying a section and some folders. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
+**[Sidebars](Sidebars)**  
 A sidebar appears on the leading side of a view and lets people navigate between areas of your app or top-level collections of content, like folders and playlists.
 
 </td>
 <td valign="top">
 
-<a href="Technologies/Siri.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/technologies-siri-thumbnail@2x.png" alt="A sketch of the Siri icon. The image is tinted blue to subtly reflect the blue in the original six-color Apple logo." width="100%"></a>  
-**[Siri](Technologies/Siri.md)**  
+<a href="Siri"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/technologies-siri-thumbnail@2x.png" alt="A sketch of the Siri icon. The image is tinted blue to subtly reflect the blue in the original six-color Apple logo." width="100%"></a>  
+**[Siri](Siri)**  
 People use Siri to help them with the things they need to find, know, or do every day.
 
 </td>
 <td valign="top">
 
-<a href="Components/System%20experiences/Snippets.md"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-snippets-thumbnail@2x.png" alt="A sketch of a snippet. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
-**[Snippets](Components/System%20experiences/Snippets.md)**  
+<a href="Snippets"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-snippets-thumbnail@2x.png" alt="A sketch of a snippet. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
+**[Snippets](Snippets)**  
 When someone performs a task with Siri or an App Shortcut, a snippet shows the result or asks for confirmation.
 
 </td>
@@ -142,191 +142,191 @@ When someone performs a task with Siri or an App Shortcut, a snippet shows the r
 
 ## Contents
 
-- [Getting started](Getting%20started.md)
-  - [Design principles](Getting%20started/Design%20principles.md)
-  - [Designing for iOS](Getting%20started/Designing%20for%20iOS.md)
-  - [Designing for iPadOS](Getting%20started/Designing%20for%20iPadOS.md)
-  - [Designing for macOS](Getting%20started/Designing%20for%20macOS.md)
-  - [Designing for tvOS](Getting%20started/Designing%20for%20tvOS.md)
-  - [Designing for visionOS](Getting%20started/Designing%20for%20visionOS.md)
-  - [Designing for watchOS](Getting%20started/Designing%20for%20watchOS.md)
-  - [Designing for games](Getting%20started/Designing%20for%20games.md)
-    - [Launching](Patterns/Launching.md)
-    - [Onboarding](Patterns/Onboarding.md)
-    - [Loading](Patterns/Loading.md)
-    - [Layout](Foundations/Layout.md)
-    - [Typography](Foundations/Typography.md)
-    - [Going full screen](Patterns/Going%20full%20screen.md)
-    - [Game controls](Inputs/Game%20controls.md)
-    - [Gestures](Inputs/Gestures.md)
-    - [Pointing devices](Inputs/Pointing%20devices.md)
-    - [Accessibility](Foundations/Accessibility.md)
-    - [Inclusion](Foundations/Inclusion.md)
-    - [Game Center](Technologies/Game%20Center.md)
-    - [iCloud](Technologies/iCloud.md)
-    - [In-app purchase](Technologies/In-app%20purchase.md)
-- [Foundations](Foundations.md)
-  - [Accessibility](Foundations/Accessibility.md)
-  - [App icons](Foundations/App%20icons.md)
-  - [Branding](Foundations/Branding.md)
-  - [Color](Foundations/Color.md)
-  - [Dark Mode](Foundations/Dark%20Mode.md)
-  - [Icons](Foundations/Icons.md)
-  - [Images](Foundations/Images.md)
-  - [Immersive experiences](Foundations/Immersive%20experiences.md)
-  - [Inclusion](Foundations/Inclusion.md)
-  - [Layout](Foundations/Layout.md)
-  - [Materials](Foundations/Materials.md)
-  - [Motion](Foundations/Motion.md)
-  - [Privacy](Foundations/Privacy.md)
-  - [Right to left](Foundations/Right%20to%20left.md)
-  - [SF Symbols](Foundations/SF%20Symbols.md)
-  - [Spatial layout](Foundations/Spatial%20layout.md)
-  - [Typography](Foundations/Typography.md)
-  - [Writing](Foundations/Writing.md)
-- [Patterns](Patterns.md)
-  - [Charting data](Patterns/Charting%20data.md)
-  - [Collaboration and sharing](Patterns/Collaboration%20and%20sharing.md)
-  - [Drag and drop](Patterns/Drag%20and%20drop.md)
-  - [Entering data](Patterns/Entering%20data.md)
-  - [Feedback](Patterns/Feedback.md)
-  - [File management](Patterns/File%20management.md)
-  - [Going full screen](Patterns/Going%20full%20screen.md)
-  - [Launching](Patterns/Launching.md)
-  - [Live-viewing apps](Patterns/Live-viewing%20apps.md)
-  - [Loading](Patterns/Loading.md)
-  - [Managing accounts](Patterns/Managing%20accounts.md)
-  - [Managing notifications](Patterns/Managing%20notifications.md)
-  - [Modality](Patterns/Modality.md)
-  - [Multitasking](Patterns/Multitasking.md)
-  - [Offering help](Patterns/Offering%20help.md)
-  - [Onboarding](Patterns/Onboarding.md)
-  - [Playing audio](Patterns/Playing%20audio.md)
-  - [Playing haptics](Patterns/Playing%20haptics.md)
-  - [Playing video](Patterns/Playing%20video.md)
-  - [Printing](Patterns/Printing.md)
-  - [Ratings and reviews](Patterns/Ratings%20and%20reviews.md)
-  - [Searching](Patterns/Searching.md)
-  - [Settings](Patterns/Settings.md)
-  - [Undo and redo](Patterns/Undo%20and%20redo.md)
-  - [Workouts](Patterns/Workouts.md)
-- [Components](Components.md)
-  - [Content](Components/Content.md)
-    - [Charts](Components/Content/Charts.md)
-    - [Image views](Components/Content/Image%20views.md)
-    - [Text views](Components/Content/Text%20views.md)
-    - [Web views](Components/Content/Web%20views.md)
-  - [Layout and organization](Components/Layout%20and%20organization.md)
-    - [Boxes](Components/Layout%20and%20organization/Boxes.md)
-    - [Collections](Components/Layout%20and%20organization/Collections.md)
-    - [Column views](Components/Layout%20and%20organization/Column%20views.md)
-    - [Disclosure controls](Components/Layout%20and%20organization/Disclosure%20controls.md)
-    - [Labels](Components/Layout%20and%20organization/Labels.md)
-    - [Lists and tables](Components/Layout%20and%20organization/Lists%20and%20tables.md)
-    - [Lockups](Components/Layout%20and%20organization/Lockups.md)
-    - [Outline views](Components/Layout%20and%20organization/Outline%20views.md)
-    - [Split views](Components/Layout%20and%20organization/Split%20views.md)
-    - [Tab views](Components/Layout%20and%20organization/Tab%20views.md)
-  - [Menus and actions](Components/Menus%20and%20actions.md)
-    - [Activity views](Components/Menus%20and%20actions/Activity%20views.md)
-    - [Buttons](Components/Menus%20and%20actions/Buttons.md)
-    - [Context menus](Components/Menus%20and%20actions/Context%20menus.md)
-    - [Dock menus](Components/Menus%20and%20actions/Dock%20menus.md)
-    - [Edit menus](Components/Menus%20and%20actions/Edit%20menus.md)
-    - [Home Screen quick actions](Components/Menus%20and%20actions/Home%20Screen%20quick%20actions.md)
-    - [Menus](Components/Menus%20and%20actions/Menus.md)
-    - [Ornaments](Components/Menus%20and%20actions/Ornaments.md)
-    - [Pop-up buttons](Components/Menus%20and%20actions/Pop-up%20buttons.md)
-    - [Pull-down buttons](Components/Menus%20and%20actions/Pull-down%20buttons.md)
-    - [The menu bar](Components/Menus%20and%20actions/The%20menu%20bar.md)
-    - [Toolbars](Components/Menus%20and%20actions/Toolbars.md)
-  - [Navigation and search](Components/Navigation%20and%20search.md)
-    - [Path controls](Components/Navigation%20and%20search/Path%20controls.md)
-    - [Search fields](Components/Navigation%20and%20search/Search%20fields.md)
-    - [Sidebars](Components/Navigation%20and%20search/Sidebars.md)
-    - [Tab bars](Components/Navigation%20and%20search/Tab%20bars.md)
-    - [Token fields](Components/Navigation%20and%20search/Token%20fields.md)
-  - [Presentation](Components/Presentation.md)
-    - [Action sheets](Components/Presentation/Action%20sheets.md)
-    - [Alerts](Components/Presentation/Alerts.md)
-    - [Page controls](Components/Presentation/Page%20controls.md)
-    - [Panels](Components/Presentation/Panels.md)
-    - [Popovers](Components/Presentation/Popovers.md)
-    - [Scroll views](Components/Presentation/Scroll%20views.md)
-    - [Sheets](Components/Presentation/Sheets.md)
-    - [Windows](Components/Presentation/Windows.md)
-  - [Selection and input](Components/Selection%20and%20input.md)
-    - [Color wells](Components/Selection%20and%20input/Color%20wells.md)
-    - [Combo boxes](Components/Selection%20and%20input/Combo%20boxes.md)
-    - [Digit entry views](Components/Selection%20and%20input/Digit%20entry%20views.md)
-    - [Image wells](Components/Selection%20and%20input/Image%20wells.md)
-    - [Pickers](Components/Selection%20and%20input/Pickers.md)
-    - [Segmented controls](Components/Selection%20and%20input/Segmented%20controls.md)
-    - [Sliders](Components/Selection%20and%20input/Sliders.md)
-    - [Steppers](Components/Selection%20and%20input/Steppers.md)
-    - [Text fields](Components/Selection%20and%20input/Text%20fields.md)
-    - [Toggles](Components/Selection%20and%20input/Toggles.md)
-    - [Virtual keyboards](Components/Selection%20and%20input/Virtual%20keyboards.md)
-  - [Status](Components/Status.md)
-    - [Activity rings](Components/Status/Activity%20rings.md)
-    - [Gauges](Components/Status/Gauges.md)
-    - [Progress indicators](Components/Status/Progress%20indicators.md)
-    - [Rating indicators](Components/Status/Rating%20indicators.md)
-  - [System experiences](Components/System%20experiences.md)
-    - [App Shortcuts](Components/System%20experiences/App%20Shortcuts.md)
-    - [Complications](Components/System%20experiences/Complications.md)
-    - [Controls](Components/System%20experiences/Controls.md)
-    - [Live Activities](Components/System%20experiences/Live%20Activities.md)
-    - [Notifications](Components/System%20experiences/Notifications.md)
-    - [Snippets](Components/System%20experiences/Snippets.md)
-    - [Status bars](Components/System%20experiences/Status%20bars.md)
-    - [Top Shelf](Components/System%20experiences/Top%20Shelf.md)
-    - [Watch faces](Components/System%20experiences/Watch%20faces.md)
-    - [Widgets](Components/System%20experiences/Widgets.md)
-- [Inputs](Inputs.md)
-  - [Action button](Inputs/Action%20button.md)
-  - [Apple Pencil and Scribble](Inputs/Apple%20Pencil%20and%20Scribble.md)
-  - [Camera Control](Inputs/Camera%20Control.md)
-  - [Digital Crown](Inputs/Digital%20Crown.md)
-  - [Eyes](Inputs/Eyes.md)
-  - [Focus and selection](Inputs/Focus%20and%20selection.md)
-  - [Game controls](Inputs/Game%20controls.md)
-  - [Gestures](Inputs/Gestures.md)
-  - [Gyroscope and accelerometer](Inputs/Gyroscope%20and%20accelerometer.md)
-  - [Keyboards](Inputs/Keyboards.md)
-  - [Nearby interactions](Inputs/Nearby%20interactions.md)
-  - [Pointing devices](Inputs/Pointing%20devices.md)
-  - [Remotes](Inputs/Remotes.md)
-- [Technologies](Technologies.md)
-  - [AirPlay](Technologies/AirPlay.md)
-  - [Always On](Technologies/Always%20On.md)
-  - [App Clips](Technologies/App%20Clips.md)
-  - [Apple Pay](Technologies/Apple%20Pay.md)
-  - [Augmented reality](Technologies/Augmented%20reality.md)
-  - [CareKit](Technologies/CareKit.md)
-  - [CarPlay](Technologies/CarPlay.md)
-  - [Game Center](Technologies/Game%20Center.md)
-  - [Generative AI](Technologies/Generative%20AI.md)
-  - [HealthKit](Technologies/HealthKit.md)
-  - [HomeKit](Technologies/HomeKit.md)
-  - [iCloud](Technologies/iCloud.md)
-  - [ID Verifier](Technologies/ID%20Verifier.md)
-  - [iMessage apps and stickers](Technologies/iMessage%20apps%20and%20stickers.md)
-  - [In-app purchase](Technologies/In-app%20purchase.md)
-  - [Live Photos](Technologies/Live%20Photos.md)
-  - [Mac Catalyst](Technologies/Mac%20Catalyst.md)
-  - [Machine learning](Technologies/Machine%20learning.md)
-  - [Maps](Technologies/Maps.md)
-  - [NFC](Technologies/NFC.md)
-  - [Photo editing](Technologies/Photo%20editing.md)
-  - [ResearchKit](Technologies/ResearchKit.md)
-  - [SharePlay](Technologies/SharePlay.md)
-  - [ShazamKit](Technologies/ShazamKit.md)
-  - [Sign in with Apple](Technologies/Sign%20in%20with%20Apple.md)
-  - [Siri](Technologies/Siri.md)
-  - [Tap to Pay on iPhone](Technologies/Tap%20to%20Pay%20on%20iPhone.md)
-  - [VoiceOver](Technologies/VoiceOver.md)
-  - [Wallet](Technologies/Wallet.md)
+- [Getting started](Getting-started)
+  - [Design principles](Design-principles)
+  - [Designing for iOS](Designing-for-iOS)
+  - [Designing for iPadOS](Designing-for-iPadOS)
+  - [Designing for macOS](Designing-for-macOS)
+  - [Designing for tvOS](Designing-for-tvOS)
+  - [Designing for visionOS](Designing-for-visionOS)
+  - [Designing for watchOS](Designing-for-watchOS)
+  - [Designing for games](Designing-for-games)
+    - [Launching](Launching)
+    - [Onboarding](Onboarding)
+    - [Loading](Loading)
+    - [Layout](Layout)
+    - [Typography](Typography)
+    - [Going full screen](Going-full-screen)
+    - [Game controls](Game-controls)
+    - [Gestures](Gestures)
+    - [Pointing devices](Pointing-devices)
+    - [Accessibility](Accessibility)
+    - [Inclusion](Inclusion)
+    - [Game Center](Game-Center)
+    - [iCloud](iCloud)
+    - [In-app purchase](In-app-purchase)
+- [Foundations](Foundations)
+  - [Accessibility](Accessibility)
+  - [App icons](App-icons)
+  - [Branding](Branding)
+  - [Color](Color)
+  - [Dark Mode](Dark-Mode)
+  - [Icons](Icons)
+  - [Images](Images)
+  - [Immersive experiences](Immersive-experiences)
+  - [Inclusion](Inclusion)
+  - [Layout](Layout)
+  - [Materials](Materials)
+  - [Motion](Motion)
+  - [Privacy](Privacy)
+  - [Right to left](Right-to-left)
+  - [SF Symbols](SF-Symbols)
+  - [Spatial layout](Spatial-layout)
+  - [Typography](Typography)
+  - [Writing](Writing)
+- [Patterns](Patterns)
+  - [Charting data](Charting-data)
+  - [Collaboration and sharing](Collaboration-and-sharing)
+  - [Drag and drop](Drag-and-drop)
+  - [Entering data](Entering-data)
+  - [Feedback](Feedback)
+  - [File management](File-management)
+  - [Going full screen](Going-full-screen)
+  - [Launching](Launching)
+  - [Live-viewing apps](Live-viewing-apps)
+  - [Loading](Loading)
+  - [Managing accounts](Managing-accounts)
+  - [Managing notifications](Managing-notifications)
+  - [Modality](Modality)
+  - [Multitasking](Multitasking)
+  - [Offering help](Offering-help)
+  - [Onboarding](Onboarding)
+  - [Playing audio](Playing-audio)
+  - [Playing haptics](Playing-haptics)
+  - [Playing video](Playing-video)
+  - [Printing](Printing)
+  - [Ratings and reviews](Ratings-and-reviews)
+  - [Searching](Searching)
+  - [Settings](Settings)
+  - [Undo and redo](Undo-and-redo)
+  - [Workouts](Workouts)
+- [Components](Components)
+  - [Content](Content)
+    - [Charts](Charts)
+    - [Image views](Image-views)
+    - [Text views](Text-views)
+    - [Web views](Web-views)
+  - [Layout and organization](Layout-and-organization)
+    - [Boxes](Boxes)
+    - [Collections](Collections)
+    - [Column views](Column-views)
+    - [Disclosure controls](Disclosure-controls)
+    - [Labels](Labels)
+    - [Lists and tables](Lists-and-tables)
+    - [Lockups](Lockups)
+    - [Outline views](Outline-views)
+    - [Split views](Split-views)
+    - [Tab views](Tab-views)
+  - [Menus and actions](Menus-and-actions)
+    - [Activity views](Activity-views)
+    - [Buttons](Buttons)
+    - [Context menus](Context-menus)
+    - [Dock menus](Dock-menus)
+    - [Edit menus](Edit-menus)
+    - [Home Screen quick actions](Home-Screen-quick-actions)
+    - [Menus](Menus)
+    - [Ornaments](Ornaments)
+    - [Pop-up buttons](Pop-up-buttons)
+    - [Pull-down buttons](Pull-down-buttons)
+    - [The menu bar](The-menu-bar)
+    - [Toolbars](Toolbars)
+  - [Navigation and search](Navigation-and-search)
+    - [Path controls](Path-controls)
+    - [Search fields](Search-fields)
+    - [Sidebars](Sidebars)
+    - [Tab bars](Tab-bars)
+    - [Token fields](Token-fields)
+  - [Presentation](Presentation)
+    - [Action sheets](Action-sheets)
+    - [Alerts](Alerts)
+    - [Page controls](Page-controls)
+    - [Panels](Panels)
+    - [Popovers](Popovers)
+    - [Scroll views](Scroll-views)
+    - [Sheets](Sheets)
+    - [Windows](Windows)
+  - [Selection and input](Selection-and-input)
+    - [Color wells](Color-wells)
+    - [Combo boxes](Combo-boxes)
+    - [Digit entry views](Digit-entry-views)
+    - [Image wells](Image-wells)
+    - [Pickers](Pickers)
+    - [Segmented controls](Segmented-controls)
+    - [Sliders](Sliders)
+    - [Steppers](Steppers)
+    - [Text fields](Text-fields)
+    - [Toggles](Toggles)
+    - [Virtual keyboards](Virtual-keyboards)
+  - [Status](Status)
+    - [Activity rings](Activity-rings)
+    - [Gauges](Gauges)
+    - [Progress indicators](Progress-indicators)
+    - [Rating indicators](Rating-indicators)
+  - [System experiences](System-experiences)
+    - [App Shortcuts](App-Shortcuts)
+    - [Complications](Complications)
+    - [Controls](Controls)
+    - [Live Activities](Live-Activities)
+    - [Notifications](Notifications)
+    - [Snippets](Snippets)
+    - [Status bars](Status-bars)
+    - [Top Shelf](Top-Shelf)
+    - [Watch faces](Watch-faces)
+    - [Widgets](Widgets)
+- [Inputs](Inputs)
+  - [Action button](Action-button)
+  - [Apple Pencil and Scribble](Apple-Pencil-and-Scribble)
+  - [Camera Control](Camera-Control)
+  - [Digital Crown](Digital-Crown)
+  - [Eyes](Eyes)
+  - [Focus and selection](Focus-and-selection)
+  - [Game controls](Game-controls)
+  - [Gestures](Gestures)
+  - [Gyroscope and accelerometer](Gyroscope-and-accelerometer)
+  - [Keyboards](Keyboards)
+  - [Nearby interactions](Nearby-interactions)
+  - [Pointing devices](Pointing-devices)
+  - [Remotes](Remotes)
+- [Technologies](Technologies)
+  - [AirPlay](AirPlay)
+  - [Always On](Always-On)
+  - [App Clips](App-Clips)
+  - [Apple Pay](Apple-Pay)
+  - [Augmented reality](Augmented-reality)
+  - [CareKit](CareKit)
+  - [CarPlay](CarPlay)
+  - [Game Center](Game-Center)
+  - [Generative AI](Generative-AI)
+  - [HealthKit](HealthKit)
+  - [HomeKit](HomeKit)
+  - [iCloud](iCloud)
+  - [ID Verifier](ID-Verifier)
+  - [iMessage apps and stickers](iMessage-apps-and-stickers)
+  - [In-app purchase](In-app-purchase)
+  - [Live Photos](Live-Photos)
+  - [Mac Catalyst](Mac-Catalyst)
+  - [Machine learning](Machine-learning)
+  - [Maps](Maps)
+  - [NFC](NFC)
+  - [Photo editing](Photo-editing)
+  - [ResearchKit](ResearchKit)
+  - [SharePlay](SharePlay)
+  - [ShazamKit](ShazamKit)
+  - [Sign in with Apple](Sign-in-with-Apple)
+  - [Siri](Siri)
+  - [Tap to Pay on iPhone](Tap-to-Pay-on-iPhone)
+  - [VoiceOver](VoiceOver)
+  - [Wallet](Wallet)
 
 ---
 *Source: [https://developer.apple.com/design/human-interface-guidelines](https://developer.apple.com/design/human-interface-guidelines)*

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Selection and input](../Selection%20and%20input.md) › **Toggles**
+[Human Interface Guidelines](Home) › [Components](Components) › [Selection and input](Selection-and-input) › **Toggles**
 
 # Toggles
 
@@ -16,7 +16,7 @@ In addition to toggles, all platforms also support buttons that behave like togg
 
 ## Best practices
 
-**Use a toggle to help people choose between two opposing values that affect the state of content or a view.** A toggle always lets people manage the state of something, so if you need to support other types of actions — such as choosing from a list of items — use a different component, like a [Pop-up buttons](../Menus%20and%20actions/Pop-up%20buttons.md).
+**Use a toggle to help people choose between two opposing values that affect the state of content or a view.** A toggle always lets people manage the state of something, so if you need to support other types of actions — such as choosing from a list of items — use a different component, like a [Pop-up buttons](Pop-up-buttons).
 
 **Clearly identify the setting, view, or content the toggle affects.** In general, the surrounding context provides enough information for people to understand what they’re turning on or off. In some cases, often in macOS apps, you can also supply a label to describe the state the toggle controls. If you use a button that behaves like a toggle, you generally use an interface icon that communicates its purpose, and you update its appearance — typically by changing the background — based on the current state.
 
@@ -148,7 +148,7 @@ A radio button’s state is either selected (a filled circle) or deselected (an 
 
 **Prefer a set of radio buttons to present mutually exclusive options.** If you need to let people choose multiple options in a set, use checkboxes instead.
 
-**Avoid listing too many radio buttons in a set.** A long list of radio buttons takes up a lot of space in the interface and can be overwhelming. If you need to present more than about five options, consider using a component like a [Pop-up buttons](../Menus%20and%20actions/Pop-up%20buttons.md) instead.
+**Avoid listing too many radio buttons in a set.** A long list of radio buttons takes up a lot of space in the interface and can be overwhelming. If you need to present more than about five options, consider using a component like a [Pop-up buttons](Pop-up-buttons) instead.
 
 **To present a single setting that can be on or off, prefer a checkbox.** Although a single radio button can also turn something on or off, the presence or absence of the checkmark in a checkbox can make the current state easier to understand at a glance. In rare cases where a single checkbox doesn’t clearly communicate the opposing states, you can use a pair of radio buttons, each with a label that specifies the state it controls.
 
@@ -160,7 +160,7 @@ A radio button’s state is either selected (a filled circle) or deselected (an 
 
 #### Related
 
-[Layout](../../Foundations/Layout.md)
+[Layout](Layout)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Action button**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Action button**
 
 # Action button
 
@@ -10,7 +10,7 @@
 
 ![A sketch of an arrow pointing toward the Action button on Apple Watch, suggesting initiating an action. The image is overlaid with rectangular and circular grid lines and is tinted purple to subtly reflect the purple in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/inputs-action-button-intro@2x.png)
 
-On a supported device, people can use the Action button to run [App Shortcuts](../Components/System%20experiences/App%20Shortcuts.md) or access system-provided functionality, like turning the flashlight on or off. On Apple Watch Ultra, the Action button supports activity-related actions, including workouts and dives.
+On a supported device, people can use the Action button to run [App Shortcuts](App-Shortcuts) or access system-provided functionality, like turning the flashlight on or off. On Apple Watch Ultra, the Action button supports activity-related actions, including workouts and dives.
 
 A person chooses a function for the Action button when they set up their device; later, they can adjust this choice in Settings. When someone associates an App Shortcut with the Action button, pressing the button runs the App Shortcut similarly to using their voice with Siri or tapping it in Spotlight.
 
@@ -18,7 +18,7 @@ When designing your app or game, think of the Action button as another way for s
 
 ## Best practices
 
-**Support the Action button with a set of your app’s essential functions.** For example, if your cooking app includes an egg timer, a “Start Egg Timer” action might be one that people want to initiate when they press the Action button. You don’t need to offer an App Shortcut that opens your app, because the system provides this function already. Your app icon, widgets, and Apple Watch complications give people other quick ways to open your app. For additional guidance, see [App Shortcuts](../Components/System%20experiences/App%20Shortcuts.md).
+**Support the Action button with a set of your app’s essential functions.** For example, if your cooking app includes an egg timer, a “Start Egg Timer” action might be one that people want to initiate when they press the Action button. You don’t need to offer an App Shortcut that opens your app, because the system provides this function already. Your app icon, widgets, and Apple Watch complications give people other quick ways to open your app. For additional guidance, see [App Shortcuts](App-Shortcuts).
 
 **For each action you support, write a short label that succinctly describes it.** People see your labels when they visit Settings to configure the Action button’s behavior. Create labels that use [title-style capitalization](https://support.apple.com/guide/applestyleguide/c-apsgb744e4a3/web#apdca93e113f1d64), begin with a verb, use present tense, and exclude articles and prepositions. Keep labels as short as possible, with a maximum of three words. For example, use “Start Race” instead of “Started Race” or “Start the Race.”
 
@@ -30,7 +30,7 @@ When designing your app or game, think of the Action button as another way for s
 
 ### iOS
 
-**Let people use your actions without leaving their current context.** When possible, make use of lightweight multitasking capabilities like [Live Activities](../Components/System%20experiences/Live%20Activities.md) and custom snippets to provide functionality without opening your app. For example, the “Set Timer” action doesn’t launch the Clock app; it prompts people to set a duration for the timer, and then launches a Live Activity with the countdown.
+**Let people use your actions without leaving their current context.** When possible, make use of lightweight multitasking capabilities like [Live Activities](Live-Activities) and custom snippets to provide functionality without opening your app. For example, the “Set Timer” action doesn’t launch the Clock app; it prompts people to set a duration for the timer, and then launches a Live Activity with the countdown.
 
 ### watchOS
 
@@ -46,13 +46,13 @@ In watchOS, a person can assign the Action button’s first press to drop a wayp
 
 #### Related
 
-[Workouts](../Patterns/Workouts.md)
+[Workouts](Workouts)
 
-[Digital Crown](Digital%20Crown.md)
+[Digital Crown](Digital-Crown)
 
-[App Shortcuts](../Components/System%20experiences/App%20Shortcuts.md)
+[App Shortcuts](App-Shortcuts)
 
-[Live Activities](../Components/System%20experiences/Live%20Activities.md)
+[Live Activities](Live-Activities)
 
 ## Change log
 

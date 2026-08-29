@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Menus and actions](../Menus%20and%20actions.md) › **Menus**
+[Human Interface Guidelines](Home) › [Components](Components) › [Menus and actions](Menus-and-actions) › **Menus**
 
 # Menus
 
@@ -14,7 +14,7 @@ Menus are ubiquitous in apps and games, so most people already know how to use t
 
 > **Note**
 >
-> Several system-provided components also include menus that support specific use cases. For example, a [Pop-up buttons](Pop-up%20buttons.md) or [Pull-down buttons](Pull-down%20buttons.md) can reveal a menu of options directly related to its action; a [Context menus](Context%20menus.md) lets people access a small number of frequently used actions relevant to their current view or task; and in macOS and iPadOS, [The menu bar](The%20menu%20bar.md) menus contain all the commands people can perform in the app or game.
+> Several system-provided components also include menus that support specific use cases. For example, a [Pop-up buttons](Pop-up-buttons) or [Pull-down buttons](Pull-down-buttons) can reveal a menu of options directly related to its action; a [Context menus](Context-menus) lets people access a small number of frequently used actions relevant to their current view or task; and in macOS and iPadOS, [The menu bar](The-menu-bar) menus contain all the commands people can perform in the app or game.
 
 ## Labels
 
@@ -105,11 +105,11 @@ Menu items often represent attributes or objects that people can turn on or off.
 
 ## In-game menus
 
-In-game menus give players ways to control gameplay as well as determine [settings](../../Patterns/Settings.md) for the game as a whole.
+In-game menus give players ways to control gameplay as well as determine [settings](Settings) for the game as a whole.
 
 **Let players navigate in-game menus using the platform’s default interaction method.** People expect to use the same interactions to navigate your menus as they use for navigating other menus on the device. For example, players expect to navigate your game menus using touch in iOS and iPadOS, and direct and indirect gestures in visionOS.
 
-**Make sure your menus remain easy to open and read on all platforms you support.** Each platform defines specific sizes that work best for fonts and interaction targets. Sometimes, scaling your game content to display on a different screen — especially a mobile device screen — can make in-game menus too small for people to read or interact with. If this happens, modify the size of the tap targets and consider alternative ways to communicate the menu’s content. For guidance, see [Typography](../../Foundations/Typography.md) and [Touch controls](https://developer.apple.com/design/human-interface-guidelines/game-controls#Touch-controls).
+**Make sure your menus remain easy to open and read on all platforms you support.** Each platform defines specific sizes that work best for fonts and interaction targets. Sometimes, scaling your game content to display on a different screen — especially a mobile device screen — can make in-game menus too small for people to read or interact with. If this happens, modify the size of the tap targets and consider alternative ways to communicate the menu’s content. For guidance, see [Typography](Typography) and [Touch controls](https://developer.apple.com/design/human-interface-guidelines/game-controls#Touch-controls).
 
 ## Platform considerations
 
@@ -143,13 +143,13 @@ In visionOS, a menu can display items using the small or large layout styles tha
 
 #### Related
 
-[Pop-up buttons](Pop-up%20buttons.md)
+[Pop-up buttons](Pop-up-buttons)
 
-[Pull-down buttons](Pull-down%20buttons.md)
+[Pull-down buttons](Pull-down-buttons)
 
-[Context menus](Context%20menus.md)
+[Context menus](Context-menus)
 
-[The menu bar](The%20menu%20bar.md)
+[The menu bar](The-menu-bar)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Sign in with Apple**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Sign in with Apple**
 
 # Sign in with Apple
 

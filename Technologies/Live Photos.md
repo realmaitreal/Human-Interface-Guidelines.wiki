@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Live Photos**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Live Photos**
 
 # Live Photos
 

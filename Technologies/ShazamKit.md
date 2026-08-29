@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **ShazamKit**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **ShazamKit**
 
 # ShazamKit
 
@@ -12,7 +12,7 @@ You can use ShazamKit to provide features like:
 - Making media content accessible to people with hearing disabilities by providing closed captions or sign language that syncs with the audio
 - Synchronizing in-app experiences with virtual content in contexts like online learning and retail
 
-If you need the device microphone to get audio samples for your app to recognize, you must request access to it. As with all types of permission requests, it’s important to help people understand why you’re asking for access. For guidance, see [Privacy](../Foundations/Privacy.md).
+If you need the device microphone to get audio samples for your app to recognize, you must request access to it. As with all types of permission requests, it’s important to help people understand why you’re asking for access. For guidance, see [Privacy](Privacy).
 
 ![A screenshot of the Math School app’s permission alert on iPhone. The alert reads 'Math School would like to access your microphone. Synchronize reading and math exercises with videos played by your teacher.' There are two buttons available: Not Now and Allow.](https://developer.apple.com/tutorials/images/com.apple.HIG/shazamkit-mic-permission@2x.png)
 

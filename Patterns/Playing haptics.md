@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Playing haptics**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Playing haptics**
 
 # Playing haptics
 
@@ -14,8 +14,8 @@ Depending on the platform and the device people are using, the system can play h
 
 In addition to built-in haptic capabilities, some external input devices can also play haptics. For example:
 
-- In an iPadOS, macOS, tvOS, or visionOS app or game, [Game controls](../Inputs/Game%20controls.md) can provide haptic feedback (for developer guidance, see [Playing Haptics on Game Controllers](https://developer.apple.com/documentation/corehaptics/playing-haptics-on-game-controllers)).
-- [Apple Pencil and Scribble](../Inputs/Apple%20Pencil%20and%20Scribble.md) and some trackpads can provide haptic feedback when connected to certain iPad models. (For details on Apple Pencil features and compatibility, see [Apple Pencil](https://www.apple.com/apple-pencil/).)
+- In an iPadOS, macOS, tvOS, or visionOS app or game, [Game controls](Game-controls) can provide haptic feedback (for developer guidance, see [Playing Haptics on Game Controllers](https://developer.apple.com/documentation/corehaptics/playing-haptics-on-game-controllers)).
+- [Apple Pencil and Scribble](Apple-Pencil-and-Scribble) and some trackpads can provide haptic feedback when connected to certain iPad models. (For details on Apple Pencil features and compatibility, see [Apple Pencil](https://www.apple.com/apple-pencil/).)
 
 ## Best practices
 
@@ -54,7 +54,7 @@ By combining transient and continuous events, varying sharpness and intensity, a
 
 On supported iPhone models, you can add haptics to your experience in the following ways:
 
-- Use standard UI components — like [toggles](../Components/Selection%20and%20input/Toggles.md), [sliders](../Components/Selection%20and%20input/Sliders.md), and [pickers](../Components/Selection%20and%20input/Pickers.md) — that play Apple-designed system haptics by default.
+- Use standard UI components — like [toggles](Toggles), [sliders](Sliders), and [pickers](Pickers) — that play Apple-designed system haptics by default.
 - When it makes sense, use a feedback generator to play one of several predefined haptic patterns in the categories of [notification](https://developer.apple.com/design/human-interface-guidelines/playing-haptics#Notification), [impact](https://developer.apple.com/design/human-interface-guidelines/playing-haptics#Impact), and [selection](https://developer.apple.com/design/human-interface-guidelines/playing-haptics#Selection) (for developer guidance, see [UIFeedbackGenerator](https://developer.apple.com/documentation/uikit/uifeedbackgenerator)).
 
 #### Notification
@@ -91,9 +91,9 @@ watchOS defines the following set of haptics, each of which conveys a specific m
 
 #### Related
 
-[Feedback](Feedback.md)
+[Feedback](Feedback)
 
-[Gestures](../Inputs/Gestures.md)
+[Gestures](Gestures)
 
 #### Developer documentation
 

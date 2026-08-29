@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Accessibility**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Accessibility**
 
 # Accessibility
 
@@ -36,7 +36,7 @@ The people who use your interface may be blind, color blind, or have low vision 
 | visionOS | 17 pt | 12 pt |
 | watchOS | 16 pt | 12 pt |
 
-**Bear in mind that font weight can also impact how easy text is to read.** If you’re using a custom font with a thin weight, aim for larger than the recommended sizes to increase legibility. For more guidance, see [Typography](Typography.md).
+**Bear in mind that font weight can also impact how easy text is to read.** If you’re using a custom font with a thin weight, aim for larger than the recommended sizes to increase legibility. For more guidance, see [Typography](Typography).
 
 <table>
 <tr>
@@ -63,7 +63,7 @@ The people who use your interface may be blind, color blind, or have low vision 
 | 18 pts | All | 3:1 |
 | All | Bold | 3:1 |
 
-If your app doesn’t provide this minimum contrast by default, ensure it at least provides a higher contrast color scheme when the system setting Increase Contrast is turned on. If your app supports [Dark Mode](Dark%20Mode.md), make sure to check the minimum contrast in both light and dark appearances.
+If your app doesn’t provide this minimum contrast by default, ensure it at least provides a higher contrast color scheme when the system setting Increase Contrast is turned on. If your app supports [Dark Mode](Dark-Mode), make sure to check the minimum contrast in both light and dark appearances.
 
 <table>
 <tr>
@@ -86,7 +86,7 @@ If your app doesn’t provide this minimum contrast by default, ensure it at lea
 </tr>
 </table>
 
-**Prefer system-defined colors.** These colors have their own accessible variants that automatically adapt when people adjust their color preferences, such as enabling Increase Contrast or toggling between the light and dark appearances. For guidance, see [Color](Color.md).
+**Prefer system-defined colors.** These colors have their own accessible variants that automatically adapt when people adjust their color preferences, such as enabling Increase Contrast or toggling between the light and dark appearances. For guidance, see [Color](Color).
 
 <table>
 <tr>
@@ -128,7 +128,7 @@ If your app doesn’t provide this minimum contrast by default, ensure it at lea
 </tr>
 </table>
 
-**Describe your app’s interface and content for VoiceOver.** VoiceOver is a screen reader that lets people experience your app’s interface without needing to see the screen. For more guidance, see [VoiceOver](../Technologies/VoiceOver.md).
+**Describe your app’s interface and content for VoiceOver.** VoiceOver is a screen reader that lets people experience your app’s interface without needing to see the screen. For more guidance, see [VoiceOver](VoiceOver).
 
 ## Hearing
 
@@ -145,7 +145,7 @@ The people who use your interface may be deaf or hard of hearing. They may also 
 
 For developer guidance, see [Selecting subtitles and alternative audio tracks](https://developer.apple.com/documentation/avfoundation/selecting-subtitles-and-alternative-audio-tracks).
 
-**Use haptics in addition to audio cues.** If your interface conveys information through audio cues — such as a success chime, error sound, or game feedback — consider pairing that sound with matching haptics for people who can’t perceive the audio or have their audio turned off. In iOS and iPadOS, you can also use [Music Haptics](https://developer.apple.com/documentation/mediaaccessibility/music-haptics) and [Audio graphs](https://developer.apple.com/documentation/accessibility/audio-graphs) to let people experience music and infographics through vibration and texture. For guidance, see [Playing haptics](../Patterns/Playing%20haptics.md).
+**Use haptics in addition to audio cues.** If your interface conveys information through audio cues — such as a success chime, error sound, or game feedback — consider pairing that sound with matching haptics for people who can’t perceive the audio or have their audio turned off. In iOS and iPadOS, you can also use [Music Haptics](https://developer.apple.com/documentation/mediaaccessibility/music-haptics) and [Audio graphs](https://developer.apple.com/documentation/accessibility/audio-graphs) to let people experience music and infographics through vibration and texture. For guidance, see [Playing haptics](Playing-haptics).
 
 ![An illustration of an iPhone device vibrating as music plays from the device.](https://developer.apple.com/tutorials/images/com.apple.HIG/accessibility-haptic-audio-combo@2x.png)
 
@@ -213,9 +213,9 @@ Ensure your interface offers a comfortable experience for people with limited de
 
 **Let people use Voice Control to give guidance and enter information verbally.** With Voice Control, people can interact with their devices entirely by speaking commands. They can perform gestures, interact with screen elements, dictate and edit text, and more. To ensure a smooth experience, label interface elements appropriately. For developer guidance, see [Voice Control](https://developer.apple.com/documentation/accessibility/voice-control).
 
-**Integrate with Siri and Shortcuts to let people perform tasks using voice alone.** When your app supports Siri and Shortcuts, people can automate the important and repetitive tasks they perform regularly. They can initiate these tasks from Siri, the Action button on their iPhone or Apple Watch, and shortcuts on their Home Screen or in Control Center. For guidance, see [Siri](../Technologies/Siri.md).
+**Integrate with Siri and Shortcuts to let people perform tasks using voice alone.** When your app supports Siri and Shortcuts, people can automate the important and repetitive tasks they perform regularly. They can initiate these tasks from Siri, the Action button on their iPhone or Apple Watch, and shortcuts on their Home Screen or in Control Center. For guidance, see [Siri](Siri).
 
-**Support mobility-related assistive technologies.** Features like [VoiceOver](../Technologies/VoiceOver.md), AssistiveTouch, Full Keyboard Access, Pointer Control, and [Switch Control](https://developer.apple.com/documentation/accessibility/switch-control) offer alternative ways for people with low mobility to interact with their devices. Conduct testing and verify that your app or game supports these technologies, and that your interface elements are appropriately labeled to ensure a great experience. For more information, see [Performing accessibility testing for your app](https://developer.apple.com/documentation/accessibility/performing-accessibility-testing-for-your-app).
+**Support mobility-related assistive technologies.** Features like [VoiceOver](VoiceOver), AssistiveTouch, Full Keyboard Access, Pointer Control, and [Switch Control](https://developer.apple.com/documentation/accessibility/switch-control) offer alternative ways for people with low mobility to interact with their devices. Conduct testing and verify that your app or game supports these technologies, and that your interface elements are appropriately labeled to ensure a great experience. For more information, see [Performing accessibility testing for your app](https://developer.apple.com/documentation/accessibility/performing-accessibility-testing-for-your-app).
 
 ## Speech
 
@@ -223,7 +223,7 @@ Ensure your interface offers a comfortable experience for people with limited de
 
 Apple’s accessibility features help people with speech disabilities and people who prefer text-based interactions to communicate effectively using their devices.
 
-**Let people use the keyboard alone to navigate and interact with your app.** People can turn on Full Keyboard Access to navigate apps using their physical keyboard. The system also defines accessibility keyboard shortcuts and a wide range of other [keyboard shortcuts](https://support.apple.com/en-us/102650) that many people use all the time. Avoid overriding system-defined keyboard shortcuts and evaluate your app to ensure it works well with Full Keyboard Access. For additional guidance, see [Keyboards](../Inputs/Keyboards.md). For developer guidance, see [Support Full Keyboard Access in your iOS app](https://developer.apple.com/videos/play/wwdc2021/10120).
+**Let people use the keyboard alone to navigate and interact with your app.** People can turn on Full Keyboard Access to navigate apps using their physical keyboard. The system also defines accessibility keyboard shortcuts and a wide range of other [keyboard shortcuts](https://support.apple.com/en-us/102650) that many people use all the time. Avoid overriding system-defined keyboard shortcuts and evaluate your app to ensure it works well with Full Keyboard Access. For additional guidance, see [Keyboards](Keyboards). For developer guidance, see [Support Full Keyboard Access in your iOS app](https://developer.apple.com/videos/play/wwdc2021/10120).
 
 **Support Switch Control.** Switch Control is an assistive technology that lets people control their devices through separate hardware, game controllers, or sounds such as a click or a pop. People can perform actions like selecting, tapping, typing, and drawing when your app or game supports the ability to navigate using Switch Control. For developer guidance, see [Switch Control](https://developer.apple.com/documentation/accessibility/switch-control).
 
@@ -298,11 +298,11 @@ For additional guidance, see [Create accessible spatial experiences](https://dev
 
 #### Related
 
-[Inclusion](Inclusion.md)
+[Inclusion](Inclusion)
 
-[Typography](Typography.md)
+[Typography](Typography)
 
-[VoiceOver](../Technologies/VoiceOver.md)
+[VoiceOver](VoiceOver)
 
 #### Developer documentation
 

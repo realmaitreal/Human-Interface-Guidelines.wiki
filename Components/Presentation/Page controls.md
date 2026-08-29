@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Presentation](../Presentation.md) › **Page controls**
+[Human Interface Guidelines](Home) › [Components](Components) › [Presentation](Presentation) › **Page controls**
 
 # Page controls
 
@@ -28,7 +28,7 @@ By default, a page control uses the system-provided dot image for all indicators
 
 If it enhances your app or game, you can provide a custom image to use as the default image for all indicators and you can also supply a different image for a specific page. For developer guidance, see [preferredIndicatorImage](https://developer.apple.com/documentation/uikit/uipagecontrol/preferredindicatorimage) and [setIndicatorImage(_:forPage:)](https://developer.apple.com/documentation/uikit/uipagecontrol/setindicatorimage(_:forpage:)).
 
-**Make sure custom indicator images are simple and clear.** Avoid complex shapes, and don’t include negative space, text, or inner lines, because these details can make an icon muddy and indecipherable at very small sizes. Consider using simple [SF Symbols](../../Foundations/SF%20Symbols.md) as indicators or design your own icons. For guidance, see [Icons](../../Foundations/Icons.md).
+**Make sure custom indicator images are simple and clear.** Avoid complex shapes, and don’t include negative space, text, or inner lines, because these details can make an icon muddy and indecipherable at very small sizes. Consider using simple [SF Symbols](SF-Symbols) as indicators or design your own icons. For guidance, see [Icons](Icons).
 
 **Customize the default indicator image only when it enhances the page control’s overall meaning.** For example, if every page you list contains bookmarks, you might use the `bookmark.fill` symbol as the default indicator image.
 
@@ -95,7 +95,7 @@ In visionOS, page controls represent available pages and indicate the current pa
 
 ### watchOS
 
-In watchOS, page controls can be displayed at the bottom of the screen for horizontal pagination, or next to the Digital Crown when presenting a vertical [tab view](../Layout%20and%20organization/Tab%20views.md). When using vertical tab views, the page indicator shows people where they are in the navigation, both within the current page and within the set of pages. The page control transitions between scrolling through a page’s content and scrolling to other pages.
+In watchOS, page controls can be displayed at the bottom of the screen for horizontal pagination, or next to the Digital Crown when presenting a vertical [tab view](Tab-views). When using vertical tab views, the page indicator shows people where they are in the navigation, both within the current page and within the set of pages. The page control transitions between scrolling through a page’s content and scrolling to other pages.
 
 <table>
 <tr>
@@ -122,7 +122,7 @@ In watchOS, page controls can be displayed at the bottom of the screen for horiz
 
 #### Related
 
-[Scroll views](Scroll%20views.md)
+[Scroll views](Scroll-views)
 
 #### Developer documentation
 

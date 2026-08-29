@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Offering help**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Offering help**
 
 # Offering help
 
@@ -16,7 +16,7 @@
 
 **Use relevant and consistent language and images in your help content.** Always make sure guidance is appropriate for the current context. For example, if someone’s using the Siri Remote with your tvOS experience, don’t show tips or images that feature a game controller. Also be sure the terms and descriptions you use are consistent with the platform. For example, don’t write copy that tells people to click a button on an iPhone or tap a menu item on a Mac.
 
-**Make sure all help content is inclusive.** For guidance, see [Inclusion](../Foundations/Inclusion.md).
+**Make sure all help content is inclusive.** For guidance, see [Inclusion](Inclusion).
 
 **Avoid bloating your help content by explaining how standard components or patterns work.** Instead, describe the specific action or task that a standard element performs in your app or game. If your experience introduces a unique control or expects people to use an input device in a nonstandard way — such as holding the Siri Remote rotated 90 degrees — orient people quickly, preferring animation or graphics to educate instead of a lengthy description.
 
@@ -125,11 +125,11 @@ A *tooltip* (called a *help tag* in user documentation) displays a small, transi
 
 #### Related
 
-[Onboarding](Onboarding.md)
+[Onboarding](Onboarding)
 
-[Feedback](Feedback.md)
+[Feedback](Feedback)
 
-[Writing](../Foundations/Writing.md)
+[Writing](Writing)
 
 [Help menu](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar#Help-menu)
 

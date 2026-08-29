@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [System experiences](../System%20experiences.md) › **Controls**
+[Human Interface Guidelines](Home) › [Components](Components) › [System experiences](System-experiences) › **Controls**
 
 # Controls
 
@@ -16,7 +16,7 @@ People can add controls to Control Center by pressing and holding in an empty ar
 
 ## Anatomy
 
-Controls contain a symbol image, a title, and, optionally, a value. The symbol visually represents what the control does and can be a symbol from [SF Symbols](../../Foundations/SF%20Symbols.md) or a custom symbol. The title describes what the control relates to, and the value represents the state of the control. For example, the title can display the name of a light in a room, while the value can display whether it’s on or off.
+Controls contain a symbol image, a title, and, optionally, a value. The symbol visually represents what the control does and can be a symbol from [SF Symbols](SF-Symbols) or a custom symbol. The title describes what the control relates to, and the value represents the state of the control. For example, the title can display the name of a light in a room, while the value can display whether it’s on or off.
 
 ![A diagram showing the placement of the symbol image, the title, and the value for a control toggle.](https://developer.apple.com/tutorials/images/com.apple.HIG/control-medium-anatomy@2x.png)
 
@@ -52,15 +52,15 @@ performed from the Action button*
 
 ## Best practices
 
-**Offer controls for actions that provide the most benefit without having to launch your app.** For example, launching a Live Activity from a control creates an easy and seamless experience that informs someone about progress without having to navigate to your app to stay up to date. For guidance, see [Live Activities](Live%20Activities.md).
+**Offer controls for actions that provide the most benefit without having to launch your app.** For example, launching a Live Activity from a control creates an easy and seamless experience that informs someone about progress without having to navigate to your app to stay up to date. For guidance, see [Live Activities](Live-Activities).
 
 **Update controls when someone interacts with them, when an action completes, or remotely with a push notification.** Update the contents of a control to accurately reflect the state and show if an action is still in progress.
 
-**Choose a descriptive symbol that suggests the behavior of the control.** Depending on where a person adds a control, it may not display the title and value, so the symbol needs to convey enough information about the control’s action. For control toggles, provide a symbol for both the on and off states. For example, use the SF Symbols `door.garage.open` and `door.garage.closed` to represent a control that opens and closes a garage door. For guidance, see [SF Symbols](../../Foundations/SF%20Symbols.md).
+**Choose a descriptive symbol that suggests the behavior of the control.** Depending on where a person adds a control, it may not display the title and value, so the symbol needs to convey enough information about the control’s action. For control toggles, provide a symbol for both the on and off states. For example, use the SF Symbols `door.garage.open` and `door.garage.closed` to represent a control that opens and closes a garage door. For guidance, see [SF Symbols](SF-Symbols).
 
 **Use symbol animations to highlight state changes.** For control toggles, animate the transition between both on and off states. For control buttons with actions that have a duration, animate indefinitely while the action performs and stop animating when the action is complete. For developer guidance, see [Symbols](https://developer.apple.com/documentation/symbols) and [SymbolEffect](https://developer.apple.com/documentation/symbols/symboleffect).
 
-**Select a tint color that works with your app’s brand.** The system applies this tint color to a control toggle’s symbol in its on state. When a person performs the action of a control from the Action button, the system also uses this tint color to display the value and symbol in the Dynamic Island. For guidance, see [Branding](../../Foundations/Branding.md).
+**Select a tint color that works with your app’s brand.** The system applies this tint color to a control toggle’s symbol in its on state. When a person performs the action of a control from the Action button, the system also uses this tint color to display the value and symbol in the Dynamic Island. For guidance, see [Branding](Branding).
 
 <table>
 <tr>
@@ -139,9 +139,9 @@ If your app supports camera capture, starting with iOS 18 you can create a contr
 
 #### Related
 
-[Widgets](Widgets.md)
+[Widgets](Widgets)
 
-[Action button](../../Inputs/Action%20button.md)
+[Action button](Action-button)
 
 #### Developer documentation
 

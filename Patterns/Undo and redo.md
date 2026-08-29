@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Undo and redo**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Undo and redo**
 
 # Undo and redo
 
@@ -38,9 +38,9 @@ People expect undo and redo to let them reverse their recent actions, so they’
 
 #### Related
 
-[Feedback](Feedback.md)
+[Feedback](Feedback)
 
-[Pointing devices](../Inputs/Pointing%20devices.md)
+[Pointing devices](Pointing-devices)
 
 [Standard keyboard shortcuts](https://developer.apple.com/design/human-interface-guidelines/keyboards#Standard-keyboard-shortcuts)
 

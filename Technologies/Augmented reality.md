@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Augmented reality**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Augmented reality**
 
 # Augmented reality
 
@@ -22,7 +22,7 @@ Using the device’s camera to present the physical world onscreen live, your ap
 
 **Consider how virtual objects with reflective surfaces show the environment.** Reflections in ARKit are approximations based on the environment captured by the camera. To help maintain the illusion that an AR experience is real, prefer small or coarse reflective surfaces that downplay the effect of these approximations.
 
-**Use audio and haptics to enhance the immersive experience.** A sound effect or bump sensation is a great way to confirm that a virtual object has made contact with a physical surface or other virtual object. Background music can also help envelop people in the virtual world. For guidance, see [Playing audio](../Patterns/Playing%20audio.md) and [Playing haptics](../Patterns/Playing%20haptics.md).
+**Use audio and haptics to enhance the immersive experience.** A sound effect or bump sensation is a great way to confirm that a virtual object has made contact with a physical surface or other virtual object. Background music can also help envelop people in the virtual world. For guidance, see [Playing audio](Playing-audio) and [Playing haptics](Playing-haptics).
 
 **Minimize text in the environment.** Display only the information that people need for your app experience.
 
@@ -86,7 +86,7 @@ Before people can enjoy an AR experience in your app, they need to move their de
 </tr>
 </table>
 
-**Let people directly interact with virtual objects using standard, familiar gestures.** For example, consider supporting a single-finger drag gesture for moving objects, and a two-finger rotation gesture for spinning objects. For guidance, see [Gestures](../Inputs/Gestures.md).
+**Let people directly interact with virtual objects using standard, familiar gestures.** For example, consider supporting a single-finger drag gesture for moving objects, and a two-finger rotation gesture for spinning objects. For guidance, see [Gestures](Gestures).
 
 **In general, keep interactions simple.** Touch gestures are inherently two-dimensional, but an AR experience involves the three dimensions of the real world. Consider the following approaches to simplifying people’s interactions with virtual objects.
 
@@ -301,15 +301,15 @@ Apps that include collections of products or other objects can use badging to id
 
 ### visionOS
 
-With the wearer’s [visionOS](https://developer.apple.com/design/human-interface-guidelines/privacy#visionOS), you can use ARKit in your visionOS app to detect surfaces in a person’s surroundings, use a person’s hand and finger postions to inform your [Designing custom gestures in visionOS](https://developer.apple.com/design/human-interface-guidelines/gestures#Designing-custom-gestures-in-visionOS), support interactions that incorporate nearby physical objects into your [Immersive experiences](../Foundations/Immersive%20experiences.md), and more. For developer guidance, see [ARKit](https://developer.apple.com/documentation/arkit).
+With the wearer’s [visionOS](https://developer.apple.com/design/human-interface-guidelines/privacy#visionOS), you can use ARKit in your visionOS app to detect surfaces in a person’s surroundings, use a person’s hand and finger postions to inform your [Designing custom gestures in visionOS](https://developer.apple.com/design/human-interface-guidelines/gestures#Designing-custom-gestures-in-visionOS), support interactions that incorporate nearby physical objects into your [Immersive experiences](Immersive-experiences), and more. For developer guidance, see [ARKit](https://developer.apple.com/documentation/arkit).
 
 ## Resources
 
 #### Related
 
-[Playing haptics](../Patterns/Playing%20haptics.md)
+[Playing haptics](Playing-haptics)
 
-[Gestures](../Inputs/Gestures.md)
+[Gestures](Gestures)
 
 [Resources](https://developer.apple.com/design/resources/#ios-apps)
 

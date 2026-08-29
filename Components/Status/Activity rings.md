@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Status](../Status.md) › **Activity rings**
+[Human Interface Guidelines](Home) › [Components](Components) › [Status](Status) › **Activity rings**
 
 # Activity rings
 
@@ -81,7 +81,7 @@ Because iOS shows Activity rings whether or not an Apple Watch is paired, activi
 
 #### Related
 
-[Workouts](../../Patterns/Workouts.md)
+[Workouts](Workouts)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **AirPlay**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **AirPlay**
 
 # AirPlay
 

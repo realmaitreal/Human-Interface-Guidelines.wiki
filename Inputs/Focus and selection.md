@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Focus and selection**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Focus and selection**
 
 # Focus and selection
 
@@ -83,15 +83,15 @@ visionOS supports the same focus system as in iPadOS and tvOS, letting people us
 
 > **Note**
 >
-> When people look at a virtual object to identify it as the object they want to interact with, the system uses the *hover effect*, not a focus effect, to provide visual feedback (for guidance, see [Eyes](Eyes.md)). The hover effect isn’t related to the focus system.
+> When people look at a virtual object to identify it as the object they want to interact with, the system uses the *hover effect*, not a focus effect, to provide visual feedback (for guidance, see [Eyes](Eyes)). The hover effect isn’t related to the focus system.
 
 ## Resources
 
 #### Related
 
-[Eyes](Eyes.md)
+[Eyes](Eyes)
 
-[Keyboards](Keyboards.md)
+[Keyboards](Keyboards)
 
 #### Developer documentation
 

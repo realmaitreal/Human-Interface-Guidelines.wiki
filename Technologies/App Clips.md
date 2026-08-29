@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **App Clips**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **App Clips**
 
 # App Clips
 
@@ -67,9 +67,9 @@ For developer guidance, see [App Clips](https://developer.apple.com/documentatio
 
 **Make the App Clip shareable.** When someone shares a link to an App Clip in the Messages app, recipients can launch the App Clip from within the Messages app. Offer the ability to share links to specific points in your App Clip, and encourage people to share the App Clip with others.
 
-**Make it easy to pay for a service or product.** Entering payment information can be a long and error-prone task. Consider supporting [Apple Pay](Apple%20Pay.md) to offer express checkout and let people enter shipping information with no typing.
+**Make it easy to pay for a service or product.** Entering payment information can be a long and error-prone task. Consider supporting [Apple Pay](Apple-Pay) to offer express checkout and let people enter shipping information with no typing.
 
-**Avoid requiring people to create an account before they can benefit from your App Clip.** Creating an account is a complex task that takes time and effort. Consider not requiring an account, or think about asking people to create an account after they finish a task. If your App Clip requires an account to provide value, limit the amount of information people need to provide — for example, by offering [Sign in with Apple](Sign%20in%20with%20Apple.md).
+**Avoid requiring people to create an account before they can benefit from your App Clip.** Creating an account is a complex task that takes time and effort. Consider not requiring an account, or think about asking people to create an account after they finish a task. If your App Clip requires an account to provide value, limit the amount of information people need to provide — for example, by offering [Sign in with Apple](Sign-in-with-Apple).
 
 **Provide a familiar, focused experience in your app.** When people install the full app, it replaces the App Clip on their device. From this moment, invocations that would have launched the App Clip launch the full app instead. Ensure your app provides a focused, familiar experience to people who previously used the App Clip. Don’t require additional steps that slow people down; for example, don’t require people to log in again when they transition from the App Clip to the app.
 
@@ -79,9 +79,9 @@ The system imposes limits on App Clips to ensure people’s privacy. For example
 
 **Limit the amount of data you store and handle yourself.** If you need to store people’s data — for example, login information — store it securely. In addition, don’t rely on the availability of data you previously stored on the device — the system may have removed the App Clip from the device between launches and deleted all of its data. If you store login information, securely store it off the device.
 
-**Consider offering Sign in with Apple.** Sign in with Apple securely retains login information off people’s devices and preserves their privacy. For guidance, see [Sign in with Apple](Sign%20in%20with%20Apple.md).
+**Consider offering Sign in with Apple.** Sign in with Apple securely retains login information off people’s devices and preserves their privacy. For guidance, see [Sign in with Apple](Sign-in-with-Apple).
 
-**Offer a secure way to pay for services or goods that also respects people’s privacy.** For example, consider offering [Apple Pay](Apple%20Pay.md).
+**Offer a secure way to pay for services or goods that also respects people’s privacy.** For example, consider offering [Apple Pay](Apple-Pay).
 
 ### Showcasing your app
 
@@ -286,7 +286,7 @@ For an NFC-integrated App Clip Code, you can use the following call to action:
 - Scan to [*describe what people can do with your App Clip*].
 - Hold your iPhone near the [*object name*] to launch an App Clip that [*describe what a person can do with your App Clip*].
 
-For more information, see [NFC](NFC.md).
+For more information, see [NFC](NFC).
 
 **Adhere to [Guidelines for Using Apple Trademarks](https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html) when referring to your App Clip and App Clip Codes.** For example, Apple trademarks can’t appear in your app name or images, always use title case when using the terms App Clips or App Clip Code, and so on. For additional information, see [Legal requirements](https://developer.apple.com/design/human-interface-guidelines/app-clips#Legal-requirements).
 
@@ -384,9 +384,9 @@ For more information about using Apple trademarks, see [Guidelines for Using App
 
 #### Related
 
-[Apple Pay](Apple%20Pay.md)
+[Apple Pay](Apple-Pay)
 
-[Sign in with Apple](Sign%20in%20with%20Apple.md)
+[Sign in with Apple](Sign-in-with-Apple)
 
 [Guidelines for Using Apple Trademarks](https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html)
 

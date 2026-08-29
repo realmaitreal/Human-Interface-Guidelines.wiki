@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Camera Control**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Camera Control**
 
 # Camera Control
 
@@ -151,9 +151,9 @@ In addition to custom controls that you create, the system provides a set of sta
 
 #### Related
 
-[SF Symbols](../Foundations/SF%20Symbols.md)
+[SF Symbols](SF-Symbols)
 
-[Controls](../Components/System%20experiences/Controls.md)
+[Controls](Controls)
 
 #### Developer documentation
 

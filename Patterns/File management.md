@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **File management**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **File management**
 
 # File management
 
@@ -60,7 +60,7 @@ You can customize all three parts of the document launcher. Although the system 
 
 **Be mindful of accessory placement.** For example, you can place accessories both in front of and behind the title card to create the appearance of depth, but you need to make sure that your app name and both buttons remain clearly visible. Avoid cluttering the title card with too many accessories, and be sure to test its overall appearance across the range of screen sizes and device orientations that you support.
 
-**Use animation sparingly.** Too much motion on the display can confuse or disorient people. If you want to animate your accessories, consider creating gentle, repeating animations that subtly highlight and enhance your app’s content. For example, you might create an animation that makes an accessory appear to breathe or sway softly. For guidance, see [Motion](../Foundations/Motion.md).
+**Use animation sparingly.** Too much motion on the display can confuse or disorient people. If you want to animate your accessories, consider creating gentle, repeating animations that subtly highlight and enhance your app’s content. For example, you might create an animation that makes an accessory appear to breathe or sway softly. For guidance, see [Motion](Motion).
 
 #### File provider app extension
 
@@ -104,11 +104,11 @@ For example, you can use a Finder Sync extension to:
 
 #### Related
 
-[Toolbars](../Components/Menus%20and%20actions/Toolbars.md)
+[Toolbars](Toolbars)
 
 [File menu](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar#File-menu)
 
-[Printing](Printing.md)
+[Printing](Printing)
 
 #### Developer documentation
 

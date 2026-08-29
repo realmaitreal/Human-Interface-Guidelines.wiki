@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Game Center**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Game Center**
 
 # Game Center
 
@@ -144,7 +144,7 @@ Leaderboards are a great way to encourage friendly competition within your game.
 
 **Add leaderboard images.** Leaderboard artwork gives you another opportunity to reinforce your game’s visual aesthetic. Aim to create a unique image for each leaderboard in your game that reflects and showcases the gameplay involved in leaderboard ranking. Leaderboards appear across the system, promoting ways for players to engage and compete with friends, and having compelling images helps attract players and gives them a sense of the experience.
 
-For games that run in iOS, iPadOS, and macOS, use a single image for your leaderboard image. For games that run in tvOS, provide a set of images that animate when the artwork is in focus. To learn more about focus effects, see [Focus and selection](../Inputs/Focus%20and%20selection.md). For help creating focusable images, download the tvOS template from [Apple Design Resources](https://developer.apple.com/design/resources/#tvos-apps). Use the following specifications to create leaderboard artwork.
+For games that run in iOS, iPadOS, and macOS, use a single image for your leaderboard image. For games that run in tvOS, provide a set of images that animate when the artwork is in focus. To learn more about focus effects, see [Focus and selection](Focus-and-selection). For help creating focusable images, download the tvOS template from [Apple Design Resources](https://developer.apple.com/design/resources/#tvos-apps). Use the following specifications to create leaderboard artwork.
 
 > **Note**
 >
@@ -267,9 +267,9 @@ Game Center supports both real-time and turn-based multiplayer activities that m
 
 #### Related
 
-[Designing for games](../Getting%20started/Designing%20for%20games.md)
+[Designing for games](Designing-for-games)
 
-[Game controls](../Inputs/Game%20controls.md)
+[Game controls](Game-controls)
 
 [Apple Design Resources](https://developer.apple.com/design/resources/#technologies)
 

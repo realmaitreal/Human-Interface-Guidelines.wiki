@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Gyroscope and accelerometer**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Gyroscope and accelerometer**
 
 # Gyroscope and accelerometer
 
@@ -26,7 +26,7 @@ You can use accelerometer and gyroscope data to provide experiences based on rea
 
 #### Related
 
-[Feedback](../Patterns/Feedback.md)
+[Feedback](Feedback)
 
 #### Developer documentation
 

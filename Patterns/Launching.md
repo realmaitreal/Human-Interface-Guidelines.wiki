@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Launching**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Launching**
 
 # Launching
 
@@ -10,7 +10,7 @@
 
 ![A sketch of a square containing an arrow pointing to the upper-right corner, suggesting a transition to a new state. The image is overlaid with rectangular and circular grid lines and is tinted orange to subtly reflect the orange in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-launching-intro@2x.png)
 
-Launching begins when someone opens your app or game, includes an initial download, and ends when the first screen is ready. After launching completes, you might offer an [Onboarding](Onboarding.md) experience, which can give people a high-level view of your app or game.
+Launching begins when someone opens your app or game, includes an initial download, and ends when the first screen is ready. After launching completes, you might offer an [Onboarding](Onboarding) experience, which can give people a high-level view of your app or game.
 
 ## Best practices
 
@@ -40,7 +40,7 @@ Launching begins when someone opens your app or game, includes an initial downlo
 
 ### iOS, iPadOS
 
-**Launch in the appropriate orientation.** If your app or game supports both portrait and landscape modes, launch using the device’s current orientation. If your interface only runs in one orientation, launch in that orientation and let people rotate the device if necessary. Ensure a landscape-only interface responds correctly, regardless of whether people enter landscape orientation by rotating the device left or right. For guidance, see [Layout](../Foundations/Layout.md).
+**Launch in the appropriate orientation.** If your app or game supports both portrait and landscape modes, launch using the device’s current orientation. If your interface only runs in one orientation, launch in that orientation and let people rotate the device if necessary. Ensure a landscape-only interface responds correctly, regardless of whether people enter landscape orientation by rotating the device left or right. For guidance, see [Layout](Layout).
 
 ### tvOS
 
@@ -48,19 +48,19 @@ Launching begins when someone opens your app or game, includes an initial downlo
 >
 > Unlike the [Layered images](https://developer.apple.com/design/human-interface-guidelines/images#Layered-images) throughout much of a tvOS app, the launch screen is static.
 
-**In a live-viewing app, consider automatically starting playback soon after people start the app.** People come to your app to watch TV, so you might want to start playing new or recently viewed live content after a few seconds of inactivity. For guidance, see [Live-viewing apps](Live-viewing%20apps.md).
+**In a live-viewing app, consider automatically starting playback soon after people start the app.** People come to your app to watch TV, so you might want to start playing new or recently viewed live content after a few seconds of inactivity. For guidance, see [Live-viewing apps](Live-viewing-apps).
 
 ### visionOS
 
-**Consider launching in the Shared Space even if your app is fully immersive.** Opening a window in the Shared Space lets you provide more context about your app or game while giving it time to load, and it also lets you present a control that people can use to open your fully immersive experience. In general, people appreciate being able to choose when to transition to a Full Space, especially if they’re currently running other apps in the Shared Space. For guidance, see [Immersive experiences](../Foundations/Immersive%20experiences.md).
+**Consider launching in the Shared Space even if your app is fully immersive.** Opening a window in the Shared Space lets you provide more context about your app or game while giving it time to load, and it also lets you present a control that people can use to open your fully immersive experience. In general, people appreciate being able to choose when to transition to a Full Space, especially if they’re currently running other apps in the Shared Space. For guidance, see [Immersive experiences](Immersive-experiences).
 
 ## Resources
 
 #### Related
 
-[Onboarding](Onboarding.md)
+[Onboarding](Onboarding)
 
-[Loading](Loading.md)
+[Loading](Loading)
 
 #### Developer documentation
 

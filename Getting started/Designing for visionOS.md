@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Getting started](../Getting%20started.md) › **Designing for visionOS**
+[Human Interface Guidelines](Home) › [Getting started](Getting-started) › **Designing for visionOS**
 
 # Designing for visionOS
 
@@ -12,19 +12,19 @@
 
 As you begin designing your app or game for visionOS, start by understanding the fundamental device characteristics and patterns that distinguish the platform. Use these characteristics and patterns to inform your design decisions and help you create immersive and engaging experiences.
 
-**Space.** Apple Vision Pro offers a limitless canvas where people can view virtual content like [Windows](../Components/Presentation/Windows.md), [visionOS volumes](https://developer.apple.com/design/human-interface-guidelines/windows#visionOS-volumes), and 3D objects, and choose to enter deeply immersive experiences that can transport them to different places.
+**Space.** Apple Vision Pro offers a limitless canvas where people can view virtual content like [Windows](Windows), [visionOS volumes](https://developer.apple.com/design/human-interface-guidelines/windows#visionOS-volumes), and 3D objects, and choose to enter deeply immersive experiences that can transport them to different places.
 
-**Immersion.** In a visionOS app, people can fluidly transition between different levels of [Immersive experiences](../Foundations/Immersive%20experiences.md). By default, an app launches in the *Shared Space* where multiple apps can run side-by-side and people can open, close, and relocate windows. People can also choose to transition an app to a *Full Space*, where it’s the only app running.  While in a Full Space app, people can view 3D content blended with their surroundings, open a portal to view another place, or enter a different world.
+**Immersion.** In a visionOS app, people can fluidly transition between different levels of [Immersive experiences](Immersive-experiences). By default, an app launches in the *Shared Space* where multiple apps can run side-by-side and people can open, close, and relocate windows. People can also choose to transition an app to a *Full Space*, where it’s the only app running.  While in a Full Space app, people can view 3D content blended with their surroundings, open a portal to view another place, or enter a different world.
 
-**Passthrough.** [Immersion and passthrough](https://developer.apple.com/design/human-interface-guidelines/immersive-experiences#Immersion-and-passthrough) provides live video from the device’s external cameras, and helps people interact with virtual content while also seeing their actual surroundings. When people want to see more or less of their surroundings, they use the [Digital Crown](../Inputs/Digital%20Crown.md) to control the amount of passthrough.
+**Passthrough.** [Immersion and passthrough](https://developer.apple.com/design/human-interface-guidelines/immersive-experiences#Immersion-and-passthrough) provides live video from the device’s external cameras, and helps people interact with virtual content while also seeing their actual surroundings. When people want to see more or less of their surroundings, they use the [Digital Crown](Digital-Crown) to control the amount of passthrough.
 
 **Spatial Audio.** Apple Vision Pro combines acoustic and visual-sensing technologies to model the sonic characteristics of a person’s surroundings, automatically making audio sound natural in their space. When an app receives a person’s permission to access information about their surroundings, it can fine-tune [visionOS](https://developer.apple.com/design/human-interface-guidelines/playing-audio#visionOS) to bring custom experiences to life.
 
-**Eyes and hands.** In general, people perform most actions by using their [Eyes](../Inputs/Eyes.md) to look at a virtual object and making an *indirect* [visionOS](https://developer.apple.com/design/human-interface-guidelines/gestures#visionOS), like a tap, to activate it. People can also interact with a virtual object by using a *direct* gesture, like touching it with a finger.
+**Eyes and hands.** In general, people perform most actions by using their [Eyes](Eyes) to look at a virtual object and making an *indirect* [visionOS](https://developer.apple.com/design/human-interface-guidelines/gestures#visionOS), like a tap, to activate it. People can also interact with a virtual object by using a *direct* gesture, like touching it with a finger.
 
 **Ergonomics.** While wearing Apple Vision Pro, people rely entirely on the device’s cameras for everything they see, both real and virtual, so maintaining visual comfort is paramount. The system helps maintain comfort by automatically placing content so it’s relative to the wearer’s head, regardless of the person’s height or whether they’re sitting, standing, or lying down. Because visionOS brings content to people — instead of making people move to reach the content — people can remain at rest while engaging with apps and games.
 
-**Accessibility.** Apple Vision Pro supports [Accessibility](../Foundations/Accessibility.md) technologies like VoiceOver, Switch Control, Dwell Control, Guided Access, Head Pointer, and many more, so people can use the interactions that work for them. In visionOS, as in all platforms, system-provided UI components build in accessibility support by default, while system frameworks give you ways to enhance the accessibility of your app or game.
+**Accessibility.** Apple Vision Pro supports [Accessibility](Accessibility) technologies like VoiceOver, Switch Control, Dwell Control, Guided Access, Head Pointer, and many more, so people can use the interactions that work for them. In visionOS, as in all platforms, system-provided UI components build in accessibility support by default, while system frameworks give you ways to enhance the accessibility of your app or game.
 
 > **Important**
 >
@@ -46,7 +46,7 @@ Great visionOS apps and games are approachable and familiar, while offering extr
 - Avoid displaying [visionOS](https://developer.apple.com/design/human-interface-guidelines/motion#visionOS) that’s overwhelming, jarring, too fast, or missing a stationary frame of reference.
 - Support [visionOS](https://developer.apple.com/design/human-interface-guidelines/gestures#visionOS) that let people interact with apps while their hands rest in their lap or at their sides.
 - If you support direct gestures, make sure the interactive content isn’t too far away and that people don’t need to interact with it for extended periods.
-- Avoid encouraging people to move too much while they’re in a fully [Immersive experiences](../Foundations/Immersive%20experiences.md).
+- Avoid encouraging people to move too much while they’re in a fully [Immersive experiences](Immersive-experiences).
 
 **Help people share activities with others.** When you use [visionOS](https://developer.apple.com/design/human-interface-guidelines/shareplay#visionOS) to support shared activities, people can view the *spatial Personas* of other participants, making it feel like everyone is together in the same space.
 

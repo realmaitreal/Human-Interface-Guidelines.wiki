@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Menus and actions](../Menus%20and%20actions.md) › **Buttons**
+[Human Interface Guidelines](Home) › [Components](Components) › [Menus and actions](Menus-and-actions) › **Buttons**
 
 # Buttons
 
@@ -16,7 +16,7 @@ Versatile and highly customizable, buttons give people simple, familiar ways to 
 - **Content.** A symbol (or icon), text label, or both that a button displays to convey its purpose.
 - **Role.** A system-defined role that identifies a button’s semantic meaning and can affect its appearance.
 
-There are also many button-like components that have distinct appearances and behaviors for specific use cases, like [Toggles](../Selection%20and%20input/Toggles.md), [Pop-up buttons](Pop-up%20buttons.md), and [Segmented controls](../Selection%20and%20input/Segmented%20controls.md).
+There are also many button-like components that have distinct appearances and behaviors for specific use cases, like [Toggles](Toggles), [Pop-up buttons](Pop-up-buttons), and [Segmented controls](Segmented-controls).
 
 ## Best practices
 
@@ -42,9 +42,9 @@ System buttons offer a range of styles that support customization while providin
 
 > **Note**
 >
-> In macOS and visionOS, the system displays a tooltip after people hover over a button for a moment. A tooltip displays a brief phrase that explains what a button does; for guidance, see [Offering help](../../Patterns/Offering%20help.md).
+> In macOS and visionOS, the system displays a tooltip after people hover over a button for a moment. A tooltip displays a brief phrase that explains what a button does; for guidance, see [Offering help](Offering-help).
 
-**Try to associate familiar actions with familiar icons.** For example, people can predict that a button containing the `square.and.arrow.up` symbol will help them perform share-related activities. If it makes sense to use an icon in your button, consider using an existing or customized [SF Symbols](../../Foundations/SF%20Symbols.md). For a list of symbols that represent common actions, see [Standard icons](https://developer.apple.com/design/human-interface-guidelines/icons#Standard-icons).
+**Try to associate familiar actions with familiar icons.** For example, people can predict that a button containing the `square.and.arrow.up` symbol will help them perform share-related activities. If it makes sense to use an icon in your button, consider using an existing or customized [SF Symbols](SF-Symbols). For a list of symbols that represent common actions, see [Standard icons](https://developer.apple.com/design/human-interface-guidelines/icons#Standard-icons).
 
 **Consider using text when a short label communicates more clearly than an icon.** To use text, write a few words that succinctly describe what the button does. Using [title-style capitalization](https://help.apple.com/applestyleguide/#/apsgb744e4a3?sub=apdca93e113f1d64), consider starting the label with a verb to help convey the button’s action — for example, a button that lets people add items to their shopping cart might use the label “Add to Cart.”
 
@@ -61,7 +61,7 @@ A button’s role can have additional effects on its appearance. For example, a 
 
 ![An example alert with three system buttons, labeled Primary Button, Destructive Button, and Secondary Button. The primary button uses a blue accent color, the destructive button uses text in the system red color, and the secondary button appears as a standard button.](https://developer.apple.com/tutorials/images/com.apple.HIG/buttons-roles-alert@2x.png)
 
-**Assign the primary role to the button people are most likely to choose.** When a primary button responds to the Return key, it makes it easy for people to quickly confirm their choice. In addition, when the button is in a temporary view — like a [Sheets](../Presentation/Sheets.md), an editable view, or an [Alerts](../Presentation/Alerts.md) — assigning it the primary role means that the view can automatically close when people press Return.
+**Assign the primary role to the button people are most likely to choose.** When a primary button responds to the Return key, it makes it easy for people to quickly confirm their choice. In addition, when the button is in a temporary view — like a [Sheets](Sheets), an editable view, or an [Alerts](Alerts) — assigning it the primary role means that the view can automatically close when people press Return.
 
 **Don’t assign the primary role to a button that performs a destructive action, even if that action is the most likely choice.** Because of its visual prominence, people sometimes choose a primary button without reading it first. Help people avoid losing content by assigning the primary role to nondestructive buttons.
 
@@ -108,9 +108,9 @@ A *square button* (also known as a *gradient button*) initiates an action relate
 
 Square buttons contain symbols or icons — not text — and you can configure them to behave like push buttons, toggles, or pop-up buttons. The buttons appear in close proximity to their associated view — usually within or beneath it — so people know which view the buttons affect.
 
-**Use square buttons in a view, not in the window frame.** Square buttons aren’t intended for use in toolbars or status bars. If you need a button in a [toolbar](Toolbars.md), use a toolbar item.
+**Use square buttons in a view, not in the window frame.** Square buttons aren’t intended for use in toolbars or status bars. If you need a button in a [toolbar](Toolbars), use a toolbar item.
 
-**Prefer using a symbol in a square button.** [SF Symbols](../../Foundations/SF%20Symbols.md) provides a wide range of symbols that automatically receive appropriate coloring in their default state and in response to user interaction.
+**Prefer using a symbol in a square button.** [SF Symbols](SF-Symbols) provides a wide range of symbols that automatically receive appropriate coloring in their default state and in response to user interaction.
 
 **Avoid using labels to introduce square buttons.** Because square buttons are closely connected with a specific view, their purpose is generally clear without the need for descriptive text.
 
@@ -120,7 +120,7 @@ For developer guidance, see [NSButton.BezelStyle.smallSquare](https://developer.
 
 A *help button* appears within a view and opens app-specific help documentation.
 
-Help buttons are circular, consistently sized buttons that contain a question mark. For guidance on creating help documentation, see [Offering help](../../Patterns/Offering%20help.md).
+Help buttons are circular, consistently sized buttons that contain a question mark. For guidance on creating help documentation, see [Offering help](Offering-help).
 
 **Use the system-provided help button to display your help documentation.** People are familiar with the appearance of the standard help button and know that choosing it opens help content.
 
@@ -144,11 +144,11 @@ Help buttons are circular, consistently sized buttons that contain a question ma
 
 An *image button* appears in a view and displays an image, symbol, or icon. You can configure an image button to behave like a push button, toggle, or pop-up button.
 
-**Use an image button in a view, not in the window frame.** For example, avoid placing an image button in a toolbar or status bar. If you need to use an image as a button in a toolbar, use a toolbar item. See [Toolbars](Toolbars.md).
+**Use an image button in a view, not in the window frame.** For example, avoid placing an image button in a toolbar or status bar. If you need to use an image as a button in a toolbar, use a toolbar item. See [Toolbars](Toolbars).
 
 **Include about 10 pixels of padding between the edges of the image and the button edges.** An image button’s edges define its clickable area even when they aren’t visible. Including padding ensures that a click registers correctly even if it’s not precisely within the image. In general, avoid including a system-provided border in an image button; for developer guidance, see [isBordered](https://developer.apple.com/documentation/appkit/nsbutton/isbordered).
 
-**If you need to include a label, position it below the image button.** For related guidance, see [Labels](../Layout%20and%20organization/Labels.md).
+**If you need to include a label, position it below the image button.** For related guidance, see [Labels](Labels).
 
 ### visionOS
 
@@ -202,7 +202,7 @@ In visionOS, buttons can have the following sizes.
 | Capsule (text and icon) |  |  | ![A checkmark denoting availability.](https://developer.apple.com/tutorials/images/com.apple.HIG/table-availability-checkmark@2x.png) | ![A checkmark denoting availability.](https://developer.apple.com/tutorials/images/com.apple.HIG/table-availability-checkmark@2x.png) |  |
 | Rounded rectangle |  | ![A checkmark denoting availability.](https://developer.apple.com/tutorials/images/com.apple.HIG/table-availability-checkmark@2x.png) | ![A checkmark denoting availability.](https://developer.apple.com/tutorials/images/com.apple.HIG/table-availability-checkmark@2x.png) | ![A checkmark denoting availability.](https://developer.apple.com/tutorials/images/com.apple.HIG/table-availability-checkmark@2x.png) |  |
 
-**Prefer buttons that have a discernible background shape and fill.** It tends to be easier for people to see a button when it’s enclosed in a shape that uses a contrasting background fill. The exception is a button in a toolbar, context menu, alert, or [Ornaments](Ornaments.md) where the shape and material of the larger component make the button comfortably visible. The following guidelines can help you ensure that a button looks good in different contexts:
+**Prefer buttons that have a discernible background shape and fill.** It tends to be easier for people to see a button when it’s enclosed in a shape that uses a contrasting background fill. The exception is a button in a toolbar, context menu, alert, or [Ornaments](Ornaments) where the shape and material of the larger component make the button comfortably visible. The following guidelines can help you ensure that a button looks good in different contexts:
 
 - When a button appears on top of a glass [visionOS](https://developer.apple.com/design/human-interface-guidelines/windows#visionOS), use the [thin](https://developer.apple.com/documentation/swiftui/material/thin) material as the button’s background.
 - When a button appears floating in space, use the [visionOS](https://developer.apple.com/design/human-interface-guidelines/materials#visionOS) for its background.
@@ -237,13 +237,13 @@ watchOS displays all inline buttons using the [capsule](https://developer.apple.
 
 #### Related
 
-[Pop-up buttons](Pop-up%20buttons.md)
+[Pop-up buttons](Pop-up-buttons)
 
-[Pull-down buttons](Pull-down%20buttons.md)
+[Pull-down buttons](Pull-down-buttons)
 
-[Toggles](../Selection%20and%20input/Toggles.md)
+[Toggles](Toggles)
 
-[Segmented controls](../Selection%20and%20input/Segmented%20controls.md)
+[Segmented controls](Segmented-controls)
 
 [Location button](https://developer.apple.com/design/human-interface-guidelines/privacy#Location-button)
 

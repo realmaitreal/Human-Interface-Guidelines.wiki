@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Presentation](../Presentation.md) › **Alerts**
+[Human Interface Guidelines](Home) › [Components](Components) › [Presentation](Presentation) › **Alerts**
 
 # Alerts
 
@@ -70,7 +70,7 @@ In all platforms, alerts display a title, optional informative text, and up to t
 
 ### iOS, iPadOS
 
-**Use an action sheet — not an alert — to offer choices related to an intentional action.** For example, when people cancel the Mail message they’re editing, an action sheet provides three choices: delete the edits (or the entire draft), save the draft, or return to editing. Although an alert can also help people confirm or cancel an action that has destructive consequences, it doesn’t provide additional choices related to the action. For guidance, see [Action sheets](Action%20sheets.md).
+**Use an action sheet — not an alert — to offer choices related to an intentional action.** For example, when people cancel the Mail message they’re editing, an action sheet provides three choices: delete the edits (or the entire draft), save the draft, or return to editing. Although an alert can also help people confirm or cancel an action that has destructive consequences, it doesn’t provide additional choices related to the action. For guidance, see [Action sheets](Action-sheets).
 
 **When possible, avoid displaying an alert that scrolls.** Although an alert might scroll if the text size is large enough, be sure to minimize the potential for scrolling by keeping alert titles short and including a brief message only when necessary.
 
@@ -96,11 +96,11 @@ If you need to display an accessory view in a visionOS alert, create a view that
 
 #### Related
 
-[Modality](../../Patterns/Modality.md)
+[Modality](Modality)
 
-[Action sheets](Action%20sheets.md)
+[Action sheets](Action-sheets)
 
-[Sheets](Sheets.md)
+[Sheets](Sheets)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Menus and actions](../Menus%20and%20actions.md) › **Edit menus**
+[Human Interface Guidelines](Home) › [Components](Components) › [Menus and actions](Menus-and-actions) › **Edit menus**
 
 # Edit menus
 
@@ -14,7 +14,7 @@ In addition to text, an edit menu’s commands can apply to many types of select
 
 Edit menus can look and behave slightly differently in different platforms.
 
-- In iOS, the edit menu displays commands in a compact, horizontal list that appears when people touch and hold or double-tap to select content in a view. People can tap a chevron on the trailing edge to expand it into a [Context menus](Context%20menus.md).
+- In iOS, the edit menu displays commands in a compact, horizontal list that appears when people touch and hold or double-tap to select content in a view. People can tap a chevron on the trailing edge to expand it into a [Context menus](Context-menus).
 - In iPadOS, the edit menu looks different depending on how people reveal it. When people use touch interactions to reveal the menu, it uses the compact, horizontal appearance. In contrast, when people use a keyboard or pointing device to reveal it, the edit menu opens directly in a context menu.
 - In macOS, people can access editing commands in a context menu they can reveal while in an editing task, as well as through the app’s [Edit menu](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar#Edit-menu) in the menu bar.
 - In visionOS, people use the standard [Standard gestures](https://developer.apple.com/design/human-interface-guidelines/gestures#Standard-gestures) gesture to open the edit menu as a horizontal bar, or they can open it in a context menu.
@@ -33,7 +33,7 @@ Editing content is rare in tvOS and watchOS experiences, so the system doesn’t
 
 **When it makes sense, let people select and copy noneditable text.** People appreciate being able to paste static content — such as an image caption or social media status — into a message, note, or web search. In general, let people copy content text, but not control labels.
 
-**Support undo and redo when possible.** Like all menus, an edit menu doesn’t require confirmation before performing its actions, so people can easily use undo and redo to recover a previous state. For guidance, see [Undo and redo](../../Patterns/Undo%20and%20redo.md).
+**Support undo and redo when possible.** Like all menus, an edit menu doesn’t require confirmation before performing its actions, so people can easily use undo and redo to recover a previous state. For guidance, see [Undo and redo](Undo-and-redo).
 
 **In general, avoid implementing other controls that perform the same functions as edit menu items.** People typically expect to choose familiar edit commands in an edit menu, or use standard keyboard shortcuts. Offering redundant controls can crowd your interface, giving you less space for presenting actions that people might not already know about.
 
@@ -41,7 +41,7 @@ Editing content is rare in tvOS and watchOS experiences, so the system doesn’t
 
 ## Content
 
-**Create short labels for custom commands.** Use verbs or short verb phrases that succinctly describe the action your command performs. For guidance, see [Labels](../Layout%20and%20organization/Labels.md).
+**Create short labels for custom commands.** Use verbs or short verb phrases that succinctly describe the action your command performs. For guidance, see [Labels](Labels).
 
 ## Platform considerations
 
@@ -61,13 +61,13 @@ To learn about the order of items in a macOS app’s Edit menu, see [Edit menu](
 
 #### Related
 
-[Menus](Menus.md)
+[Menus](Menus)
 
-[Context menus](Context%20menus.md)
+[Context menus](Context-menus)
 
-[The menu bar](The%20menu%20bar.md)
+[The menu bar](The-menu-bar)
 
-[Undo and redo](../../Patterns/Undo%20and%20redo.md)
+[Undo and redo](Undo-and-redo)
 
 #### Developer documentation
 

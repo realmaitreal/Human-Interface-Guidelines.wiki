@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Modality**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Modality**
 
 # Modality
 
@@ -19,7 +19,7 @@ Presenting content modally can:
 
 Depending on the platform, you might use different components to present these types of modal experiences. For example, all platforms can present an *alert*, which is a modal view that delivers important information related to your app or game. In addition, each platform may define various types of modal views for presenting context-specific options, such as *activity views,* *sheets*, and *confirmation dialogs* or *action sheets*. To help people perform a distinct task, iOS, iPadOS, and macOS apps tend to use sheets or popovers, but iPadOS, macOS, and visionOS apps might also just use a separate window.
 
-To provide a temporary experience, like viewing media, or to help people perform a distinct, multistep task, like editing content, apps can offer a full-screen modal experience. In contrast, apps may also offer nonmodal types of full-screen experiences; for guidance, see [Going full screen](Going%20full%20screen.md). visionOS apps can offer a range of immersive experiences; for guidance, see [Immersive experiences](../Foundations/Immersive%20experiences.md).
+To provide a temporary experience, like viewing media, or to help people perform a distinct, multistep task, like editing content, apps can offer a full-screen modal experience. In contrast, apps may also offer nonmodal types of full-screen experiences; for guidance, see [Going full screen](Going-full-screen). visionOS apps can offer a range of immersive experiences; for guidance, see [Immersive experiences](Immersive-experiences).
 
 ## Best practices
 
@@ -47,15 +47,15 @@ To provide a temporary experience, like viewing media, or to help people perform
 
 #### Related
 
-[Sheets](../Components/Presentation/Sheets.md)
+[Sheets](Sheets)
 
-[Alerts](../Components/Presentation/Alerts.md)
+[Alerts](Alerts)
 
-[Popovers](../Components/Presentation/Popovers.md)
+[Popovers](Popovers)
 
-[Action sheets](../Components/Presentation/Action%20sheets.md)
+[Action sheets](Action-sheets)
 
-[Activity views](../Components/Menus%20and%20actions/Activity%20views.md)
+[Activity views](Activity-views)
 
 #### Developer documentation
 

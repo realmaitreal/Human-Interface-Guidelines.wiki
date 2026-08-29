@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Privacy**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Privacy**
 
 # Privacy
 
@@ -138,7 +138,7 @@ Here are some high-level guidelines.
 
 **Never store passwords or other secure content in plain-text files.** Even if you restrict access using file permissions, sensitive information is much safer in an encrypted keychain.
 
-**Avoid inventing custom authentication schemes.** If your app requires authentication, prefer system-provided features like [passkeys](https://developer.apple.com/documentation/authenticationservices/public-private_key_authentication/supporting_passkeys/), [Sign in with Apple](../Technologies/Sign%20in%20with%20Apple.md) or [Password AutoFill](https://developer.apple.com/documentation/security/password-autofill). For related guidance, see [Managing accounts](../Patterns/Managing%20accounts.md).
+**Avoid inventing custom authentication schemes.** If your app requires authentication, prefer system-provided features like [passkeys](https://developer.apple.com/documentation/authenticationservices/public-private_key_authentication/supporting_passkeys/), [Sign in with Apple](Sign-in-with-Apple) or [Password AutoFill](https://developer.apple.com/documentation/security/password-autofill). For related guidance, see [Managing accounts](Managing-accounts).
 
 ## Platform considerations
 
@@ -158,7 +158,7 @@ By default, visionOS uses ARKit algorithms to handle features like persistence, 
 
 ARKit doesn’t send data to apps in the Shared Space; to access ARKit APIs, your app must open a Full Space. Additionally, features like Plane Estimation, Scene Reconstruction, Image Anchoring, and Hand Tracking require people’s permission to access any information. For developer guidance, see [Setting up access to ARKit data](https://developer.apple.com/documentation/visionos/setting-up-access-to-arkit-data).
 
-In visionOS, user input is private by design. The system automatically displays hover effects when people look at interactive components you create using SwiftUI or RealityKit, giving people the visual feedback they need without exposing where they’re looking before they tap. For guidance, see [Eyes](../Inputs/Eyes.md) and [visionOS](https://developer.apple.com/design/human-interface-guidelines/gestures#visionOS).
+In visionOS, user input is private by design. The system automatically displays hover effects when people look at interactive components you create using SwiftUI or RealityKit, giving people the visual feedback they need without exposing where they’re looking before they tap. For guidance, see [Eyes](Eyes) and [visionOS](https://developer.apple.com/design/human-interface-guidelines/gestures#visionOS).
 
 Developer access to device cameras works differently in visionOS than it does in other platforms. Specifically, the back camera provides blank input and is only available as a compatibility convenience; the front camera provides input for [visionOS](https://developer.apple.com/design/human-interface-guidelines/shareplay#visionOS), but only after people grant their permission. If the iOS or iPadOS app you’re bringing to visionOS includes a feature that needs camera access, remove it or replace it with an option for people to import content instead. For developer guidance, see [Making your existing app compatible with visionOS](https://developer.apple.com/documentation/visionos/making-your-app-compatible-with-visionos).
 
@@ -166,9 +166,9 @@ Developer access to device cameras works differently in visionOS than it does in
 
 #### Related
 
-[Entering data](../Patterns/Entering%20data.md)
+[Entering data](Entering-data)
 
-[Onboarding](../Patterns/Onboarding.md)
+[Onboarding](Onboarding)
 
 #### Developer documentation
 

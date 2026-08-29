@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Writing**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Writing**
 
 # Writing
 
@@ -37,7 +37,7 @@ Compare the tone of these two examples from Apple Watch. In the first, the tone 
 
 **Be clear.** Choose words that are easily understood and convey the right thing. Check each word to be sure it needs to be there. If you can use fewer words, do so. When in doubt, read your writing out loud.
 
-**Write for everyone.** For your app to be useful for as many people as possible, it needs to speak to as many people as possible. Choose simple, plain language and write with accessibility and localization in mind, avoiding jargon and gendered terminology. For guidance, see [Writing inclusively](https://help.apple.com/applestyleguide/#/apdcb2a65d68) and [VoiceOver](../Technologies/VoiceOver.md); for developer guidance, see [Localization](https://developer.apple.com/documentation/xcode/localization).
+**Write for everyone.** For your app to be useful for as many people as possible, it needs to speak to as many people as possible. Choose simple, plain language and write with accessibility and localization in mind, avoiding jargon and gendered terminology. For guidance, see [Writing inclusively](https://help.apple.com/applestyleguide/#/apdcb2a65d68) and [VoiceOver](VoiceOver); for developer guidance, see [Localization](https://developer.apple.com/documentation/xcode/localization).
 
 ## Best practices
 
@@ -61,15 +61,15 @@ Where and how people use a device, its screen size, and its location all affect 
 
 **Write clear error messages.** It’s always best to help people avoid errors. When an error message is necessary, display it as close to the problem as possible, avoid blame, and be clear about what someone can do to fix it. For example, “That password is too short” isn’t as helpful as “Choose a password with at least 8 characters.” Remember that errors can be frustrating. Interjections like “oops!” or “uh-oh” are typically unnecessary and can sound insincere. If you find that language alone can’t address an error that’s likely to affect many people, use that as an opportunity to rethink the interaction.
 
-**Choose the right delivery method.** There are many ways to get people’s attention, whether or not they are actively using your app. When there’s something you want to communicate, consider the urgency and importance of the message. Think about the context in which someone might see the message, whether it requires immediate action, and how much supporting information someone might need. Choose the correct delivery method, and use a tone appropriate for the situation. For guidance, see [Notifications](../Components/System%20experiences/Notifications.md), [Alerts](../Components/Presentation/Alerts.md), and [Action sheets](../Components/Presentation/Action%20sheets.md).
+**Choose the right delivery method.** There are many ways to get people’s attention, whether or not they are actively using your app. When there’s something you want to communicate, consider the urgency and importance of the message. Think about the context in which someone might see the message, whether it requires immediate action, and how much supporting information someone might need. Choose the correct delivery method, and use a tone appropriate for the situation. For guidance, see [Notifications](Notifications), [Alerts](Alerts), and [Action sheets](Action-sheets).
 
 **Keep settings labels clear and simple.** Help people easily find the settings they need by labeling them as practically as possible. If the setting label isn’t enough, add an explanation. Describe what it does when turned on, and people can infer the opposite. In the Handwashing Timer setting for Apple Watch, for example, the description explains that a timer can start when you’re washing your hands. It isn’t necessary to tell you that a timer won’t start when this setting is off.
 
 ![A partial screenshot showing the Handwashing Timer description, which reads: Apple Watch can detect when you're washing your hands and start a 20-second timer.](https://developer.apple.com/tutorials/images/com.apple.HIG/writing-handwashing-settings@2x.png)
 
-If you need to direct someone to a setting, provide a direct link or button, rather than trying to describe its location. For guidance, see [Settings](../Patterns/Settings.md).
+If you need to direct someone to a setting, provide a direct link or button, rather than trying to describe its location. For guidance, see [Settings](Settings).
 
-**Show hints in text fields.** If your app allows people to enter their own text, like account or contact information, label all fields clearly, and use hint or placeholder text so people know how to format the information. You can give an example in hint text, like “name@example.com,” or describe the information, such as “Your name.” Show errors right next to the field, and instruct people how to enter the information correctly, rather than scolding them for not following the rules. “Use only letters for your name” is better than “Don’t use numbers or symbols.” Avoid robotic error messages with no helpful information, like “Invalid name.” For guidance, see [Text fields](../Components/Selection%20and%20input/Text%20fields.md).
+**Show hints in text fields.** If your app allows people to enter their own text, like account or contact information, label all fields clearly, and use hint or placeholder text so people know how to format the information. You can give an example in hint text, like “name@example.com,” or describe the information, such as “Your name.” Show errors right next to the field, and instruct people how to enter the information correctly, rather than scolding them for not following the rules. “Use only letters for your name” is better than “Don’t use numbers or symbols.” Avoid robotic error messages with no helpful information, like “Invalid name.” For guidance, see [Text fields](Text-fields).
 
 ## Platform considerations
 
@@ -83,11 +83,11 @@ If you need to direct someone to a setting, provide a direct link or button, rat
 
 [Writing inclusively](https://help.apple.com/applestyleguide/#/apdcb2a65d68)
 
-[Inclusion](Inclusion.md)
+[Inclusion](Inclusion)
 
-[Accessibility](Accessibility.md)
+[Accessibility](Accessibility)
 
-[Color](Color.md)
+[Color](Color)
 
 #### Videos
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [System experiences](../System%20experiences.md) › **Status bars**
+[Human Interface Guidelines](Home) › [Components](Components) › [System experiences](System-experiences) › **Status bars**
 
 # Status bars
 

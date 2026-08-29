@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Menus and actions](../Menus%20and%20actions.md) › **The menu bar**
+[Human Interface Guidelines](Home) › [Components](Components) › [Menus and actions](Menus-and-actions) › **The menu bar**
 
 # The menu bar
 
@@ -18,7 +18,7 @@ Keyboard shortcuts in iPadOS use the same patterns as in macOS. For guidance, se
 
 ![An illustration of an app window on iPad, with its menu bar appearing at the top of the screen and the Edit menu open.](https://developer.apple.com/tutorials/images/com.apple.HIG/menu-bar-ipad-overview@2x.png)
 
-Menus in the menu bar share most of the appearance and behavior characteristics that all menu types have. To learn about menus in general — and how to organize and label menu items — see [Menus](Menus.md).
+Menus in the menu bar share most of the appearance and behavior characteristics that all menu types have. To learn about menus in general — and how to organize and label menu items — see [Menus](Menus).
 
 ## Anatomy
 
@@ -41,7 +41,7 @@ In addition, the macOS menu bar includes the Apple menu on the leading side and 
 
 **Always show the same set of menu items.** Keeping menu items visible helps people learn what actions your app supports, even if they’re unavailable in the current context. If a menu bar item isn’t actionable, disable the action instead of hiding it from the menu.
 
-**Represent menu item actions with familiar icons.** Icons help people recognize common actions throughout your app. Use the same icons as the system to represent actions such as Copy, Share, and Delete, wherever they appear. For a list of icons that represent common actions, see [Standard icons](https://developer.apple.com/design/human-interface-guidelines/icons#Standard-icons). For additional guidance, see [Menus](Menus.md).
+**Represent menu item actions with familiar icons.** Icons help people recognize common actions throughout your app. Use the same icons as the system to represent actions such as Copy, Share, and Delete, wherever they appear. For a list of icons that represent common actions, see [Standard icons](https://developer.apple.com/design/human-interface-guidelines/icons#Standard-icons). For additional guidance, see [Menus](Menus).
 
 **Support the keyboard shortcuts defined for the standard menu items you include.** People expect to use the keyboard shortcuts they already know for standard menu items, like Copy, Cut, Paste, Save, and Print. Define custom keyboard shortcuts only when necessary. For guidance, see [Standard keyboard shortcuts](https://developer.apple.com/design/human-interface-guidelines/keyboards#Standard-keyboard-shortcuts).
 
@@ -56,7 +56,7 @@ The app menu typically contains the following menu items listed in the following
 | Menu item | Action | Guidance |
 | --- | --- | --- |
 | About *YourAppName* | Displays the About window for your app, which includes copyright and version information. | Prefer a short name of 16 characters or fewer. Don’t include a version number. |
-| Settings… | Opens your [Settings](../../Patterns/Settings.md) window, or your app’s page in iPadOS Settings. | Use only for app-level settings. If you also offer document-specific settings, put them in the File menu. |
+| Settings… | Opens your [Settings](Settings) window, or your app’s page in iPadOS Settings. | Use only for app-level settings. If you also offer document-specific settings, put them in the File menu. |
 | Optional app-specific items | Performs custom app-level setting or configuration actions. | List custom app-configuration items after the Settings item and within the same group. |
 | Services (macOS only) | Displays a submenu of services from the system and other apps that apply to the current context. |  |
 | Hide *YourAppName* (macOS only) | Hides your app and all of its windows, and then activates the most recently used app. | Use the same short app name you supply for the About item. |
@@ -143,12 +143,12 @@ The View menu typically contains the following top-level menu items, listed in t
 
 | Menu item | Action |
 | --- | --- |
-| Show/Hide Tab Bar | Toggles the visibility of the [Tab bars](../Navigation%20and%20search/Tab%20bars.md) above the body area in a tab-based window |
+| Show/Hide Tab Bar | Toggles the visibility of the [Tab bars](Tab-bars) above the body area in a tab-based window |
 | Show All Tabs/Exit Tab Overview | Enters and exits a view (similar to Mission Control) that provides an overview of all open tabs in a tab-based window |
-| Show/Hide Toolbar | In a window that includes a [Toolbars](Toolbars.md), toggles the toolbar’s visibility |
+| Show/Hide Toolbar | In a window that includes a [Toolbars](Toolbars), toggles the toolbar’s visibility |
 | Customize Toolbar | In a window that includes a toolbar, opens a view that lets people customize toolbar items |
-| Show/Hide Sidebar | In a window that includes a [Sidebars](../Navigation%20and%20search/Sidebars.md), toggles the sidebar’s visibility |
-| Enter/Exit Full Screen | In an app that supports a [Going full screen](../../Patterns/Going%20full%20screen.md), opens the window at full-screen size in a new space |
+| Show/Hide Sidebar | In a window that includes a [Sidebars](Sidebars), toggles the sidebar’s visibility |
+| Enter/Exit Full Screen | In an app that supports a [Going full screen](Going-full-screen), opens the window at full-screen size in a new space |
 
 ## App-specific menus
 
@@ -170,7 +170,7 @@ The Window menu lets people navigate, organize, and manage an app’s windows.
 
 **Provide a Window menu even if your app has only one window.** Include the Minimize and Zoom menu items so people using Full Keyboard Access can use the keyboard to invoke these functions.
 
-**Consider including menu items for showing and hiding panels.** A [Panels](../Presentation/Panels.md) provides information, configuration options, or tools for interacting with content in a primary window, and typically appears only when people need it. There’s no need to provide access to the font panel or text color panel because the Format menu lists these panels.
+**Consider including menu items for showing and hiding panels.** A [Panels](Panels) provides information, configuration options, or tools for interacting with content in a primary window, and typically appears only when people need it. There’s no need to provide access to the font panel or text color panel because the Format menu lists these panels.
 
 The Window menu typically contains the following top-level menu items, listed in the following order.
 
@@ -182,7 +182,7 @@ The Window menu typically contains the following top-level menu items, listed in
 | Show Next Tab | Shows the tab after the current tab in a tab-based window. |  |
 | Move Tab to New Window | Opens the current tab in a new window. |  |
 | Merge All Windows | Combines all open windows into a single tabbed window. |  |
-| Enter/Exit Full Screen | In an app that supports a [Going full screen](../../Patterns/Going%20full%20screen.md), opens the window at full-screen size in a new space. | Include this item in the Window menu only if your app doesn’t have a View menu. In this scenario, continue to provide separate Minimize and Zoom menu items. |
+| Enter/Exit Full Screen | In an app that supports a [Going full screen](Going-full-screen), opens the window at full-screen size in a new space. | Include this item in the Window menu only if your app doesn’t have a View menu. In this scenario, continue to provide separate Minimize and Zoom menu items. |
 | Bring All to Front | Brings all an app’s open windows to the front, maintaining their onscreen location, size, and layering order. (Clicking the app icon in the Dock has the same effect.) Pressing the Option key changes this item to Arrange in Front, which brings an app’s windows to the front in a neatly tiled arrangement. |  |
 | *Name of an open app-specific window* | Brings the selected window to the front. | List the currently open windows in alphabetical order for easy scanning. Avoid listing panels or other modal views. |
 
@@ -196,7 +196,7 @@ The Help menu — located at the trailing end of the menu bar — provides acces
 | *YourAppName* Help | When the content uses the Help Book format, opens the content in the built-in Help Viewer. |  |
 | *Additional Item* |  | Use a separator between your primary help documentation and additional items, which might include registration information or release notes. Keep the total the number of items you list in the Help menu small to avoid overwhelming people with too many choices when they need help. Alternatively, consider linking to additional items from within your help documentation. |
 
-For guidance, see [Offering help](../../Patterns/Offering%20help.md); for developer guidance, see [NSHelpManager](https://developer.apple.com/documentation/appkit/nshelpmanager).
+For guidance, see [Offering help](Offering-help); for developer guidance, see [NSHelpManager](https://developer.apple.com/documentation/appkit/nshelpmanager).
 
 ## Dynamic menu items
 
@@ -218,7 +218,7 @@ In rare cases, it can make sense to present a *dynamic menu item*, which is a me
 
 ### iPadOS
 
-The menu bar displays the top-level menus for your app or game, including both system-provided menus and any custom ones you choose to add. People reveal the menu bar by moving the pointer to the top edge of the screen, or swiping down from it. When visible, the menu bar occupies the same vertical space as the [Status bars](../System%20experiences/Status%20bars.md) at the top edge of the screen.
+The menu bar displays the top-level menus for your app or game, including both system-provided menus and any custom ones you choose to add. People reveal the menu bar by moving the pointer to the top edge of the screen, or swiping down from it. When visible, the menu bar occupies the same vertical space as the [Status bars](Status-bars) at the top edge of the screen.
 
 As with the macOS menu bar, the iPadOS menu bar provides a familiar way for people to learn what an app does, find the commands they need, and discover keyboard shortcuts.  While they are similar in most respects, there are a few key differences between the menu bars on each platform.
 
@@ -245,7 +245,7 @@ The menu bar in macOS includes the Apple menu, which is always the first item on
 
 When menu bar space is constrained, the system prioritizes the display of menus and essential menu bar extras. To ensure that menus remain readable, the system may decrease the space between the titles, truncating them if necessary.
 
-When people enter full-screen mode, the menu bar typically hides until they reveal it by moving the pointer to the top of the screen. For guidance, see [Going full screen](../../Patterns/Going%20full%20screen.md).
+When people enter full-screen mode, the menu bar typically hides until they reveal it by moving the pointer to the top of the screen. For guidance, see [Going full screen](Going-full-screen).
 
 #### Menu bar extras
 
@@ -255,23 +255,23 @@ When necessary, the system hides menu bar extras to make room for app menus. Sim
 
 ![A screenshot of the Input menu bar extra and its menu.](https://developer.apple.com/tutorials/images/com.apple.HIG/menu-bar-extras@2x.png)
 
-**Consider using a symbol to represent your menu bar extra.** You can create an [Icons](../../Foundations/Icons.md) or you can choose one of the [SF Symbols](../../Foundations/SF%20Symbols.md), using it as-is or customizing it to suit your needs. Both interface icons and symbols use black and clear colors to define their shapes; the system can apply other colors to the black areas in each image so it looks good on both dark and light menu bars, and when your menu bar extra is selected. The menu bar’s height is 24 pt.
+**Consider using a symbol to represent your menu bar extra.** You can create an [Icons](Icons) or you can choose one of the [SF Symbols](SF-Symbols), using it as-is or customizing it to suit your needs. Both interface icons and symbols use black and clear colors to define their shapes; the system can apply other colors to the black areas in each image so it looks good on both dark and light menu bars, and when your menu bar extra is selected. The menu bar’s height is 24 pt.
 
-**Display a menu — not a popover — when people click your menu bar extra.** Unless the app functionality you want to expose is too complex for a menu, avoid presenting it in a [Popovers](../Presentation/Popovers.md).
+**Display a menu — not a popover — when people click your menu bar extra.** Unless the app functionality you want to expose is too complex for a menu, avoid presenting it in a [Popovers](Popovers).
 
 **Let people — not your app — decide whether to put your menu bar extra in the menu bar.** Typically, people add a menu bar extra to the menu bar by changing a setting in an app’s settings window. To ensure discoverability, however, consider giving people the option of doing so during setup.
 
 **Avoid relying on the presence of menu bar extras.** The system hides and shows menu bar extras regularly, and you can’t be sure which other menu bar extras people have chosen to display or predict the location of your menu bar extra.
 
-**Consider exposing app-specific functionality in other ways, too.** For example, you can provide a [Dock menu](Dock%20menus.md) that appears when people Control-click your app’s Dock icon. People can hide or choose not to use your menu bar extra, but a Dock menu is aways available when your app is running.
+**Consider exposing app-specific functionality in other ways, too.** For example, you can provide a [Dock menu](Dock-menus) that appears when people Control-click your app’s Dock icon. People can hide or choose not to use your menu bar extra, but a Dock menu is aways available when your app is running.
 
 ## Resources
 
 #### Related
 
-[Menus](Menus.md)
+[Menus](Menus)
 
-[Dock menus](Dock%20menus.md)
+[Dock menus](Dock-menus)
 
 [Standard keyboard shortcuts](https://developer.apple.com/design/human-interface-guidelines/keyboards#Standard-keyboard-shortcuts)
 

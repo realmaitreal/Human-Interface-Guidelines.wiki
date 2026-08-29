@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Content](../Content.md) › **Web views**
+[Human Interface Guidelines](Home) › [Components](Components) › [Content](Content) › **Web views**
 
 # Web views
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Spatial layout**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Spatial layout**
 
 # Spatial layout
 
@@ -60,7 +60,7 @@ To support dynamic scaling and the appearance of depth, visionOS defines a point
 
 **Prioritize standard, indirect gestures.** People can make an *indirect* gesture without moving their hand into their field of view. In contrast, making a *direct* gesture requires people to touch the virtual object with their finger, which can be tiring, especially when the object is positioned at or above their line of sight. In visionOS, people use indirect gestures to perform the standard gestures they already know. When you prioritize indirect gestures, people can use them to interact with any object they look at, whatever its distance. If you support direct gestures, consider reserving them for nearby objects that invite close inspection or manipulation for short periods of time. For guidance, see [visionOS](https://developer.apple.com/design/human-interface-guidelines/gestures#visionOS).
 
-**Rely on the Digital Crown to help people recenter windows in their field of view.** When people move or turn their head, content might no longer appear where they want it to. If this happens, people can press the [Digital Crown](../Inputs/Digital%20Crown.md) when they want to recenter content in front of them. Your app doesn’t need to do anything to support this action.
+**Rely on the Digital Crown to help people recenter windows in their field of view.** When people move or turn their head, content might no longer appear where they want it to. If this happens, people can press the [Digital Crown](Digital-Crown) when they want to recenter content in front of them. Your app doesn’t need to do anything to support this action.
 
 **Include enough space around interactive components to make them easy for people to look at.** When people look at an interactive element, visionOS displays a visual hover effect that helps them confirm the element is the one they want. It’s crucial to include enough space around an interactive component so that looking at it is easy and comfortable, while preventing the hover effect from crowding other content. For example, place multiple, regular-size [visionOS](https://developer.apple.com/design/human-interface-guidelines/buttons#visionOS) so their centers are at least 60 points apart, leaving 16 points or more of space between them. Also, don’t let controls overlap other interactive elements or views, because doing so can make selecting a single element difficult.
 
@@ -78,11 +78,11 @@ To learn more about windows and volumes in visionOS, see [visionOS](https://deve
 
 #### Related
 
-[Eyes](../Inputs/Eyes.md)
+[Eyes](Eyes)
 
-[Layout](Layout.md)
+[Layout](Layout)
 
-[Immersive experiences](Immersive%20experiences.md)
+[Immersive experiences](Immersive-experiences)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Layout and organization](../Layout%20and%20organization.md) › **Collections**
+[Human Interface Guidelines](Home) › [Components](Components) › [Layout and organization](Layout-and-organization) › **Collections**
 
 # Collections
 
@@ -32,11 +32,11 @@ Generally speaking, collections are ideal for showing image-based content.
 
 #### Related
 
-[Lists and tables](Lists%20and%20tables.md)
+[Lists and tables](Lists-and-tables)
 
-[Image views](../Content/Image%20views.md)
+[Image views](Image-views)
 
-[Layout](../../Foundations/Layout.md)
+[Layout](Layout)
 
 #### Developer documentation
 

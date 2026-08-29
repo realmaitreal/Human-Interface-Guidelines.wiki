@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Getting started](../Getting%20started.md) › **Designing for macOS**
+[Human Interface Guidelines](Home) › [Getting started](Getting-started) › **Designing for macOS**
 
 # Designing for macOS
 
@@ -12,16 +12,16 @@ As you begin designing your app or game for macOS, start by understanding the fu
 
 **Ergonomics.** People generally use a Mac while they’re stationary, often placing the device on a desk or table. In the typical use case, the viewing distance can range from about 1 to 3 feet.
 
-**Inputs.** People expect to enter data and control the interface using any combination of input modes, such as physical [Keyboards](../Inputs/Keyboards.md), [Pointing devices](../Inputs/Pointing%20devices.md), [Game controls](../Inputs/Game%20controls.md), and [Siri](../Technologies/Siri.md).
+**Inputs.** People expect to enter data and control the interface using any combination of input modes, such as physical [Keyboards](Keyboards), [Pointing devices](Pointing-devices), [Game controls](Game-controls), and [Siri](Siri).
 
 **App interactions.** Interactions can last anywhere from a few minutes of performing some quick tasks to several hours of deep concentration. People frequently have multiple apps open at the same time, and they expect smooth transitions between active and inactive states as they switch from one app to another.
 
 **System features.** macOS provides several features that help people interact with the system and their apps in familiar, consistent ways.
 
-- [The menu bar](../Components/Menus%20and%20actions/The%20menu%20bar.md)
-- [File management](../Patterns/File%20management.md)
-- [Going full screen](../Patterns/Going%20full%20screen.md)
-- [Dock menus](../Components/Menus%20and%20actions/Dock%20menus.md)
+- [The menu bar](The-menu-bar)
+- [File management](File-management)
+- [Going full screen](Going-full-screen)
+- [Dock menus](Dock-menus)
 
 ## Best practices
 

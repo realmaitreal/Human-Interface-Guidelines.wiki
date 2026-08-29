@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [System experiences](../System%20experiences.md) › **Notifications**
+[Human Interface Guidelines](Home) › [Components](Components) › [System experiences](System-experiences) › **Notifications**
 
 # Notifications
 
@@ -10,7 +10,7 @@
 
 ![A stylized representation of a notification mockup. The image is tinted red to subtly reflect the red in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/components-notification-intro@2x.png)
 
-Before you can send any notifications to people, you have to get their consent (for developer guidance, see [Asking permission to use notifications](https://developer.apple.com/documentation/usernotifications/asking-permission-to-use-notifications)). After agreeing, people generally use settings to specify the styles of notification they want to receive, and to specify delivery times for notifications that have different levels of urgency. To learn more about the ways people can customize the notification experience, see [Managing notifications](../../Patterns/Managing%20notifications.md).
+Before you can send any notifications to people, you have to get their consent (for developer guidance, see [Asking permission to use notifications](https://developer.apple.com/documentation/usernotifications/asking-permission-to-use-notifications)). After agreeing, people generally use settings to specify the styles of notification they want to receive, and to specify delivery times for notifications that have different levels of urgency. To learn more about the ways people can customize the notification experience, see [Managing notifications](Managing-notifications).
 
 ## Anatomy
 
@@ -30,7 +30,7 @@ In addition, a notification related to direct communication — like a phone cal
 
 **Avoid sending a notification that tells people to perform specific tasks within your app.** If it makes sense to offer simple tasks that people can perform without opening your app, you can provide [Notification actions](https://developer.apple.com/design/human-interface-guidelines/notifications#Notification-actions). Otherwise, avoid telling people what to do because it’s hard for people to remember such instructions after they dismiss the notification.
 
-**Use an alert — not a notification — to display an error message.** People are familiar with both alerts and notifications, so you don’t want to cause confusion by using the wrong component. For guidance, see [Alerts](../Presentation/Alerts.md).
+**Use an alert — not a notification — to display an error message.** People are familiar with both alerts and notifications, so you don’t want to cause confusion by using the wrong component. For guidance, see [Alerts](Alerts).
 
 **Handle notifications gracefully when your app is in the foreground.** Your app’s notifications don’t appear when your app is in the front, but your app still receives the information. In this scenario, present the information in a way that’s discoverable but not distracting or invasive, such as incrementing a badge or subtly inserting new data into the current view. For example, when a new message arrives in a mailbox that people are currently viewing, Mail simply adds it to the list of unread messages because sending a notification about it would be unnecessary and distracting.
 
@@ -60,7 +60,7 @@ A notification can present a customizable detail view that contains up to four b
 
 **Prefer nondestructive actions.** If you must provide a destructive action, make sure people have enough context to avoid unintended consequences. The system gives a distinct appearance to the actions you identify as destructive.
 
-**Provide a simple, recognizable interface icon for each notification action.** An interface icon reinforces an action’s meaning, helping people instantly understand what it does. The system displays your interface icon on the trailing side of the action title. When you use [SF Symbols](../../Foundations/SF%20Symbols.md), you can choose an existing symbol that represents your command or edit a related symbol to create a custom icon.
+**Provide a simple, recognizable interface icon for each notification action.** An interface icon reinforces an action’s meaning, helping people instantly understand what it does. The system displays your interface icon on the trailing side of the action title. When you use [SF Symbols](SF-Symbols), you can choose an existing symbol that represents your command or edit a related symbol to create a custom icon.
 
 ## Badging
 
@@ -124,9 +124,9 @@ People can double-tap to respond to notifications on supported devices. When a p
 
 #### Related
 
-[Managing notifications](../../Patterns/Managing%20notifications.md)
+[Managing notifications](Managing-notifications)
 
-[Alerts](../Presentation/Alerts.md)
+[Alerts](Alerts)
 
 #### Developer documentation
 

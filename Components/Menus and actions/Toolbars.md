@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Menus and actions](../Menus%20and%20actions.md) › **Toolbars**
+[Human Interface Guidelines](Home) › [Components](Components) › [Menus and actions](Menus-and-actions) › **Toolbars**
 
 # Toolbars
 
@@ -15,10 +15,10 @@ A toolbar consists of one or more sets of controls arranged horizontally along t
 Toolbars act on content in the view, facilitate navigation, and help orient people in the app. They include three types of content:
 
 - The title of the current view
-- Navigation controls, like back and forward, and [Search fields](../Navigation%20and%20search/Search%20fields.md)
-- Actions, or bar items, like [Buttons](Buttons.md) and [Menus](Menus.md)
+- Navigation controls, like back and forward, and [Search fields](Search-fields)
+- Actions, or bar items, like [Buttons](Buttons) and [Menus](Menus)
 
-In contrast to a toolbar, a [Tab bars](../Navigation%20and%20search/Tab%20bars.md) is specifically for navigating between areas of an app.
+In contrast to a toolbar, a [Tab bars](Tab-bars) is specifically for navigating between areas of an app.
 
 ## Best practices
 
@@ -38,7 +38,7 @@ In contrast to a toolbar, a [Tab bars](../Navigation%20and%20search/Tab%20bars.m
 
 **Prefer using standard components in a toolbar.** By default, standard buttons, text fields, headers, and footers have corner radii that are concentric with bar corners. If you need to create a custom component, ensure that its corner radius is also concentric with the bar’s corners.
 
-**Consider temporarily hiding toolbars for a distraction-free experience.** Sometimes people appreciate a minimal interface to reduce distractions or reveal more content. If you support this, do so contextually when it makes the most sense, and offer ways to reliably restore hidden interface elements. For guidance, see [Going full screen](../../Patterns/Going%20full%20screen.md). For guidance specific to visionOS, see [Immersive experiences](../../Foundations/Immersive%20experiences.md).
+**Consider temporarily hiding toolbars for a distraction-free experience.** Sometimes people appreciate a minimal interface to reduce distractions or reveal more content. If you support this, do so contextually when it makes the most sense, and offer ways to reliably restore hidden interface elements. For guidance, see [Going full screen](Going-full-screen). For guidance specific to visionOS, see [Immersive experiences](Immersive-experiences).
 
 ## Titles
 
@@ -50,9 +50,9 @@ In contrast to a toolbar, a [Tab bars](../Navigation%20and%20search/Tab%20bars.m
 
 ## Navigation
 
-A toolbar with navigation controls appears at the top of a window, helping people move through a hierarchy of content. A toolbar also often contains a [Search fields](../Navigation%20and%20search/Search%20fields.md) for quick navigation between areas or pieces of content. In iOS, a navigation-specific toolbar is sometimes called a navigation bar.
+A toolbar with navigation controls appears at the top of a window, helping people move through a hierarchy of content. A toolbar also often contains a [Search fields](Search-fields) for quick navigation between areas or pieces of content. In iOS, a navigation-specific toolbar is sometimes called a navigation bar.
 
-**Use the standard Back and Close buttons.** People know that the standard Back button lets them retrace their steps through a hierarchy of information, and the standard Close button closes a modal view. Prefer the standard symbols for each, and don’t use a text label that says *Back* or *Close*. If you create a custom version of either, make sure it still looks the same, behaves as people expect, and matches the rest of your interface, and ensure you consistently implement it throughout your app or game. For guidance, see [Icons](../../Foundations/Icons.md).
+**Use the standard Back and Close buttons.** People know that the standard Back button lets them retrace their steps through a hierarchy of information, and the standard Close button closes a modal view. Prefer the standard symbols for each, and don’t use a text label that says *Back* or *Close*. If you create a custom version of either, make sure it still looks the same, behaves as people expect, and matches the rest of your interface, and ensure you consistently implement it throughout your app or game. For guidance, see [Icons](Icons).
 
 <table>
 <tr>
@@ -98,7 +98,7 @@ A toolbar with navigation controls appears at the top of a window, helping peopl
 </tr>
 </table>
 
-**Prefer system-provided symbols without borders.** System-provided symbols are familiar, automatically receive appropriate coloring and vibrancy, and respond consistently to user interactions. Borders (like outlined circle symbols) aren’t necessary because the section provides a visible container, and the system defines hover and selection state appearances automatically. For guidance, see [SF Symbols](../../Foundations/SF%20Symbols.md).
+**Prefer system-provided symbols without borders.** System-provided symbols are familiar, automatically receive appropriate coloring and vibrancy, and respond consistently to user interactions. Borders (like outlined circle symbols) aren’t necessary because the section provides a visible container, and the system defines hover and selection state appearances automatically. For guidance, see [SF Symbols](SF-Symbols).
 
 <table>
 <tr>
@@ -195,7 +195,7 @@ To position items in the groupings you want, pin them to the leading edge, cente
 
 ### iPadOS
 
-**Consider combining a toolbar with a tab bar.** In iPadOS, a toolbar and a [Tab bars](../Navigation%20and%20search/Tab%20bars.md) can coexist in the same horizontal space at the top of the view. This is particularly useful for layouts where you want to navigate between a few main app areas while keeping the full width of the window available for content. For guidance, see [Layout](../../Foundations/Layout.md) and [Windows](../Presentation/Windows.md).
+**Consider combining a toolbar with a tab bar.** In iPadOS, a toolbar and a [Tab bars](Tab-bars) can coexist in the same horizontal space at the top of the view. This is particularly useful for layouts where you want to navigate between a few main app areas while keeping the full width of the window available for content. For guidance, see [Layout](Layout) and [Windows](Windows).
 
 ### macOS
 
@@ -219,13 +219,13 @@ In visionOS, you can supply either a symbol or a text label for each toolbar ite
 
 ![A screenshot of a toolbar in visionOS.](https://developer.apple.com/tutorials/images/com.apple.HIG/visionos-toolbar-standard-layout@2x.png)
 
-**Avoid creating a vertical toolbar.** In visionOS, [Tab bars](../Navigation%20and%20search/Tab%20bars.md) are vertical, so presenting a vertical toolbar could confuse people.
+**Avoid creating a vertical toolbar.** In visionOS, [Tab bars](Tab-bars) are vertical, so presenting a vertical toolbar could confuse people.
 
 **Try to prevent windows from resizing below the width of the toolbar.** visionOS doesn’t include a menu bar where each app lists all its actions, so it’s important for the toolbar to provide reliable access to essential controls regardless of a window’s size.
 
 **If your app can enter a modal state, consider offering contextually relevant toolbar controls.** For example, a photo-editing app might enter a modal state to help people perform a multistep editing task. In this scenario, the controls in the modal editing view are different from the controls in the main window. Be sure to reinstate the window’s standard toolbar controls when the app exits the modal state.
 
-**Avoid using a pull-down menu in a toolbar.** A pull-down menu lets you offer additional actions related to a toolbar item, but can be difficult for people to discover and may clutter your interface. Because a toolbar is located at the bottom edge of a window in visionOS, a pull-down menu might obscure the standard window controls that appear below the bottom edge. For guidance, see [Pull-down buttons](Pull-down%20buttons.md).
+**Avoid using a pull-down menu in a toolbar.** A pull-down menu lets you offer additional actions related to a toolbar item, but can be difficult for people to discover and may clutter your interface. Because a toolbar is located at the bottom edge of a window in visionOS, a pull-down menu might obscure the standard window controls that appear below the bottom edge. For guidance, see [Pull-down buttons](Pull-down-buttons).
 
 ### watchOS
 
@@ -277,15 +277,15 @@ For developer guidance, see [primaryAction](https://developer.apple.com/document
 
 #### Related
 
-[Sidebars](../Navigation%20and%20search/Sidebars.md)
+[Sidebars](Sidebars)
 
-[Tab bars](../Navigation%20and%20search/Tab%20bars.md)
+[Tab bars](Tab-bars)
 
-[Layout](../../Foundations/Layout.md)
+[Layout](Layout)
 
-[Buttons](Buttons.md)
+[Buttons](Buttons)
 
-[Search fields](../Navigation%20and%20search/Search%20fields.md)
+[Search fields](Search-fields)
 
 [Apple Design Resources](https://developer.apple.com/design/resources/)
 

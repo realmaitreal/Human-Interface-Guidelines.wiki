@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Layout and organization](../Layout%20and%20organization.md) › **Lists and tables**
+[Human Interface Guidelines](Home) › [Components](Components) › [Layout and organization](Layout-and-organization) › **Lists and tables**
 
 # Lists and tables
 
@@ -10,13 +10,13 @@
 
 ![A stylized representation of a three-row table with header and footer text. The image is tinted red to subtly reflect the red in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/components-lists-and-tables-intro@2x.png)
 
-A table or list can represent data that’s organized in groups or hierarchies, and it can support user interactions like selecting, adding, deleting, and reordering. Apps and games in all platforms can use tables to present content and options; many apps use lists to express an overall information hierarchy and help people navigate it. For example, iOS Settings uses a hierarchy of lists to help people choose options, and several apps — such as Mail in iPadOS and macOS — use a table within a [split view](Split%20views.md).
+A table or list can represent data that’s organized in groups or hierarchies, and it can support user interactions like selecting, adding, deleting, and reordering. Apps and games in all platforms can use tables to present content and options; many apps use lists to express an overall information hierarchy and help people navigate it. For example, iOS Settings uses a hierarchy of lists to help people choose options, and several apps — such as Mail in iPadOS and macOS — use a table within a [split view](Split-views).
 
 Sometimes, people need to work with complex data in a multicolumn table or a spreadsheet. Apps that offer productivity tasks often use a table to represent various characteristics or attributes of the data in separate, sortable columns.
 
 ## Best practices
 
-**Prefer displaying text in a list or table.** A table can include any type of content, but the row-based format is especially well suited to making text easy to scan and read. If you have items that vary widely in size — or you need to display a large number of images — consider using a [collection](Collections.md) instead.
+**Prefer displaying text in a list or table.** A table can include any type of content, but the row-based format is especially well suited to making text easy to scan and read. If you have items that vary widely in size — or you need to display a large number of images — consider using a [collection](Collections) instead.
 
 **Let people edit a table when it makes sense.** People appreciate being able to reorder a list, even if they can’t add or remove items. In iOS and iPadOS, people must enter an edit mode before they can select table items.
 
@@ -69,7 +69,7 @@ Sometimes, people need to work with complex data in a multicolumn table or a spr
 
 **Consider using alternating row colors in a multicolumn table.** Alternating colors can help people track row values across columns, especially in a wide table.
 
-**Use an outline view instead of a table view to present hierarchical data.** An [outline view](Outline%20views.md) looks like a table view, but includes disclosure triangles for exposing nested levels of data. For example, an outline view might display folders and the items they contain.
+**Use an outline view instead of a table view to present hierarchical data.** An [outline view](Outline-views) looks like a table view, but includes disclosure triangles for exposing nested levels of data. For example, an outline view might display folders and the items they contain.
 
 ### tvOS
 
@@ -85,11 +85,11 @@ Sometimes, people need to work with complex data in a multicolumn table or a spr
 
 #### Related
 
-[Collections](Collections.md)
+[Collections](Collections)
 
-[Outline views](Outline%20views.md)
+[Outline views](Outline-views)
 
-[Layout](../../Foundations/Layout.md)
+[Layout](Layout)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Presentation](../Presentation.md) › **Popovers**
+[Human Interface Guidelines](Home) › [Components](Components) › [Presentation](Presentation) › **Popovers**
 
 # Popovers
 
@@ -30,7 +30,7 @@
 
 **Avoid using the word *popover* in help documentation.** Instead, refer to a specific task or selection. For example, instead of “Select the Show button at the bottom of the popover,” you might write “Select the Show button.”
 
-**Avoid using a popover to show a warning.** People can miss a popover or accidentally close it. If you need to warn people, use an [Alerts](Alerts.md) instead.
+**Avoid using a popover to show a warning.** People can miss a popover or accidentally close it. If you need to warn people, use an [Alerts](Alerts) instead.
 
 ## Platform considerations
 
@@ -38,7 +38,7 @@
 
 ### iOS, iPadOS
 
-**Avoid displaying popovers in compact views.** Make your app or game dynamically adjust its layout based on the size class of the content area. Reserve popovers for wide views; for compact views, use all available screen space by presenting information in a full-screen modal view like a sheet instead. For related guidance, see [Modality](../../Patterns/Modality.md).
+**Avoid displaying popovers in compact views.** Make your app or game dynamically adjust its layout based on the size class of the content area. Reserve popovers for wide views; for compact views, use all available screen space by presenting information in a full-screen modal view like a sheet instead. For related guidance, see [Modality](Modality).
 
 ### macOS
 
@@ -52,13 +52,13 @@ You can make a popover detachable in macOS, which becomes a separate panel when 
 
 #### Related
 
-[Sheets](Sheets.md)
+[Sheets](Sheets)
 
-[Action sheets](Action%20sheets.md)
+[Action sheets](Action-sheets)
 
-[Alerts](Alerts.md)
+[Alerts](Alerts)
 
-[Modality](../../Patterns/Modality.md)
+[Modality](Modality)
 
 #### Developer documentation
 

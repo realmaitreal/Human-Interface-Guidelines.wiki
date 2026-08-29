@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Layout and organization](../Layout%20and%20organization.md) › **Column views**
+[Human Interface Guidelines](Home) › [Components](Components) › [Layout and organization](Layout-and-organization) › **Column views**
 
 # Column views
 
@@ -10,11 +10,11 @@ Each column represents one level of the hierarchy and contains horizontal rows o
 
 > **Note**
 >
-> If you need to manage the presentation of hierarchical content in your iPadOS or visionOS app, consider using a [Split views](Split%20views.md).
+> If you need to manage the presentation of hierarchical content in your iPadOS or visionOS app, consider using a [Split views](Split-views).
 
 ## Best practices
 
-Consider using a column view when you have a deep data hierarchy in which people tend to navigate back and forth frequently between levels, and you don’t need the sorting capabilities that a [Lists and tables](Lists%20and%20tables.md) provides. For example, Finder offers a column view (in addition to icon, list, and gallery views) for navigating directory structures.
+Consider using a column view when you have a deep data hierarchy in which people tend to navigate back and forth frequently between levels, and you don’t need the sorting capabilities that a [Lists and tables](Lists-and-tables) provides. For example, Finder offers a column view (in addition to icon, list, and gallery views) for navigating directory structures.
 
 **Show the root level of your data hierarchy in the first column.** People know they can quickly scroll back to the first column to begin navigating the hierarchy from the top again.
 
@@ -30,11 +30,11 @@ Consider using a column view when you have a deep data hierarchy in which people
 
 #### Related
 
-[Lists and tables](Lists%20and%20tables.md)
+[Lists and tables](Lists-and-tables)
 
-[Outline views](Outline%20views.md)
+[Outline views](Outline-views)
 
-[Split views](Split%20views.md)
+[Split views](Split-views)
 
 #### Developer documentation
 

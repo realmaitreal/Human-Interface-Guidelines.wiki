@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Menus and actions](../Menus%20and%20actions.md) › **Activity views**
+[Human Interface Guidelines](Home) › [Components](Components) › [Menus and actions](Menus-and-actions) › **Activity views**
 
 # Activity views
 
@@ -16,7 +16,7 @@ You can also create app extensions to provide custom share and action activities
 
 **Avoid creating duplicate versions of common actions that are already available in the activity view.** For example, providing a duplicate Print action is unnecessary and confusing because people wouldn’t know how to distinguish your action from the system-provided one. If you need to provide app-specific functionality that’s similar to an existing action, give it a custom title. For example, if you let people use custom formatting to print a bank transaction, use a title that helps people understand what your print activity does, like “Print Transaction.”
 
-**Consider using a symbol to represent your custom activity.** [SF Symbols](../../Foundations/SF%20Symbols.md) provides a comprehensive set of configurable symbols you can use to communicate items and concepts in an activity view. If you need to create a custom interface icon, center it in an area measuring about 70x70 pixels. For guidance, see [Icons](../../Foundations/Icons.md).
+**Consider using a symbol to represent your custom activity.** [SF Symbols](SF-Symbols) provides a comprehensive set of configurable symbols you can use to communicate items and concepts in an activity view. If you need to create a custom interface icon, center it in an area measuring about 70x70 pixels. For guidance, see [Icons](Icons).
 
 **Write a succinct, descriptive title for each custom action you provide.** If a title is too long, the system wraps it and may truncate it. Prefer a single verb or a brief verb phrase that clearly communicates what the action does. Avoid including your company or product name in an action title. In contrast, the share sheet displays the title of a share activity — typically a company name — below the icon that represents it.
 
@@ -54,7 +54,7 @@ The system presents share and action extensions differently depending on the pla
 
 **Avoid placing a modal view above your extension.** By default, the system displays an extension within a modal view. While it might be necessary to display an alert above an extension, avoid displaying additional modal views.
 
-**If necessary, provide an image that communicates the purpose of your extension.** A share extension automatically uses your app icon, helping give people confidence that your app provided the extension. For an action extension, prefer using a [symbol](../../Foundations/SF%20Symbols.md) or creating an interface [icon](../../Foundations/Icons.md) that clearly identifies the task.
+**If necessary, provide an image that communicates the purpose of your extension.** A share extension automatically uses your app icon, helping give people confidence that your app provided the extension. For an action extension, prefer using a [symbol](SF-Symbols) or creating an interface [icon](Icons) that clearly identifies the task.
 
 **Use your main app to denote the progress of a lengthy operation.** An activity view dismisses immediately after people complete the task in your share or action extension. If a task is time-consuming, continue it in the background, and give people a way to check the status in your main app. Although you can use a notification to tell people about a problem, don’t notify them simply because the task completes.
 
@@ -66,9 +66,9 @@ The system presents share and action extensions differently depending on the pla
 
 #### Related
 
-[Sheets](../Presentation/Sheets.md)
+[Sheets](Sheets)
 
-[Popovers](../Presentation/Popovers.md)
+[Popovers](Popovers)
 
 #### Developer documentation
 

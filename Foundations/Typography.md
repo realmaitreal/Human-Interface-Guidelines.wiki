@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Typography**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Typography**
 
 # Typography
 
@@ -68,7 +68,7 @@ To help you define visual hierarchies and create clear and legible designs in ma
 
 > **Note**
 >
-> [SF Symbols](SF%20Symbols.md) provides a comprehensive library of symbols that integrate seamlessly with the San Francisco system font, automatically aligning with text in all weights and sizes. Consider using symbols when you need to convey a concept or depict an object, especially within text.
+> [SF Symbols](SF-Symbols) provides a comprehensive library of symbols that integrate seamlessly with the San Francisco system font, automatically aligning with text in all weights and sizes. Consider using symbols when you need to convey a concept or depict an object, especially within text.
 
 The system defines a set of typographic attributes — called text styles — that work with both typeface families. A *text style* specifies a combination of font weight, point size, and leading values for each text size. For example, the *body* text style uses values that support a comfortable reading experience over multiple lines of text, while the *headline* style assigns a font size and weight that help distinguish a heading from surrounding content. Taken together, the text styles form a typographic hierarchy you can use to express the different levels of importance in your content. Text styles also allow text to scale proportionately when people change the system’s text size or make accessibility adjustments, like turning on Larger Text in Accessibility settings.
 
@@ -92,7 +92,7 @@ The system defines a set of typographic attributes — called text styles — th
 
 ## Supporting Dynamic Type
 
-Dynamic Type is a system-level feature in iOS, iPadOS, tvOS, visionOS, and watchOS that lets people adjust the size of visible text on their device to ensure readability and comfort. For related guidance, see [Accessibility](Accessibility.md).
+Dynamic Type is a system-level feature in iOS, iPadOS, tvOS, visionOS, and watchOS that lets people adjust the size of visible text on their device to ensure readability and comfort. For related guidance, see [Accessibility](Accessibility).
 
 <table>
 <tr>
@@ -117,7 +117,7 @@ For developer guidance, see [Text input and output](https://developer.apple.com/
 
 **Make sure your app’s layout adapts to all font sizes.** Verify that your design scales, and that text and glyphs are legible at all font sizes. On iPhone or iPad, turn on Larger Accessibility Text Sizes in Settings > Accessibility > Display & Text Size > Larger Text, and confirm that your app remains comfortably readable.
 
-**Increase the size of meaningful interface icons as font size increases.** If you use interface icons to communicate important information, make sure they’re easy to view at larger font sizes too. When you use [SF Symbols](SF%20Symbols.md), you get icons that scale automatically with Dynamic Type size changes.
+**Increase the size of meaningful interface icons as font size increases.** If you use interface icons to communicate important information, make sure they’re easy to view at larger font sizes too. When you use [SF Symbols](SF-Symbols), you get icons that scale automatically with Dynamic Type size changes.
 
 **Keep text truncation to a minimum as font size increases.** In general, aim to display as much useful text at the largest accessibility font size as you do at the largest standard font size. Avoid truncating text in scrollable regions unless people can open a separate view to read the rest of the content. You can prevent text truncation in a label by configuring it to use as many lines as needed to display a useful amount of text. For developer guidance, see [numberOfLines](https://developer.apple.com/documentation/uikit/uilabel/numberoflines).
 
@@ -395,7 +395,7 @@ Not all apps express tracking values as 1/1000 em. Point size based on image res
 
 [here](https://developer.apple.com/fonts/)
 
-[SF Symbols](SF%20Symbols.md)
+[SF Symbols](SF-Symbols)
 
 #### Developer documentation
 

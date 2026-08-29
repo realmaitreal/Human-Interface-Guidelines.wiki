@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Apple Pay**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Apple Pay**
 
 # Apple Pay
 
@@ -22,7 +22,7 @@ For developer guidance, see [Apple Pay](https://developer.apple.com/documentatio
 
 > **Note**
 >
-> Use [In-app purchase](In-app%20purchase.md) to sell virtual goods in your app, such as premium content, and subscriptions for digital content.
+> Use [In-app purchase](In-app-purchase) to sell virtual goods in your app, such as premium content, and subscriptions for digital content.
 
 ## Offering Apple Pay
 

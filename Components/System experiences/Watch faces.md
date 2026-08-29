@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [System experiences](../System%20experiences.md) › **Watch faces**
+[Human Interface Guidelines](Home) › [Components](Components) › [System experiences](System-experiences) › **Watch faces**
 
 # Watch faces
 

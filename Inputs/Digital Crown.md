@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Digital Crown**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Digital Crown**
 
 # Digital Crown
 
@@ -34,7 +34,7 @@ On both Apple Vision Pro and Apple Watch, people can use the Digital Crown to 
 On Apple Vision Pro, people use the Digital Crown to:
 
 - Adjust volume
-- Adjust the amount of immersion in a portal, an Environment, or an app or game running in a Full Space (for guidance, see [Immersive experiences](../Foundations/Immersive%20experiences.md))
+- Adjust the amount of immersion in a portal, an Environment, or an app or game running in a Full Space (for guidance, see [Immersive experiences](Immersive-experiences))
 - Recenter content so it’s in front of them
 - Open Accessibility settings
 - Exit an app and return to the Home View
@@ -71,11 +71,11 @@ Most Apple Watch models provide haptic feedback for the Digital Crown, which giv
 
 #### Related
 
-[Feedback](../Patterns/Feedback.md)
+[Feedback](Feedback)
 
-[Action button](Action%20button.md)
+[Action button](Action-button)
 
-[Immersive experiences](../Foundations/Immersive%20experiences.md)
+[Immersive experiences](Immersive-experiences)
 
 #### Developer documentation
 

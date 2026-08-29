@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Settings**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Settings**
 
 # Settings
 
@@ -68,7 +68,7 @@ In watchOS, apps and games don’t add custom settings to the system-provided Se
 
 #### Related
 
-[Onboarding](Onboarding.md)
+[Onboarding](Onboarding)
 
 #### Developer documentation
 

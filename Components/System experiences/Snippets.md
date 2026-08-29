@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [System experiences](../System%20experiences.md) › **Snippets**
+[Human Interface Guidelines](Home) › [Components](Components) › [System experiences](System-experiences) › **Snippets**
 
 # Snippets
 
@@ -10,7 +10,7 @@
 
 ![A stylized representation of a snippet, showing a proposed date and time for a Calendar event along with a Done button. The image is tinted red to subtly reflect the red in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/components-snippets-intro@2x.png)
 
-Snippets are compact views that appear in response to an action that someone takes using [Siri](../../Technologies/Siri.md), Spotlight, or the Shortcuts app.
+Snippets are compact views that appear in response to an action that someone takes using [Siri](Siri), Spotlight, or the Shortcuts app.
 
 You can present a snippet related to one of your app’s actions by including it with an [App Intents](https://developer.apple.com/documentation/appintents) that you design to meet the specific needs of a task. For example, you might design a snippet for checking the weather forecast or updating progress toward a daily goal.
 
@@ -82,11 +82,11 @@ A snippet consists of the following elements:
 
 #### Related
 
-[Siri](../../Technologies/Siri.md)
+[Siri](Siri)
 
-[App Shortcuts](App%20Shortcuts.md)
+[App Shortcuts](App-Shortcuts)
 
-[Live Activities](Live%20Activities.md)
+[Live Activities](Live-Activities)
 
 #### Developer documentation
 

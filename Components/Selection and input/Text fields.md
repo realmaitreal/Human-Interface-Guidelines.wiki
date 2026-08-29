@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Selection and input](../Selection%20and%20input.md) › **Text fields**
+[Human Interface Guidelines](Home) › [Components](Components) › [Selection and input](Selection-and-input) › **Text fields**
 
 # Text fields
 
@@ -12,7 +12,7 @@
 
 ## Best practices
 
-**Use a text field to request a small amount of information, such as a name or an email address.** To let people input larger amounts of text, use a [Text views](../Content/Text%20views.md) instead.
+**Use a text field to request a small amount of information, such as a name or an email address.** To let people input larger amounts of text, use a [Text views](Text-views) instead.
 
 **Show a hint in a text field to help communicate its purpose.** A text field can contain placeholder text — such as “Email” or “Password” — when there’s no other text in the field. Because placeholder text disappears when people start typing, it can also be useful to include a separate label describing the field to remind people of its purpose.
 
@@ -58,7 +58,7 @@
 
 **Consider using an expansion tooltip to show the full version of clipped or truncated text.** An expansion tooltip behaves like a regular [tooltip](https://developer.apple.com/design/human-interface-guidelines/offering-help#macOS-visionOS) and appears when someone places the pointer over the field.
 
-**In iOS, iPadOS, tvOS, and visionOS apps, show the appropriate keyboard type.** Several different keyboard types are available, each designed to facilitate a different type of input, such as numbers or URLs. To streamline data entry, display the keyboard that’s appropriate for the type of content people are entering. For guidance, see [Virtual keyboards](Virtual%20keyboards.md).
+**In iOS, iPadOS, tvOS, and visionOS apps, show the appropriate keyboard type.** Several different keyboard types are available, each designed to facilitate a different type of input, such as numbers or URLs. To streamline data entry, display the keyboard that’s appropriate for the type of content people are entering. For guidance, see [Virtual keyboards](Virtual-keyboards).
 
 **Minimize text entry in your tvOS and watchOS apps.** Entering long passages of text or filling out numerous text fields is time-consuming on Apple TV and Apple Watch. Minimize text input and consider gathering information more efficiently, such as with buttons.
 
@@ -74,7 +74,7 @@
 
 ### macOS
 
-**Consider using a combo box if you need to pair text input with a list of choices.** For related guidance, see [Combo boxes](Combo%20boxes.md).
+**Consider using a combo box if you need to pair text input with a list of choices.** For related guidance, see [Combo boxes](Combo-boxes).
 
 ### watchOS
 
@@ -84,11 +84,11 @@
 
 #### Related
 
-[Text views](../Content/Text%20views.md)
+[Text views](Text-views)
 
-[Combo boxes](Combo%20boxes.md)
+[Combo boxes](Combo-boxes)
 
-[Entering data](../../Patterns/Entering%20data.md)
+[Entering data](Entering-data)
 
 #### Developer documentation
 

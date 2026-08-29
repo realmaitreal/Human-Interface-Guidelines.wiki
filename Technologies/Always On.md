@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Always On**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Always On**
 
 # Always On
 
@@ -12,14 +12,14 @@
 
 In the Always On state, a device can continue to give people useful, glanceable information in a low-power, privacy-preserving way by dimming the display and minimizing onscreen motion. The system can display different items depending on the device.
 
-- On iPhone 14 Pro and iPhone 14 Pro Max, the system displays Lock Screen items like [Widgets](../Components/System%20experiences/Widgets.md) and [Live Activities](../Components/System%20experiences/Live%20Activities.md) when people set aside their device face up and stop interacting with it.
+- On iPhone 14 Pro and iPhone 14 Pro Max, the system displays Lock Screen items like [Widgets](Widgets) and [Live Activities](Live-Activities) when people set aside their device face up and stop interacting with it.
 - When people drop their wrist while wearing Apple Watch, the system dims the watch face, continuing to display the interface of the app as long as it’s either frontmost or running a background session.
 
 On both devices, the system displays notifications while in Always On, and people can tap the display to exit Always On and resume interactions.
 
 ## Best practices
 
-**Hide sensitive information.** It’s crucial to redact personal information that people wouldn’t want casual observers to view, like bank balances or health data. You also need to hide personal information that might be visible in a notification; for guidance, see [Notifications](../Components/System%20experiences/Notifications.md).
+**Hide sensitive information.** It’s crucial to redact personal information that people wouldn’t want casual observers to view, like bank balances or health data. You also need to hide personal information that might be visible in a notification; for guidance, see [Notifications](Notifications).
 
 **Keep other types of personal information glanceable when it makes sense.** On Apple Watch, for example, people typically appreciate getting pace and heart rate updates while they’re working out; on iPhone, people appreciate getting a glanceable update on a flight arrival or a notification when a ride-sharing service arrives. If people don’t want any information to be visible, they can turn off Always On.
 
@@ -37,7 +37,7 @@ On both devices, the system displays notifications while in Always On, and peopl
 
 #### Related
 
-[Designing for watchOS](../Getting%20started/Designing%20for%20watchOS.md)
+[Designing for watchOS](Designing-for-watchOS)
 
 #### Developer documentation
 

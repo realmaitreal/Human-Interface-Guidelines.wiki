@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **In-app purchase**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **In-app purchase**
 
 # In-app purchase
 
@@ -14,7 +14,7 @@ You can also promote and offer in-app purchases directly through the App Store. 
 
 > **Tip**
 >
-> In-app purchase and [Apple Pay](Apple%20Pay.md) are different technologies that support different use cases. Use in-app purchase to sell virtual goods in your app, such as premium content for your app and subscriptions for digital content. Use Apple Pay in your app to sell physical goods like groceries, clothing, and appliances; for services such as club memberships, hotel reservations, and event tickets; and for donations.
+> In-app purchase and [Apple Pay](Apple-Pay) are different technologies that support different use cases. Use in-app purchase to sell virtual goods in your app, such as premium content for your app and subscriptions for digital content. Use Apple Pay in your app to sell physical goods like groceries, clothing, and appliances; for services such as club memberships, hotel reservations, and event tickets; and for donations.
 
 Using in-app purchase, there are four types of content you can offer:
 
@@ -92,7 +92,7 @@ Sometimes, people need help with a purchase or want to request a refund. To help
 
 ## Auto-renewable subscriptions
 
-**Call attention to subscription benefits during onboarding.** By showing the value of your subscription when people first launch your app, you can educate them on how the app works and help them understand what they’ll gain by subscribing. Include a strong call to action and a clear summary of subscription terms (see [Making signup effortless](https://developer.apple.com/design/human-interface-guidelines/in-app-purchase#Making-signup-effortless)). For related guidance, see [Onboarding](../Patterns/Onboarding.md).
+**Call attention to subscription benefits during onboarding.** By showing the value of your subscription when people first launch your app, you can educate them on how the app works and help them understand what they’ll gain by subscribing. Include a strong call to action and a clear summary of subscription terms (see [Making signup effortless](https://developer.apple.com/design/human-interface-guidelines/in-app-purchase#Making-signup-effortless)). For related guidance, see [Onboarding](Onboarding).
 
 ![A screenshot of the Wave Journal app running on iPhone. The bottom half of the screen includes a highlighted area with the first of five pages that describe the benefits of subscribing, a Try It Free button, and a Sign In button.](https://developer.apple.com/tutorials/images/com.apple.HIG/iphone-onboarding@2x.png)
 

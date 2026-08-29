@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Photo editing**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Photo editing**
 
 # Photo editing
 

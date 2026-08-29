@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Layout and organization](../Layout%20and%20organization.md) › **Boxes**
+[Human Interface Guidelines](Home) › [Components](Components) › [Layout and organization](Layout-and-organization) › **Boxes**
 
 # Boxes
 
@@ -26,7 +26,7 @@ By default, a box uses a visible border or background color to separate its cont
 
 ### iOS, iPadOS
 
-By default, iOS and iPadOS use the secondary and tertiary background [colors](../../Foundations/Color.md) in boxes.
+By default, iOS and iPadOS use the secondary and tertiary background [colors](Color) in boxes.
 
 ### macOS
 
@@ -36,7 +36,7 @@ By default, macOS displays a box’s title above it.
 
 #### Related
 
-[Layout](../../Foundations/Layout.md)
+[Layout](Layout)
 
 #### Developer documentation
 

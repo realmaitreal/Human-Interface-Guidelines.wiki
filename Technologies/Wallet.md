@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **Wallet**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **Wallet**
 
 # Wallet
 
@@ -508,7 +508,7 @@ An order gives people ways to contact the merchant and displays details about th
 
 ## Identity verification
 
-On iPhone running iOS 16 and later, people can store an ID card in Wallet, and later allow an app or App Clip to access information on the card to verify their identity without leaving their current context. For example, a person might need to confirm their identity when they apply for a credit card within their banking app. To learn how to support in-person mobile ID verification, see [ID Verifier](ID%20Verifier.md).
+On iPhone running iOS 16 and later, people can store an ID card in Wallet, and later allow an app or App Clip to access information on the card to verify their identity without leaving their current context. For example, a person might need to confirm their identity when they apply for a credit card within their banking app. To learn how to support in-person mobile ID verification, see [ID Verifier](ID-Verifier).
 
 > **Developer note**
 >
@@ -574,9 +574,9 @@ If some information doesn’t fit within the layout areas, the system displays i
 
 #### Related
 
-[Apple Pay](Apple%20Pay.md)
+[Apple Pay](Apple-Pay)
 
-[ID Verifier](ID%20Verifier.md)
+[ID Verifier](ID-Verifier)
 
 #### Developer documentation
 

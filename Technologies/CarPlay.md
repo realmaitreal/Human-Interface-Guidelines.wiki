@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **CarPlay**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **CarPlay**
 
 # CarPlay
 

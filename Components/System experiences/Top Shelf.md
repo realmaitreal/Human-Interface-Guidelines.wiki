@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [System experiences](../System%20experiences.md) › **Top Shelf**
+[Human Interface Guidelines](Home) › [Components](Components) › [System experiences](System-experiences) › **Top Shelf**
 
 # Top Shelf
 
@@ -100,7 +100,7 @@ When a banner is in focus, a small, circular gesture on the remote’s Touch sur
 
 **Provide three to eight images.** A minimum of three images is recommended for a scrolling banner to feel effective. More than eight images can make it hard to navigate to a specific image.
 
-**If you need text, add it to your image.** This layout style doesn’t show labels under content, so all text must be part of the image itself. In layered images, consider elevating text by placing it on a dedicated layer above the others. Add the text to the accessibility label of the image too, so [VoiceOver](../../Technologies/VoiceOver.md) can read it.
+**If you need text, add it to your image.** This layout style doesn’t show labels under content, so all text must be part of the image itself. In layered images, consider elevating text by placing it on a dedicated layer above the others. Add the text to the accessibility label of the image too, so [VoiceOver](VoiceOver) can read it.
 
 ![An illustration showing a wide rectangle that contains of a smaller rectangle, which contains a slightly narrower rectangle. The outermost rectangle represents the actual size, the middle rectangle represents the visible or safe zone, and the innermost rectangle represents the unfocused size.](https://developer.apple.com/tutorials/images/com.apple.HIG/icons-and-images-content-layout-extra-wide@2x.png)
 

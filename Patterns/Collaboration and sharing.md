@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Collaboration and sharing**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Collaboration and sharing**
 
 # Collaboration and sharing
 
@@ -16,7 +16,7 @@ After a collaboration begins, people can use the Collaboration button in your ap
 
 You can take advantage of Messages integration and the system-provided sharing interfaces whether you implement collaboration and sharing through CloudKit, iCloud Drive, or a custom solution. To offer these features when you use a custom collaboration infrastructure, make sure your app also supports universal links (for developer guidance, see [Supporting universal links in your app](https://developer.apple.com/documentation/xcode/supporting-universal-links-in-your-app)).
 
-In addition to helping people share and collaborate on documents, visionOS supports immersive sharing experiences through SharePlay. For guidance, see [SharePlay](../Technologies/SharePlay.md).
+In addition to helping people share and collaborate on documents, visionOS supports immersive sharing experiences through SharePlay. For guidance, see [SharePlay](SharePlay).
 
 ## Best practices
 
@@ -63,7 +63,7 @@ In addition to helping people share and collaborate on documents, visionOS suppo
 
 ### visionOS
 
-By default, the system supports screen sharing for an app running in the Shared Space by streaming the current window to other collaborators. If one person transitions the app to a Full Space while sharing is in progress, the system pauses the stream for other people until the app returns to the Shared Space. For guidance, see [Immersive experiences](../Foundations/Immersive%20experiences.md).
+By default, the system supports screen sharing for an app running in the Shared Space by streaming the current window to other collaborators. If one person transitions the app to a Full Space while sharing is in progress, the system pauses the stream for other people until the app returns to the Shared Space. For guidance, see [Immersive experiences](Immersive-experiences).
 
 ### watchOS
 
@@ -73,7 +73,7 @@ In your SwiftUI app running in watchOS, use [ShareLink](https://developer.apple.
 
 #### Related
 
-[Activity views](../Components/Menus%20and%20actions/Activity%20views.md)
+[Activity views](Activity-views)
 
 #### Developer documentation
 

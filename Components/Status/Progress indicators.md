@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Status](../Status.md) › **Progress indicators**
+[Human Interface Guidelines](Home) › [Components](Components) › [Status](Status) › **Progress indicators**
 
 # Progress indicators
 
@@ -75,7 +75,7 @@ For developer guidance, see [ProgressView](https://developer.apple.com/documenta
 
 **When it’s feasible, let people halt processing.** If people can interrupt a process without causing negative side effects, include a Cancel button. If interrupting the process might cause negative side effects — such as losing the downloaded portion of a file — it can be useful to provide a Pause button in addition to a Cancel button.
 
-**Let people know when halting a process has a negative consequence.** When canceling a process results in lost progress, it’s helpful to provide an [alert](../Presentation/Alerts.md) that includes an option to confirm the cancellation or resume the process.
+**Let people know when halting a process has a negative consequence.** When canceling a process results in lost progress, it’s helpful to provide an [alert](Alerts) that includes an option to confirm the cancellation or resume the process.
 
 ## Platform considerations
 

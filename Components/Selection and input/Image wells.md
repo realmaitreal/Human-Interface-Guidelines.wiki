@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Selection and input](../Selection%20and%20input.md) › **Image wells**
+[Human Interface Guidelines](Home) › [Components](Components) › [Selection and input](Selection-and-input) › **Image wells**
 
 # Image wells
 
@@ -14,7 +14,7 @@ After selecting an image well, people can copy and paste its image or delete it.
 
 **If your image well supports copy and paste, make sure the standard copy and paste menu items are available.** People generally expect to choose these menu items — or use the standard keyboard shortcuts — to interact with an image well. For guidance, see [Edit menu](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar#Edit-menu).
 
-For related guidance, see [Image views](../Content/Image%20views.md).
+For related guidance, see [Image views](Image-views).
 
 ## Platform considerations
 
@@ -24,7 +24,7 @@ For related guidance, see [Image views](../Content/Image%20views.md).
 
 #### Related
 
-[Image views](../Content/Image%20views.md)
+[Image views](Image-views)
 
 #### Developer documentation
 

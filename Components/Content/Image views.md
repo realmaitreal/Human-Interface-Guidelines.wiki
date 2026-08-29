@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Content](../Content.md) › **Image views**
+[Human Interface Guidelines](Home) › [Components](Components) › [Content](Content) › **Image views**
 
 # Image views
 
@@ -14,13 +14,13 @@ Within an image view, you can stretch, scale, size to fit, or pin the image to a
 
 ## Best practices
 
-**Use an image view when the primary purpose of the view is simply to display an image.** In rare cases where you might want an image to be interactive, configure a system-provided [button](../Menus%20and%20actions/Buttons.md) to display the image instead of adding button behaviors to an image view.
+**Use an image view when the primary purpose of the view is simply to display an image.** In rare cases where you might want an image to be interactive, configure a system-provided [button](Buttons) to display the image instead of adding button behaviors to an image view.
 
-**If you want to display an icon in your interface, consider using a symbol or interface icon instead of an image view.** [SF Symbols](../../Foundations/SF%20Symbols.md) provides a large library of streamlined, vector-based images that you can render with various colors and opacities. An [icon](../../Foundations/Icons.md) (also called a glyph or template image) is typically a bitmap image in which the nontransparent pixels can receive color. Both symbols and interface icons can use the accent colors people choose.
+**If you want to display an icon in your interface, consider using a symbol or interface icon instead of an image view.** [SF Symbols](SF-Symbols) provides a large library of streamlined, vector-based images that you can render with various colors and opacities. An [icon](Icons) (also called a glyph or template image) is typically a bitmap image in which the nontransparent pixels can receive color. Both symbols and interface icons can use the accent colors people choose.
 
 ## Content
 
-An image view can contain rich image data in various formats, like PNG, JPEG, and PDF. For more guidance, see [Images](../../Foundations/Images.md).
+An image view can contain rich image data in various formats, like PNG, JPEG, and PDF. For more guidance, see [Images](Images).
 
 **Take care when overlaying text on images.** Compositing text on top of images can decrease both the clarity of the image and the legibility of the text. To help improve the results, ensure the text contrasts well with the image, and consider ways to make the text object stand out, like adding a text shadow or background layer.
 
@@ -32,7 +32,7 @@ An image view can contain rich image data in various formats, like PNG, JPEG, an
 
 ### macOS
 
-**If your app needs an editable image view, use an image well.** An [image well](../Selection%20and%20input/Image%20wells.md) is an image view that supports copying, pasting, dragging, and using the Delete key to clear its content.
+**If your app needs an editable image view, use an image well.** An [image well](Image-wells) is an image view that supports copying, pasting, dragging, and using the Delete key to clear its content.
 
 **Use an image button instead of an image view to make a clickable image.** An [image button](https://developer.apple.com/design/human-interface-guidelines/buttons#Image-buttons) contains an image or icon, appears in a view, and initiates an instantaneous app-specific action.
 
@@ -54,13 +54,13 @@ For guidance on presenting other 3D content in a window or volume, see [visionOS
 
 #### Related
 
-[Images](../../Foundations/Images.md)
+[Images](Images)
 
-[Image wells](../Selection%20and%20input/Image%20wells.md)
+[Image wells](Image-wells)
 
 [Image buttons](https://developer.apple.com/design/human-interface-guidelines/buttons#Image-buttons)
 
-[SF Symbols](../../Foundations/SF%20Symbols.md)
+[SF Symbols](SF-Symbols)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **CareKit**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **CareKit**
 
 # CareKit
 
@@ -32,7 +32,7 @@ HealthKit is the central repository for health and fitness data in iOS and watch
 
 **Manage health data sharing solely through the system’s privacy settings.** People expect to globally manage access to their health information in Settings > Privacy. Don’t confuse people by building additional screens in your app that affect the flow of health data.
 
-For related design guidance, see [HealthKit](HealthKit.md). For developer guidance, see [HealthKit](https://developer.apple.com/documentation/healthkit).
+For related design guidance, see [HealthKit](HealthKit). For developer guidance, see [HealthKit](https://developer.apple.com/documentation/healthkit).
 
 ### Motion data
 
@@ -52,7 +52,7 @@ For developer guidance, see [UIImagePickerController](https://developer.apple.co
 
 A ResearchKit app lets people participate in important medical research studies. Your CareKit app can incorporate ResearchKit features to display related surveys, tasks, and charts, if appropriate. ResearchKit also includes an informed consent module, which your CareKit app can use to request people’s permission to collect and share data.
 
-For related design guidance, see [ResearchKit](ResearchKit.md). For developer guidance, see [Research & Care > Developers](https://www.researchandcare.org/developers/).
+For related design guidance, see [ResearchKit](ResearchKit). For developer guidance, see [Research & Care > Developers](https://www.researchandcare.org/developers/).
 
 ## CareKit views
 
@@ -124,7 +124,7 @@ In CareKit 2.0, CareKit UI defines five styles of task views: simple, instructio
 
 ![An illustration of a task that consists of three circles that represent three doses of a medicine. The first two circles are filled in and contain checkmarks, indicating that the patient has already taken two doses.](https://developer.apple.com/tutorials/images/com.apple.HIG/carekit-grid-task@2x.png)
 
-**Consider using color to reinforce the meaning of task items.** Color can be a good way to help people understand information at a glance. For example, you could use one color for medications and a different color for physical activities. Always avoid using color as the only way to convey information. For guidance, see [Color](../Foundations/Color.md).
+**Consider using color to reinforce the meaning of task items.** Color can be a good way to help people understand information at a glance. For example, you could use one color for medications and a different color for physical activities. Always avoid using color as the only way to convey information. For guidance, see [Color](Color).
 
 **Combine accuracy with simplicity when describing a task and its steps.** For example, use a medication’s marketing name instead of its chemical description. Also, when the context of a task helps to clarify meaning, minimize the number of words you use. For example, a daily medication task generally tells people when to take specific medications, so it may be unnecessary to repeat words like *take*.
 
@@ -149,7 +149,7 @@ In CareKit 2.0, CareKit UI provides three chart styles: bar, scatter, and line. 
 
 **Label chart elements clearly and succinctly.** Long, detailed labels can make a chart difficult to read and understand. Keep labels short and avoid repeating the same information. For example, a heart rate chart might use the term *BPM* in an axis label instead of using it in the label of every data point.
 
-**Use distinct colors.** In general, avoid using different shades of the same color to mean different things. Also ensure that you use colors with sufficient contrast. For related guidance, see [Accessibility](../Foundations/Accessibility.md).
+**Use distinct colors.** In general, avoid using different shades of the same color to mean different things. Also ensure that you use colors with sufficient contrast. For related guidance, see [Accessibility](Accessibility).
 
 **Consider providing a legend to add clarity.** If the colors you use to represent different types of data aren’t immediately clear, include a legend that clearly and succinctly describes them.
 
@@ -188,7 +188,7 @@ In CareKit 2.0, CareKit UI provides two styles of the contact view: simple and d
 
 ## Notifications
 
-Notifications can tell people when it’s time to take medication or complete a task, and badging your app icon can show that there’s an unread message from a caregiver. Apple Watch can also display a notification from your app; for guidance, see [Notifications](../Components/System%20experiences/Notifications.md).
+Notifications can tell people when it’s time to take medication or complete a task, and badging your app icon can show that there’s an unread message from a caregiver. Apple Watch can also display a notification from your app; for guidance, see [Notifications](Notifications).
 
 **Minimize notifications.** Care plans vary from patient to patient. While one individual may have only a few daily tasks to complete, another may have a long list. Use notifications sparingly so people don’t feel overwhelmed. When possible, consider coalescing multiple items into a single notification.
 
@@ -200,7 +200,7 @@ CareKit uses a variety of built-in symbols to help people understand what they c
 
 Although you can customize the default symbols, most view styles work best with the CareKit-provided symbols. The exception is the highly customizable grid-style task view, which can display your custom UI in a grid layout.
 
-In a grid view, you might want to display custom symbols that are relevant to the unique content and experience in your app. You could use symbols to indicate the grouping of tasks; for example, a pill to represent medication tasks, or a person walking to represent exercise tasks. In this scenario, consider using [SF Symbols](../Foundations/SF%20Symbols.md) to illustrate custom items in your app.
+In a grid view, you might want to display custom symbols that are relevant to the unique content and experience in your app. You could use symbols to indicate the grouping of tasks; for example, a pill to represent medication tasks, or a person walking to represent exercise tasks. In this scenario, consider using [SF Symbols](SF-Symbols) to illustrate custom items in your app.
 
 Using SF Symbols in your app gives you:
 

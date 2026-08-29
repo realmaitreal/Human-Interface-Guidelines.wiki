@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Navigation and search](../Navigation%20and%20search.md) › **Tab bars**
+[Human Interface Guidelines](Home) › [Components](Components) › [Navigation and search](Navigation-and-search) › **Tab bars**
 
 # Tab bars
 
@@ -14,7 +14,7 @@ Tab bars help people understand the different types of information or functional
 
 ## Best practices
 
-**Use a tab bar to support navigation, not to provide actions.** A tab bar lets people navigate among different sections of an app, like the Alarm, Stopwatch, and Timer tabs in the Clock app. If you need to provide controls that act on elements in the current view, use a [Toolbars](../Menus%20and%20actions/Toolbars.md) instead.
+**Use a tab bar to support navigation, not to provide actions.** A tab bar lets people navigate among different sections of an app, like the Alarm, Stopwatch, and Timer tabs in the Clock app. If you need to provide controls that act on elements in the current view, use a [Toolbars](Toolbars) instead.
 
 **Make sure the tab bar is visible when people navigate to different sections of your app.** If you hide the tab bar, people can forget which area of the app they’re in. The exception is when a modal view covers the tab bar, because a modal is temporary and self-contained.
 
@@ -26,7 +26,7 @@ Tab bars help people understand the different types of information or functional
 
 **Include tab labels to help with navigation.** A tab label appears beneath or beside a tab bar icon, and can aid navigation by clearly describing the type of content or functionality the tab contains. Use single words whenever possible.
 
-**Consider using SF Symbols to provide familiar, scalable tab bar icons.** When you use [SF Symbols](../../Foundations/SF%20Symbols.md), tab bar icons automatically adapt to different contexts. For example, the tab bar can be regular or compact, depending on the device and orientation. Tab bar icons appear above tab labels in compact views, whereas in regular views, the icons and labels appear side by side. Prefer filled symbols or icons for consistency with the platform.
+**Consider using SF Symbols to provide familiar, scalable tab bar icons.** When you use [SF Symbols](SF-Symbols), tab bar icons automatically adapt to different contexts. For example, the tab bar can be regular or compact, depending on the device and orientation. Tab bar icons appear above tab labels in compact views, whereas in regular views, the icons and labels appear side by side. Prefer filled symbols or icons for consistency with the platform.
 
 ![An illustration of two iPhone devices side by side. The first iPhone is in landscape orientation with a tab bar at the bottom of the screen, with tab bar icons on the leading edge of each tab and tab labels on the trailing edge. The second iPhone is in portrait orientation with a tab bar at the bottom of the screen, with tab bar icons above their respective tab labels.](https://developer.apple.com/tutorials/images/com.apple.HIG/tab-bar-landscape@2x.png)
 
@@ -34,7 +34,7 @@ If you’re creating custom tab bar icons, see [Apple Design Resources](https://
 
 ![A diagram of a tab bar, with callouts indicating the location of the tab bar icon and tab label.](https://developer.apple.com/tutorials/images/com.apple.HIG/tab-bar-anatomy-callouts@2x.png)
 
-**Use a badge to indicate that critical information is available.** You can display a badge — a red oval containing white text and either a number or an exclamation point — on a tab to indicate that there’s new or updated information in the section that warrants a person’s attention. Reserve badges for critical information so you don’t dilute their impact and meaning. For guidance, see [Notifications](../System%20experiences/Notifications.md).
+**Use a badge to indicate that critical information is available.** You can display a badge — a red oval containing white text and either a number or an exclamation point — on a tab to indicate that there’s new or updated information in the section that warrants a person’s attention. Reserve badges for critical information so you don’t dilute their impact and meaning. For guidance, see [Notifications](Notifications).
 
 ![An illustration of the bottom half of an iPhone in portrait orientation, with a tab bar at the bottom of the screen. Two of the tabs have red circular badges attached, indicating the presence of critical information.](https://developer.apple.com/tutorials/images/com.apple.HIG/tab-bar-badges-iphone@2x.png)
 
@@ -67,7 +67,7 @@ For tab bars with an attached accessory, like the MiniPlayer in Music, you can c
 </tr>
 </table>
 
-A tab bar can include a dedicated search tab at the trailing end. For guidance, see [Search fields](Search%20fields.md).
+A tab bar can include a dedicated search tab at the trailing end. For guidance, see [Search fields](Search-fields).
 
 ### iPadOS
 
@@ -75,7 +75,7 @@ The system displays a tab bar near the top of the screen. You can choose to have
 
 > **Note**
 >
-> To present a sidebar without the option to convert it to a tab bar, use a [navigation split view](https://developer.apple.com/documentation/swiftui/navigationsplitview) instead of a tab view. For guidance, see [Sidebars](Sidebars.md).
+> To present a sidebar without the option to convert it to a tab bar, use a [navigation split view](https://developer.apple.com/documentation/swiftui/navigationsplitview) instead of a tab view. For guidance, see [Sidebars](Sidebars).
 
 **Prefer a tab bar for navigation.** A tab bar provides access to the sections of your app that people use most. If your app is more complex, you can provide the option to convert the tab bar to a sidebar so people can access a wider set of navigation options.
 
@@ -102,7 +102,7 @@ If there are more items than can fit in the tab bar, the system truncates the ri
 - Cloud DVR or other recorded content
 - Other content
 
-For additional guidance, see [Live-viewing apps](../../Patterns/Live-viewing%20apps.md).
+For additional guidance, see [Live-viewing apps](Live-viewing-apps).
 
 ### visionOS
 
@@ -127,19 +127,19 @@ In visionOS, a tab bar is always vertical, floating in a position that’s fixed
 </tr>
 </table>
 
-**If it makes sense in your app, consider using a sidebar within a tab.** If your app’s hierarchy is deep, you might want to use a [Sidebars](Sidebars.md) to support secondary navigation within a tab. If you do this, be sure to prevent selections in the sidebar from changing which tab is currently open.
+**If it makes sense in your app, consider using a sidebar within a tab.** If your app’s hierarchy is deep, you might want to use a [Sidebars](Sidebars) to support secondary navigation within a tab. If you do this, be sure to prevent selections in the sidebar from changing which tab is currently open.
 
 ## Resources
 
 #### Related
 
-[Tab views](../Layout%20and%20organization/Tab%20views.md)
+[Tab views](Tab-views)
 
-[Toolbars](../Menus%20and%20actions/Toolbars.md)
+[Toolbars](Toolbars)
 
-[Sidebars](Sidebars.md)
+[Sidebars](Sidebars)
 
-[Materials](../../Foundations/Materials.md)
+[Materials](Materials)
 
 #### Developer documentation
 

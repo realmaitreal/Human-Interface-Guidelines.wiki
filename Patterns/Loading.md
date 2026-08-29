@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Loading**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Loading**
 
 # Loading
 
@@ -24,7 +24,7 @@ If your app or game loads assets, levels, or other content, design the behavior 
 
 ## Showing progress
 
-**Clearly communicate that content is loading and how long it might take to complete.** Ideally, content displays instantly, but for situations where loading takes more than a moment or two, you can use system-provided components — called *progress indicators* — to show that loading is ongoing. In general, you use a *determinate* progress indicator when you know how long loading will take, and you use an *indeterminate* progress indicator when you don’t. For guidance, see [Progress indicators](../Components/Status/Progress%20indicators.md).
+**Clearly communicate that content is loading and how long it might take to complete.** Ideally, content displays instantly, but for situations where loading takes more than a moment or two, you can use system-provided components — called *progress indicators* — to show that loading is ongoing. In general, you use a *determinate* progress indicator when you know how long loading will take, and you use an *indeterminate* progress indicator when you don’t. For guidance, see [Progress indicators](Progress-indicators).
 
 **For games, consider creating a custom loading view.** Standard progress indicators work well in most apps, but can sometimes feel out of place in a game. Consider designing a more engaging experience by using custom animations and elements that match the style of your game.
 
@@ -40,9 +40,9 @@ If your app or game loads assets, levels, or other content, design the behavior 
 
 #### Related
 
-[Launching](Launching.md)
+[Launching](Launching)
 
-[Progress indicators](../Components/Status/Progress%20indicators.md)
+[Progress indicators](Progress-indicators)
 
 #### Developer documentation
 

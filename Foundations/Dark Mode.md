@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Dark Mode**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Dark Mode**
 
 # Dark Mode
 
@@ -18,7 +18,7 @@ In iOS, iPadOS, macOS, and tvOS, people often choose Dark Mode as their default 
 
 **Ensure that your app looks good in both appearance modes.** In addition to using one mode or the other, people can choose the Auto appearance setting, which switches between the light and dark appearances as conditions change throughout the day, potentially while your app is running.
 
-**Test your content to make sure that it remains comfortably legible in both appearance modes.** For example, in Dark Mode with Increase Contrast and Reduce Transparency turned on (both separately and together), you may find places where dark text is less legible when it’s on a dark background. You might also find that turning on Increase Contrast in Dark Mode can result in reduced visual contrast between dark text and a dark background. Although people with strong vision might still be able to read lower contrast text, such text could be illegible for many. For guidance, see [Accessibility](Accessibility.md).
+**Test your content to make sure that it remains comfortably legible in both appearance modes.** For example, in Dark Mode with Increase Contrast and Reduce Transparency turned on (both separately and together), you may find places where dark text is less legible when it’s on a dark background. You might also find that turning on Increase Contrast in Dark Mode can result in reduced visual contrast between dark text and a dark background. Although people with strong vision might still be able to read lower contrast text, such text could be illegible for many. For guidance, see [Accessibility](Accessibility).
 
 **In rare cases, consider using only a dark appearance in the interface.** For example, it can make sense for an app that supports immersive media viewing to use a permanently dark appearance that lets the UI recede and helps people focus on the media.
 
@@ -54,9 +54,9 @@ The color palette in Dark Mode includes dimmer background colors and brighter fo
 
 ### Icons and images
 
-The system uses [SF Symbols](SF%20Symbols.md) (which automatically adapt to Dark Mode) and full-color images that are optimized for both the light and dark appearances.
+The system uses [SF Symbols](SF-Symbols) (which automatically adapt to Dark Mode) and full-color images that are optimized for both the light and dark appearances.
 
-**Use SF Symbols wherever possible.** Symbols work well in both appearance modes when you use dynamic colors to tint them or when you add vibrancy. For guidance, see [Color](Color.md).
+**Use SF Symbols wherever possible.** Symbols work well in both appearance modes when you use dynamic colors to tint them or when you add vibrancy. For guidance, see [Color](Color).
 
 **Design separate interface icons for the light and dark appearances if necessary.** For example, an icon that depicts a full moon might need a subtle dark outline to contrast well with a light background, but need no outline when it displays on a dark background. Similarly, an icon that represents a drop of oil might need a slight border to make the edge visible against a dark background.
 
@@ -170,11 +170,11 @@ When people choose the graphite accent color in General settings, macOS causes w
 
 #### Related
 
-[Color](Color.md)
+[Color](Color)
 
-[Materials](Materials.md)
+[Materials](Materials)
 
-[Typography](Typography.md)
+[Typography](Typography)
 
 #### Videos
 

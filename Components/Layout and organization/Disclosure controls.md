@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Layout and organization](../Layout%20and%20organization.md) › **Disclosure controls**
+[Human Interface Guidelines](Home) › [Components](Components) › [Layout and organization](Layout-and-organization) › **Disclosure controls**
 
 # Disclosure controls
 
@@ -44,11 +44,11 @@ Disclosure controls are available in iOS, iPadOS, and visionOS with the SwiftUI 
 
 #### Related
 
-[Outline views](Outline%20views.md)
+[Outline views](Outline-views)
 
-[Lists and tables](Lists%20and%20tables.md)
+[Lists and tables](Lists-and-tables)
 
-[Buttons](../Menus%20and%20actions/Buttons.md)
+[Buttons](Buttons)
 
 #### Developer documentation
 

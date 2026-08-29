@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Getting started](../Getting%20started.md) › **Designing for iPadOS**
+[Human Interface Guidelines](Home) › [Getting started](Getting-started) › **Designing for iPadOS**
 
 # Designing for iPadOS
 
@@ -12,15 +12,15 @@ As you begin designing your app or game for iPad, start by understanding the fol
 
 **Ergonomics.** People often hold their iPad while using it, but they might also set it on a surface or place it on a stand. Positioning the device in different ways can change the viewing distance, although people are typically within about 3 feet of the device as they interact with it.
 
-**Inputs.** People can interact with iPad using Multi-Touch [gestures](../Inputs/Gestures.md) and [virtual keyboards](../Components/Selection%20and%20input/Virtual%20keyboards.md), an attached [keyboard](../Inputs/Keyboards.md) or [pointing device](../Inputs/Pointing%20devices.md), [Apple Pencil](../Inputs/Apple%20Pencil%20and%20Scribble.md), or [voice](../Technologies/Siri.md), and they often combine multiple input modes.
+**Inputs.** People can interact with iPad using Multi-Touch [gestures](Gestures) and [virtual keyboards](Virtual-keyboards), an attached [keyboard](Keyboards) or [pointing device](Pointing-devices), [Apple Pencil](Apple-Pencil-and-Scribble), or [voice](Siri), and they often combine multiple input modes.
 
 **App interactions.** Sometimes, people perform a few quick actions on their iPad. At other times, they spend hours immersed in games, media, content creation, or productivity tasks. People frequently have multiple apps open at the same time, and they appreciate viewing more than one app onscreen at once and taking advantage of inter-app capabilities like drag and drop.
 
 **System features.** iPadOS provides several features that help people interact with the system and their apps in familiar, consistent ways.
 
-- [Multitasking](../Patterns/Multitasking.md)
-- [Widgets](../Components/System%20experiences/Widgets.md)
-- [Drag and drop](../Patterns/Drag%20and%20drop.md)
+- [Multitasking](Multitasking)
+- [Widgets](Widgets)
+- [Drag and drop](Drag-and-drop)
 
 ## Best practices
 

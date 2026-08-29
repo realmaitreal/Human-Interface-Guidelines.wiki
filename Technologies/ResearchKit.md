@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **ResearchKit**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **ResearchKit**
 
 # ResearchKit
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Menus and actions](../Menus%20and%20actions.md) › **Pop-up buttons**
+[Human Interface Guidelines](Home) › [Components](Components) › [Menus and actions](Menus-and-actions) › **Pop-up buttons**
 
 # Pop-up buttons
 
@@ -29,7 +29,7 @@ After people choose an item from a pop-up button’s menu, the menu closes, and 
 
 ## Best practices
 
-**Use a pop-up button to present a flat list of mutually exclusive options or states.** A pop-up button helps people make a choice that affects their content or the surrounding view. Use a [pull-down button](Pull-down%20buttons.md) instead if you need to:
+**Use a pop-up button to present a flat list of mutually exclusive options or states.** A pop-up button helps people make a choice that affects their content or the surrounding view. Use a [pull-down button](Pull-down-buttons) instead if you need to:
 
 - Offer a list of actions
 - Let people select multiple items
@@ -55,11 +55,11 @@ After people choose an item from a pop-up button’s menu, the menu closes, and 
 
 #### Related
 
-[Pull-down buttons](Pull-down%20buttons.md)
+[Pull-down buttons](Pull-down-buttons)
 
-[Buttons](Buttons.md)
+[Buttons](Buttons)
 
-[Menus](Menus.md)
+[Menus](Menus)
 
 #### Developer documentation
 

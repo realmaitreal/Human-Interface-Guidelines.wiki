@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Going full screen**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Going full screen**
 
 # Going full screen
 
@@ -10,7 +10,7 @@
 
 ![A sketch of two outward-pointing arrows arranged in a vertical line extending from the upper-left to the bottom-right, suggesting expansion. The image is overlaid with rectangular and circular grid lines and is tinted orange to subtly reflect the orange in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/patterns-going-full-screen-intro@2x.png)
 
-Apple TV and Apple Watch don’t offer full-screen modes because apps and games already fill the screen by default. Apple Vision Pro doesn’t offer a full-screen mode because people can expand a window to fill more of their view or use the Digital Crown to hide passthrough and transition to a more immersive experience (for guidance, see [Immersive experiences](../Foundations/Immersive%20experiences.md)).
+Apple TV and Apple Watch don’t offer full-screen modes because apps and games already fill the screen by default. Apple Vision Pro doesn’t offer a full-screen mode because people can expand a window to fill more of their view or use the Digital Crown to hide passthrough and transition to a more immersive experience (for guidance, see [Immersive experiences](Immersive-experiences)).
 
 ## Best practices
 
@@ -26,7 +26,7 @@ Apple TV and Apple Watch don’t offer full-screen modes because apps and games 
 
 **Let people choose when to exit full-screen mode.** People generally don’t expect full-screen mode to end automatically when they switch to a different experience or finish an absorbing activity, like playing a game or viewing a movie.
 
-**Prioritize content by temporarily hiding toolbars and navigation controls.** You can offer a distraction-free environment by hiding elements when content is the primary focus, such as when viewing full-screen photos or reading a document. If you implement such behavior, let people restore the hidden elements with a familiar gesture or action like tapping, swiping down, or moving the cursor to the top of the screen. Be sure to keep controls visible when they’re essential for navigation or performing tasks. Although a visionOS window can hide its toolbars or navigation controls, people generally expect different types of immersive experiences while wearing Apple Vision Pro; for guidance, see [Immersive experiences](../Foundations/Immersive%20experiences.md).
+**Prioritize content by temporarily hiding toolbars and navigation controls.** You can offer a distraction-free environment by hiding elements when content is the primary focus, such as when viewing full-screen photos or reading a document. If you implement such behavior, let people restore the hidden elements with a familiar gesture or action like tapping, swiping down, or moving the cursor to the top of the screen. Be sure to keep controls visible when they’re essential for navigation or performing tasks. Although a visionOS window can hide its toolbars or navigation controls, people generally expect different types of immersive experiences while wearing Apple Vision Pro; for guidance, see [Immersive experiences](Immersive-experiences).
 
 ## Platform considerations
 
@@ -44,19 +44,19 @@ Apple TV and Apple Watch don’t offer full-screen modes because apps and games 
 
 For additional developer guidance, see [Managing your game window for Metal in macOS](https://developer.apple.com/documentation/metal/managing-your-game-window-for-metal-in-macos).
 
-**Always let people choose when to enter full-screen mode.** Prefer letting people use your window’s Enter Full Screen button, View menu item, or the Control-Command-F keyboard shortcut. Avoid offering a custom menu of window modes. In a game, you might also provide a custom [toggle](../Components/Selection%20and%20input/Toggles.md) that turns full-screen mode on and off.
+**Always let people choose when to enter full-screen mode.** Prefer letting people use your window’s Enter Full Screen button, View menu item, or the Control-Command-F keyboard shortcut. Avoid offering a custom menu of window modes. In a game, you might also provide a custom [toggle](Toggles) that turns full-screen mode on and off.
 
 ## Resources
 
 #### Related
 
-[Layout](../Foundations/Layout.md)
+[Layout](Layout)
 
-[Multitasking](Multitasking.md)
+[Multitasking](Multitasking)
 
-[Windows](../Components/Presentation/Windows.md)
+[Windows](Windows)
 
-[The menu bar](../Components/Menus%20and%20actions/The%20menu%20bar.md)
+[The menu bar](The-menu-bar)
 
 #### Developer documentation
 

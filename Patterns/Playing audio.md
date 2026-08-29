@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Playing audio**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Playing audio**
 
 # Playing audio
 
@@ -72,7 +72,7 @@ Subtle, expressive sounds are everywhere in visionOS, enhancing experiences and 
 
 > **Important**
 >
-> In visionOS, as in every platform, avoid communicating important information using only sound. Always provide additional ways to help people understand your app. For guidance, see [Accessibility](../Foundations/Accessibility.md).
+> In visionOS, as in every platform, avoid communicating important information using only sound. Always provide additional ways to help people understand your app. For guidance, see [Accessibility](Accessibility).
 
 In visionOS, audio playback from the Now Playing app pauses automatically when people close the app’s window, and audio from an app that isn’t the Now Playing app can duck when people look away from it to different app.
 
@@ -100,9 +100,9 @@ In watchOS, the system manages audio playback. An app can play short audio clips
 
 #### Related
 
-[Playing video](Playing%20video.md)
+[Playing video](Playing-video)
 
-[Feedback](Feedback.md)
+[Feedback](Feedback)
 
 #### Developer documentation
 

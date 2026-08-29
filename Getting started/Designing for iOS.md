@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Getting started](../Getting%20started.md) › **Designing for iOS**
+[Human Interface Guidelines](Home) › [Getting started](Getting-started) › **Designing for iOS**
 
 # Designing for iOS
 
@@ -12,17 +12,17 @@ As you begin designing your app or game for iOS, start by understanding the foll
 
 **Ergonomics.** People generally hold their iPhone in one or both hands as they interact with it, switching between landscape and portrait orientations as needed. While people are interacting with the device, their viewing distance tends to be no more than a foot or two.
 
-**Inputs.** Multi-Touch [gestures](../Inputs/Gestures.md), [virtual keyboards](../Components/Selection%20and%20input/Virtual%20keyboards.md), and [voice](../Technologies/Siri.md) control let people perform actions and accomplish meaningful tasks while they’re on the go. In addition, people often want apps to use their [personal data](../Foundations/Privacy.md) and input from the device’s [gyroscope and accelerometer](../Inputs/Gyroscope%20and%20accelerometer.md), and they may also want to participate in [spatial interactions](https://developer.apple.com/design/human-interface-guidelines/spatial-interactions).
+**Inputs.** Multi-Touch [gestures](Gestures), [virtual keyboards](Virtual-keyboards), and [voice](Siri) control let people perform actions and accomplish meaningful tasks while they’re on the go. In addition, people often want apps to use their [personal data](Privacy) and input from the device’s [gyroscope and accelerometer](Gyroscope-and-accelerometer), and they may also want to participate in [spatial interactions](https://developer.apple.com/design/human-interface-guidelines/spatial-interactions).
 
 **App interactions.** Sometimes, people spend just a minute or two checking on event or social media updates, tracking data, or sending messages. At other times, people can spend an hour or more browsing the web, playing games, or enjoying media. People typically have multiple apps open at the same time, and they appreciate switching frequently among them.
 
 **System features.** iOS provides several features that help people interact with the system and their apps in familiar, consistent ways.
 
-- [Widgets](../Components/System%20experiences/Widgets.md)
-- [Home Screen quick actions](../Components/Menus%20and%20actions/Home%20Screen%20quick%20actions.md)
-- [Spotlight](../Patterns/Searching.md)
+- [Widgets](Widgets)
+- [Home Screen quick actions](Home-Screen-quick-actions)
+- [Spotlight](Searching)
 - [Shortcuts](https://developer.apple.com/design/human-interface-guidelines/siri#Shortcuts-and-suggestions)
-- [Activity views](../Components/Menus%20and%20actions/Activity%20views.md)
+- [Activity views](Activity-views)
 
 ## Best practices
 

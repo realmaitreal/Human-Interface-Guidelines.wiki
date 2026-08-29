@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **iMessage apps and stickers**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **iMessage apps and stickers**
 
 # iMessage apps and stickers
 

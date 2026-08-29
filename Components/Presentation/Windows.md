@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Presentation](../Presentation.md) › **Windows**
+[Human Interface Guidelines](Home) › [Components](Components) › [Presentation](Presentation) › **Windows**
 
 # Windows
 
@@ -17,15 +17,15 @@ Conceptually, apps use two types of windows to display content:
 - A *primary* window presents the main navigation and content of an app, and actions associated with them.
 - An *auxiliary* window presents a specific task or area in an app. Dedicated to one experience, an auxiliary window doesn’t allow navigation to other app areas, and it typically includes a button people use to close it after completing the task.
 
-For guidance laying out content within a window on any platform, see [Layout](../../Foundations/Layout.md); for guidance laying out content in Apple Vision Pro space, see [Spatial layout](../../Foundations/Spatial%20layout.md). For developer guidance, see [Windows](https://developer.apple.com/documentation/swiftui/windows).
+For guidance laying out content within a window on any platform, see [Layout](Layout); for guidance laying out content in Apple Vision Pro space, see [Spatial layout](Spatial-layout). For developer guidance, see [Windows](https://developer.apple.com/documentation/swiftui/windows).
 
 ## Best practices
 
-**Make sure that your windows adapt fluidly to different sizes to support multitasking and multiwindow workflows.** For guidance, see [Layout](../../Foundations/Layout.md) and [Multitasking](../../Patterns/Multitasking.md).
+**Make sure that your windows adapt fluidly to different sizes to support multitasking and multiwindow workflows.** For guidance, see [Layout](Layout) and [Multitasking](Multitasking).
 
 **Choose the right moment to open a new window.** Opening content in a separate window is great for helping people multitask or preserve context. For example, Mail opens a new window whenever someone selects the Compose action, so both the new message and the existing email are visible at the same time. However, opening new windows excessively creates clutter and can make navigating your app more confusing. Avoid opening new windows as default behavior unless it makes sense for your app.
 
-**Consider providing the option to view content in a new window.** While it’s best to avoid opening new windows as default behavior unless it benefits your user experience, it’s also great to give people the flexibility of viewing content in multiple ways. Consider letting people view content in a new window using a command in a [Context menus](../Menus%20and%20actions/Context%20menus.md) or in the [File menu](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar#File-menu). For developer guidance, see [OpenWindowAction](https://developer.apple.com/documentation/swiftui/openwindowaction).
+**Consider providing the option to view content in a new window.** While it’s best to avoid opening new windows as default behavior unless it benefits your user experience, it’s also great to give people the flexibility of viewing content in multiple ways. Consider letting people view content in a new window using a command in a [Context menus](Context-menus) or in the [File menu](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar#File-menu). For developer guidance, see [OpenWindowAction](https://developer.apple.com/documentation/swiftui/openwindowaction).
 
 **Avoid creating custom window UI.** System-provided windows look and behave in a way that people understand and recognize. Avoid making custom window frames or controls, and don’t try to replicate the system-provided appearance. Doing so without perfectly matching the system’s look and behavior can make your app feel broken.
 
@@ -60,7 +60,7 @@ To learn about setting up a window to display your game in macOS, see [Managing 
 
 A macOS window consists of a frame and a body area. People can move a window by dragging the frame and can often resize the window by dragging its edges.
 
-The *frame* of a window appears above the body area and can include window controls and a  [Toolbars](../Menus%20and%20actions/Toolbars.md). In rare cases, a window can also display a bottom bar, which is a part of the frame that appears below body content.
+The *frame* of a window appears above the body area and can include window controls and a  [Toolbars](Toolbars). In rare cases, a window can also display a bottom bar, which is a part of the frame that appears below body content.
 
 #### macOS window states
 
@@ -70,7 +70,7 @@ A macOS window can have one of three states:
 - **Key.** Also called the *active window*, the key window accepts people’s input. There can be only one key window onscreen at a time. Although the front app’s main window is usually the key window, another window — such as a panel floating above the main window — might be key instead. People typically click a window to make it key; when people click an app’s Dock icon to bring all of that app’s windows forward, only the most recently accessed window becomes key.
 - **Inactive.** A window that’s not in the foreground is an inactive window.
 
-The system gives main, key, and inactive windows different appearances to help people visually identify them. For example, the key window uses color in the title bar options for closing, minimizing, and zooming; inactive windows and main windows that aren’t key use gray in these options. Also, inactive windows don’t use [Materials](../../Foundations/Materials.md) (an effect that can pull color into a window from the content underneath it), which makes them appear subdued and seem visually farther away than the main and key windows.
+The system gives main, key, and inactive windows different appearances to help people visually identify them. For example, the key window uses color in the title bar options for closing, minimizing, and zooming; inactive windows and main windows that aren’t key use gray in these options. Also, inactive windows don’t use [Materials](Materials) (an effect that can pull color into a window from the content underneath it), which makes them appear subdued and seem visually farther away than the main and key windows.
 
 ![An illustration of a stack of three windows, as follows: An inactive window in the background, an app’s main window in the middle, and a key window appearing above the other two windows.](https://developer.apple.com/tutorials/images/com.apple.HIG/window-states@2x.png)
 
@@ -111,12 +111,12 @@ The system defines the initial position of the first window or volume people ope
 
 #### visionOS windows
 
-The default window style consists of an upright plane that uses an unmodifiable background [Materials](../../Foundations/Materials.md) called *glass* and includes a close button, window bar, and resize controls that let people close, move, and resize the window. A window can also include a Share button, [Tab bars](../Navigation%20and%20search/Tab%20bars.md), [Toolbars](../Menus%20and%20actions/Toolbars.md), and one or more [Ornaments](../Menus%20and%20actions/Ornaments.md). By default, visionOS uses dynamic [Scale](https://developer.apple.com/design/human-interface-guidelines/spatial-layout#Scale) to help a window’s size appear to remain consistent regardless of its proximity to the viewer. For developer guidance, see [DefaultWindowStyle](https://developer.apple.com/documentation/swiftui/defaultwindowstyle).
+The default window style consists of an upright plane that uses an unmodifiable background [Materials](Materials) called *glass* and includes a close button, window bar, and resize controls that let people close, move, and resize the window. A window can also include a Share button, [Tab bars](Tab-bars), [Toolbars](Toolbars), and one or more [Ornaments](Ornaments). By default, visionOS uses dynamic [Scale](https://developer.apple.com/design/human-interface-guidelines/spatial-layout#Scale) to help a window’s size appear to remain consistent regardless of its proximity to the viewer. For developer guidance, see [DefaultWindowStyle](https://developer.apple.com/documentation/swiftui/defaultwindowstyle).
 
 ![A screenshot of a window for an app named 'Hello World' in visionOS. The window includes text and buttons for entering different experiences.](https://developer.apple.com/tutorials/images/com.apple.HIG/visionos-window-2d@2x.png)  
 *A window*
 
-**Prefer using a window to present a familiar interface and to support familiar tasks.** Help people feel at home in your app by displaying an interface they’re already comfortable with, reserving more [Immersive experiences](../../Foundations/Immersive%20experiences.md) for the meaningful content and activities you offer. If you want to showcase bounded 3D content like a game board, consider using a [visionOS volumes](https://developer.apple.com/design/human-interface-guidelines/windows#visionOS-volumes).
+**Prefer using a window to present a familiar interface and to support familiar tasks.** Help people feel at home in your app by displaying an interface they’re already comfortable with, reserving more [Immersive experiences](Immersive-experiences) for the meaningful content and activities you offer. If you want to showcase bounded 3D content like a game board, consider using a [visionOS volumes](https://developer.apple.com/design/human-interface-guidelines/windows#visionOS-volumes).
 
 **Retain the window’s glass background.** The default glass background helps your content feel like part of people’s surroundings while adapting dynamically to lighting and using specular reflections and shadows to communicate the window’s scale and position. Removing the glass material tends to cause UI elements and text to become less legible and to no longer appear related to each other; using an opaque background obscures people’s surroundings and can make a window feel constricting and heavy.
 
@@ -154,11 +154,11 @@ You can use a volume to display 2D or 3D content that people can view from any a
 
 #### Related
 
-[Layout](../../Foundations/Layout.md)
+[Layout](Layout)
 
-[Split views](../Layout%20and%20organization/Split%20views.md)
+[Split views](Split-views)
 
-[Multitasking](../../Patterns/Multitasking.md)
+[Multitasking](Multitasking)
 
 #### Developer documentation
 

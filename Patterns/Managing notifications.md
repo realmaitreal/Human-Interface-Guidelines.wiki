@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Patterns](../Patterns.md) › **Managing notifications**
+[Human Interface Guidelines](Home) › [Patterns](Patterns) › **Managing notifications**
 
 # Managing notifications
 
@@ -59,7 +59,7 @@ Don’t use notifications to send marketing or promotional content unless people
 
 **Get people’s permission if you want to send them promotional or marketing notifications.** Before you send these notifications to people, you must receive their explicit permission to do so. Create an alert, modal view, or other interface that describes the types of information you want to send and gives people a clear way to opt in or out.
 
-**Make sure people can manage their notification settings within your app.** In addition to requesting permission to send informational or marketing notifications, you must also provide an in-app settings screen that lets people change their choice. For guidance, see [Settings](Settings.md).
+**Make sure people can manage their notification settings within your app.** In addition to requesting permission to send informational or marketing notifications, you must also provide an in-app settings screen that lets people change their choice. For guidance, see [Settings](Settings).
 
 ## Platform considerations
 
@@ -73,7 +73,7 @@ By default, the notification settings people use for apps on their iPhone apply 
 
 #### Related
 
-[Privacy](../Foundations/Privacy.md)
+[Privacy](Privacy)
 
 #### Developer documentation
 

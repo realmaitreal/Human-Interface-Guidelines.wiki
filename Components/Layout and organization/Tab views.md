@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Layout and organization](../Layout%20and%20organization.md) › **Tab views**
+[Human Interface Guidelines](Home) › [Components](Components) › [Layout and organization](Layout-and-organization) › **Tab views**
 
 # Tab views
 
@@ -40,11 +40,11 @@ When you hide the tabbed control, the content area can be borderless, bezeled, o
 
 ### iOS, iPadOS
 
-For similar functionality, consider using a [segmented control](../Selection%20and%20input/Segmented%20controls.md) instead.
+For similar functionality, consider using a [segmented control](Segmented-controls) instead.
 
 ### watchOS
 
-watchOS displays tab views using [page controls](../Presentation/Page%20controls.md). For developer guidance, see [TabView](https://developer.apple.com/documentation/swiftui/tabview).
+watchOS displays tab views using [page controls](Page-controls). For developer guidance, see [TabView](https://developer.apple.com/documentation/swiftui/tabview).
 
 ![An illustration showing the page control next to the Digital Crown on Apple Watch. The current dot is enlarged, indicating that people can scroll through the current content, as well as scroll between pages.](https://developer.apple.com/tutorials/images/com.apple.HIG/tab-view-watch-vertical@2x.png)
 
@@ -52,9 +52,9 @@ watchOS displays tab views using [page controls](../Presentation/Page%20controls
 
 #### Related
 
-[Tab bars](../Navigation%20and%20search/Tab%20bars.md)
+[Tab bars](Tab-bars)
 
-[Segmented controls](../Selection%20and%20input/Segmented%20controls.md)
+[Segmented controls](Segmented-controls)
 
 #### Developer documentation
 

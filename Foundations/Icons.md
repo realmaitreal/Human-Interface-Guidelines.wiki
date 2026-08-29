@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Icons**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Icons**
 
 # Icons
 
@@ -10,9 +10,9 @@
 
 ![A sketch of the Command key icon. The image is overlaid with rectangular and circular grid lines and is tinted yellow to subtly reflect the yellow in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-icons-intro@2x.png)
 
-Apps and games use a variety of simple icons to help people understand the items, actions, and modes they can choose. Unlike [App icons](App%20icons.md), which can use rich visual details like shading, texturing, and highlighting to evoke the app’s personality, an *interface icon* typically uses streamlined shapes and touches of color to communicate a straightforward idea.
+Apps and games use a variety of simple icons to help people understand the items, actions, and modes they can choose. Unlike [App icons](App-icons), which can use rich visual details like shading, texturing, and highlighting to evoke the app’s personality, an *interface icon* typically uses streamlined shapes and touches of color to communicate a straightforward idea.
 
-You can design interface icons — also called *glyphs* — or you can choose symbols from the SF Symbols app, using them as-is or customizing them to suit your needs. Both interface icons and symbols use black and clear colors to define their shapes; the system can apply other colors to the black areas in each image. For guidance, see [SF Symbols](SF%20Symbols.md).
+You can design interface icons — also called *glyphs* — or you can choose symbols from the SF Symbols app, using them as-is or customizing them to suit your needs. Both interface icons and symbols use black and clear colors to define their shapes; the system can apply other colors to the black areas in each image. For guidance, see [SF Symbols](SF-Symbols).
 
 ## Best practices
 
@@ -48,9 +48,9 @@ Adjustments for optical centering are typically very small, but they can have a 
 ![An image of two toolbar buttons that share a background. The left button shows the Filter icon in a selected state, using a blue tint color for its background. The right button shows the More icon in an unselected state, using the default appearance for toolbar buttons.](https://developer.apple.com/tutorials/images/com.apple.HIG/icons-selection-correct@2x.png)  
 *In a toolbar, a selected icon receives the app’s accent color.*
 
-**Use inclusive images.** Consider how your icons can be understandable and welcoming to everyone. Prefer depicting gender-neutral human figures and avoid images that might be hard to recognize across different cultures or languages. For guidance, see [Inclusion](Inclusion.md).
+**Use inclusive images.** Consider how your icons can be understandable and welcoming to everyone. Prefer depicting gender-neutral human figures and avoid images that might be hard to recognize across different cultures or languages. For guidance, see [Inclusion](Inclusion).
 
-**Include text in your design only when it’s essential for conveying meaning.** For example, using a character in an interface icon that represents text formatting can be the most direct way to communicate the concept. If you need to display individual characters in your icon, be sure to localize them. If you need to suggest a passage of text, design an abstract representation of it, and include a flipped version of the icon to use when the context is right-to-left. For guidance, see [Right to left](Right%20to%20left.md).
+**Include text in your design only when it’s essential for conveying meaning.** For example, using a character in an interface icon that represents text formatting can be the most direct way to communicate the concept. If you need to display individual characters in your icon, be sure to localize them. If you need to suggest a passage of text, design an abstract representation of it, and include a flipped version of the icon to use when the context is right-to-left. For guidance, see [Right to left](Right-to-left).
 
 <table>
 <tr>
@@ -69,15 +69,15 @@ Adjustments for optical centering are typically very small, but they can have a 
 </tr>
 </table>
 
-**If you create a custom interface icon, use a vector format like PDF or SVG.** The system automatically scales a vector-based interface icon for high-resolution displays, so you don’t need to provide high-resolution versions of it. In contrast, PNG — used for app icons and other images that include effects like shading, textures, and highlighting — doesn’t support scaling, so you have to supply multiple versions for each PNG-based interface icon. Alternatively, you can create a custom SF Symbol and specify a scale that ensures the symbol’s emphasis matches adjacent text. For guidance, see [SF Symbols](SF%20Symbols.md).
+**If you create a custom interface icon, use a vector format like PDF or SVG.** The system automatically scales a vector-based interface icon for high-resolution displays, so you don’t need to provide high-resolution versions of it. In contrast, PNG — used for app icons and other images that include effects like shading, textures, and highlighting — doesn’t support scaling, so you have to supply multiple versions for each PNG-based interface icon. Alternatively, you can create a custom SF Symbol and specify a scale that ensures the symbol’s emphasis matches adjacent text. For guidance, see [SF Symbols](SF-Symbols).
 
-**Provide alternative text labels for custom interface icons.** Alternative text labels — or accessibility descriptions — aren’t visible, but they let VoiceOver audibly describe what’s onscreen, simplifying navigation for people with visual disabilities. For guidance, see [VoiceOver](../Technologies/VoiceOver.md).
+**Provide alternative text labels for custom interface icons.** Alternative text labels — or accessibility descriptions — aren’t visible, but they let VoiceOver audibly describe what’s onscreen, simplifying navigation for people with visual disabilities. For guidance, see [VoiceOver](VoiceOver).
 
 **Avoid using replicas of Apple hardware products.** Hardware designs tend to change frequently and can make your interface icons and other content appear dated. If you must display Apple hardware, use only the images available in [Apple Design Resources](https://developer.apple.com/design/resources/) or the SF Symbols that represent various Apple products.
 
 ## Standard icons
 
-For icons to represent common actions in [Menus](../Components/Menus%20and%20actions/Menus.md), [Toolbars](../Components/Menus%20and%20actions/Toolbars.md), [Buttons](../Components/Menus%20and%20actions/Buttons.md), and other places in interfaces across Apple platforms, you can use these [SF Symbols](SF%20Symbols.md).
+For icons to represent common actions in [Menus](Menus), [Toolbars](Toolbars), [Buttons](Buttons), and other places in interfaces across Apple platforms, you can use these [SF Symbols](SF-Symbols).
 
 ### Editing
 
@@ -314,9 +314,9 @@ To create a custom document icon, you can supply any combination of background f
 
 #### Related
 
-[App icons](App%20icons.md)
+[App icons](App-icons)
 
-[SF Symbols](SF%20Symbols.md)
+[SF Symbols](SF-Symbols)
 
 #### Videos
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **App icons**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **App icons**
 
 # App icons
 
@@ -113,7 +113,7 @@ In iOS, iPadOS, and macOS, people can choose whether their Home Screen app icons
 
 **Design dark and tinted icons that feel at home beside system app icons and widgets.** You can preserve the color palette of your default icon, but be mindful that dark icons are more subdued, and clear and tinted icons are even more so. A great app icon is visible, legible, and recognizable, regardless of its appearance variant.
 
-**Use your light app icon as the basis for your dark icon.** Choose complementary colors that reflect the default design, and avoid excessively bright images. Color backgrounds generally offer the greatest contrast in dark icons. For guidance, see [Dark Mode](Dark%20Mode.md).
+**Use your light app icon as the basis for your dark icon.** Choose complementary colors that reflect the default design, and avoid excessively bright images. Color backgrounds generally offer the greatest contrast in dark icons. For guidance, see [Dark Mode](Dark-Mode).
 
 **Consider offering alternate app icons.** In iOS, iPadOS, tvOS, and compatible apps running in visionOS, it’s possible to let people visit your app’s settings to choose an alternate version of your app icon. For example, a sports app might offer icons for different teams, letting someone choose their favorite. If you offer this capability, make sure each icon you design remains closely related to your content and experience. Avoid creating one someone might mistake for another app.
 
@@ -166,11 +166,11 @@ App icons support the following color spaces:
 
 [Icon Composer](https://developer.apple.com/icon-composer/)
 
-[Icons](Icons.md)
+[Icons](Icons)
 
-[Images](Images.md)
+[Images](Images)
 
-[Dark Mode](Dark%20Mode.md)
+[Dark Mode](Dark-Mode)
 
 #### Developer documentation
 

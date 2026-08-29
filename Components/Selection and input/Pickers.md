@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Selection and input](../Selection%20and%20input.md) › **Pickers**
+[Human Interface Guidelines](Home) › [Components](Components) › [Selection and input](Selection-and-input) › **Pickers**
 
 # Pickers
 
@@ -16,7 +16,7 @@ Pickers help people enter information by letting them choose single or multipart
 
 ## Best practices
 
-**Consider using a picker to offer medium-to-long lists of items.** If you need to display a fairly short list of choices, consider using a [Pull-down buttons](../Menus%20and%20actions/Pull-down%20buttons.md) instead of a picker. Although a picker makes it easy to scroll quickly through many items, it may add too much visual weight to a short list of items. On the other hand, if you need to present a very large set of items, consider using a [Lists and tables](../Layout%20and%20organization/Lists%20and%20tables.md). Lists and tables can adjust in height, and tables can include an index, which makes it much faster to target a section of the list.
+**Consider using a picker to offer medium-to-long lists of items.** If you need to display a fairly short list of choices, consider using a [Pull-down buttons](Pull-down-buttons) instead of a picker. Although a picker makes it easy to scroll quickly through many items, it may add too much visual weight to a short list of items. On the other hand, if you need to present a very large set of items, consider using a [Lists and tables](Lists-and-tables). Lists and tables can adjust in height, and tables can include an index, which makes it much faster to target a section of the list.
 
 **Use predictable and logically ordered values.** Before people interact with a picker, many of its values can be hidden. It’s best when people can predict what the hidden values are, such as with an alphabetized list of countries, so they can move through the items quickly.
 
@@ -109,9 +109,9 @@ For longer lists, the navigation link displays the picker as a button. When some
 
 #### Related
 
-[Pull-down buttons](../Menus%20and%20actions/Pull-down%20buttons.md)
+[Pull-down buttons](Pull-down-buttons)
 
-[Lists and tables](../Layout%20and%20organization/Lists%20and%20tables.md)
+[Lists and tables](Lists-and-tables)
 
 #### Developer documentation
 

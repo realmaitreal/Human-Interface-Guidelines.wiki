@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Inputs](../Inputs.md) › **Nearby interactions**
+[Human Interface Guidelines](Home) › [Inputs](Inputs) › **Nearby interactions**
 
 # Nearby interactions
 
@@ -52,7 +52,7 @@ On Apple Watch, Nearby Interaction APIs provide a peer device’s distance. Also
 
 #### Related
 
-[Feedback](../Patterns/Feedback.md)
+[Feedback](Feedback)
 
 #### Developer documentation
 

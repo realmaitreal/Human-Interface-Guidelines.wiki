@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Selection and input](../Selection%20and%20input.md) › **Color wells**
+[Human Interface Guidelines](Home) › [Components](Components) › [Selection and input](Selection-and-input) › **Color wells**
 
 # Color wells
 
@@ -26,7 +26,7 @@ Color wells also support drag and drop, so people can drag colors from one color
 
 #### Related
 
-[Color](../../Foundations/Color.md)
+[Color](Color)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Menus and actions](../Menus%20and%20actions.md) › **Context menus**
+[Human Interface Guidelines](Home) › [Components](Components) › [Menus and actions](Menus-and-actions) › **Context menus**
 
 # Context menus
 
@@ -34,7 +34,7 @@ Although a context menu provides convenient access to frequently used items, it�
 
 **Show keyboard shortcuts in your app’s main menus, not in context menus.** Context menus already provide a shortcut to task-specific commands, so it’s redundant to display keyboard shortcuts too.
 
-**Follow best practices for using separators.** As with other types of menus, you can use separators to group items in a context menu and help people scan the menu more quickly. In general, you don’t want more than about three groups in a context menu. For guidance, see [Menus](Menus.md).
+**Follow best practices for using separators.** As with other types of menus, you can use separators to group items in a context menu and help people scan the menu more quickly. In general, you don’t want more than about three groups in a context menu. For guidance, see [Menus](Menus).
 
 **In iOS, iPadOS, and visionOS, warn people about context menu items that can destroy data.** If you need to include potentially destructive items in your context menu — such as Delete or Remove — list them at the end of the menu and identify them as destructive (for developer guidance, see [destructive](https://developer.apple.com/documentation/uikit/uimenuelement/attributes/destructive)). The system can display a destructive menu item using a red text color.
 
@@ -44,7 +44,7 @@ A context menu seldom displays a title. In contrast, each item in a context menu
 
 **Include a title in a context menu only if doing so clarifies the menu’s effect.** For example, when people select multiple Mail messages and tap the Mark toolbar button in iOS and iPadOS, the resulting context menu displays a title that states the number of selected messages, reminding people that the command they choose affects all the messages they selected.
 
-**Represent menu item actions with familiar icons.** Icons help people recognize common actions throughout your app. Use the same icons as the system to represent actions such as Copy, Share, and Delete, wherever they appear. For a list of icons that represent common actions, see [Standard icons](https://developer.apple.com/design/human-interface-guidelines/icons#Standard-icons). For additional guidance, see [Menus](Menus.md).
+**Represent menu item actions with familiar icons.** Icons help people recognize common actions throughout your app. Use the same icons as the system to represent actions such as Copy, Share, and Delete, wherever they appear. For a list of icons that represent common actions, see [Standard icons](https://developer.apple.com/design/human-interface-guidelines/icons#Standard-icons). For additional guidance, see [Menus](Menus).
 
 ## Platform considerations
 
@@ -52,7 +52,7 @@ A context menu seldom displays a title. In contrast, each item in a context menu
 
 ### iOS, iPadOS
 
-**Provide either a context menu or an edit menu for an item, but not both.** If you provide both features for the same item, it can be confusing to people — and difficult for the system to detect their intent. See [Edit menus](Edit%20menus.md).
+**Provide either a context menu or an edit menu for an item, but not both.** If you provide both features for the same item, it can be confusing to people — and difficult for the system to detect their intent. See [Edit menus](Edit-menus).
 
 **In iPadOS, consider using a context menu to let people create a new object in your app.** iPadOS lets you reveal a context menu when people perform a long press on the touchscreen or use a secondary click with an attached trackpad or keyboard. For example, Files lets people create a new folder by revealing a context menu in an area between existing files and folders.
 
@@ -76,13 +76,13 @@ On a Mac, a context menu is sometimes called a *contextual* menu.
 
 #### Related
 
-[Menus](Menus.md)
+[Menus](Menus)
 
-[Edit menus](Edit%20menus.md)
+[Edit menus](Edit-menus)
 
-[Pop-up buttons](Pop-up%20buttons.md)
+[Pop-up buttons](Pop-up-buttons)
 
-[Pull-down buttons](Pull-down%20buttons.md)
+[Pull-down buttons](Pull-down-buttons)
 
 #### Developer documentation
 

@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Inclusion**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Inclusion**
 
 # Inclusion
 
@@ -51,8 +51,8 @@ Using plain, inclusive language welcomes everyone and helps them understand your
 
 An approachable app or game doesn’t require people to have particular skills or knowledge before they can use it, and it gives people a clear path toward deepening their understanding over time. Here are two ways to help make an experience approachable.
 
-- Present a clear, straightforward interface. To help you design a simple interface that fits in with other experiences on each platform, see [Designing for iOS](../Getting%20started/Designing%20for%20iOS.md), [Designing for iPadOS](../Getting%20started/Designing%20for%20iPadOS.md), [Designing for macOS](../Getting%20started/Designing%20for%20macOS.md),  [Designing for tvOS](../Getting%20started/Designing%20for%20tvOS.md), [Designing for visionOS](../Getting%20started/Designing%20for%20visionOS.md), [Designing for watchOS](../Getting%20started/Designing%20for%20watchOS.md), and [Designing for games](../Getting%20started/Designing%20for%20games.md).
-- Build in ways to learn how to use your app or game. Consider designing an onboarding flow that helps people who are new to your experience take a step-by-step approach while letting others skip straight to the content they want. For guidance, see [Onboarding](../Patterns/Onboarding.md).
+- Present a clear, straightforward interface. To help you design a simple interface that fits in with other experiences on each platform, see [Designing for iOS](Designing-for-iOS), [Designing for iPadOS](Designing-for-iPadOS), [Designing for macOS](Designing-for-macOS),  [Designing for tvOS](Designing-for-tvOS), [Designing for visionOS](Designing-for-visionOS), [Designing for watchOS](Designing-for-watchOS), and [Designing for games](Designing-for-games).
+- Build in ways to learn how to use your app or game. Consider designing an onboarding flow that helps people who are new to your experience take a step-by-step approach while letting others skip straight to the content they want. For guidance, see [Onboarding](Onboarding).
 
 ## Gender identity
 
@@ -136,13 +136,13 @@ As you design content that welcomes people of all abilities, consider the follow
 
 **Prioritize simplicity and perceivability.** Prefer familiar, consistent interactions that make tasks simple to perform, and ensure that everyone can perceive your content, whether they use sight, hearing, or touch.
 
-To learn more about making your app or game accessible, see [Accessibility](Accessibility.md).
+To learn more about making your app or game accessible, see [Accessibility](Accessibility).
 
 ## Languages
 
 People expect to customize their device by choosing a language for text and a region for formatting values like date, time, and money. To welcome a global audience, first prepare your software to handle languages and regions other than your own — a process called *internationalization* — and provide translated text and resources for specific locales. For an overview of internationalization, see [Expanding your app to new markets](https://developer.apple.com/localization/); for developer guidance on localization, see [Localization](https://developer.apple.com/documentation/xcode/localization).
 
-Creating an inclusive experience can also help you prepare for localization. For example, using plain language, avoiding unnecessary gender references, representing a variety of people, and avoiding stereotypes and culture-specific content, can put you in a good position to create versions of your software localized into more languages. Using [SF Symbols](SF%20Symbols.md) for the glyphs in your app or game can also help streamline localization. In addition to providing many language-specific glyphs, SF Symbols includes glyphs you can use in both left-to-right and right-to-left contexts; for guidance, see [Right to left](Right%20to%20left.md).
+Creating an inclusive experience can also help you prepare for localization. For example, using plain language, avoiding unnecessary gender references, representing a variety of people, and avoiding stereotypes and culture-specific content, can put you in a good position to create versions of your software localized into more languages. Using [SF Symbols](SF-Symbols) for the glyphs in your app or game can also help streamline localization. In addition to providing many language-specific glyphs, SF Symbols includes glyphs you can use in both left-to-right and right-to-left contexts; for guidance, see [Right to left](Right-to-left).
 
 As you localize your app or game and related content, also be aware of the ways you use color. Colors often have strong culture-specific meanings, so it’s essential to discover how people respond to specific colors in each locale you support. In some places, for example, white is associated with death or grief, whereas in other places, it’s associated with purity or peace. If you use color as a way to communicate, make sure your color choices communicate the same thing in each version of your software.
 
@@ -156,7 +156,7 @@ As you localize your app or game and related content, also be aware of the ways 
 
 [Writing inclusively](https://help.apple.com/applestyleguide/#/apdcb2a65d68)
 
-[Accessibility](Accessibility.md)
+[Accessibility](Accessibility)
 
 #### Developer documentation
 

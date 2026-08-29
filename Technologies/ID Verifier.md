@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **ID Verifier**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **ID Verifier**
 
 # ID Verifier
 

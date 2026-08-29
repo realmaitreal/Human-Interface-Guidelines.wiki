@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Technologies](../Technologies.md) › **iCloud**
+[Human Interface Guidelines](Home) › [Technologies](Technologies) › **iCloud**
 
 # iCloud
 

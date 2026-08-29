@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../../Home.md) › [Components](../../Components.md) › [Selection and input](../Selection%20and%20input.md) › **Segmented controls**
+[Human Interface Guidelines](Home) › [Components](Components) › [Selection and input](Selection-and-input) › **Segmented controls**
 
 # Segmented controls
 
@@ -10,7 +10,7 @@
 
 ![A stylized representation of a selected segment in a segmented control. The image is tinted red to subtly reflect the red in the original six-color Apple logo.](https://developer.apple.com/tutorials/images/com.apple.HIG/components-segmented-control-intro@2x.png)
 
-Within a segmented control, all segments are usually equal in width. Like [Buttons](../Menus%20and%20actions/Buttons.md), segments can contain text or images. Segments can also have text labels beneath them (or beneath the control as a whole).
+Within a segmented control, all segments are usually equal in width. Like [Buttons](Buttons), segments can contain text or images. Segments can also have text labels beneath them (or beneath the control as a whole).
 
 A segmented control offers a single choice from among a set of options, or in macOS, either a single choice or multiple choices. For example, in macOS Keynote people can select only one segment in the alignment options control to align selected text. In contrast, people can choose multiple segments in the font attributes control to combine styles like bold, italics, and underline. The toolbar of a Keynote window also uses a segmented control to let people show and hide various editing panes within the main window area.
 
@@ -62,7 +62,7 @@ In addition to representing the state of a single or multiple-choice selection, 
 
 ### iOS, iPadOS
 
-**Consider a segmented control to switch between closely related subviews.** A segmented control can be useful as a way to quickly switch between related subviews. For example, the segmented control in Calendar’s New Event sheet switches between the subviews for creating a new event and a new reminder. For switching between completely separate sections of an app, use a [Tab bars](../Navigation%20and%20search/Tab%20bars.md) instead.
+**Consider a segmented control to switch between closely related subviews.** A segmented control can be useful as a way to quickly switch between related subviews. For example, the segmented control in Calendar’s New Event sheet switches between the subviews for creating a new event and a new reminder. For switching between completely separate sections of an app, use a [Tab bars](Tab-bars) instead.
 
 ![A screenshot of the top half of the iOS Calendar app, showing the New Event sheet. A segmented control provides the ability to switch between adding a new event and a new reminder.](https://developer.apple.com/tutorials/images/com.apple.HIG/segmented-controls-calendar-new-event@2x.png)
 
@@ -70,7 +70,7 @@ In addition to representing the state of a single or multiple-choice selection, 
 
 **Consider using introductory text to clarify the purpose of a segmented control.** When the control uses symbols or interface icons, you could also add a label below each segment to clarify its meaning. If your app includes tooltips, provide one for each segment in a segmented control.
 
-**Use a tab view in the main window area — instead of a segmented control — for view switching.** A [Tab views](../Layout%20and%20organization/Tab%20views.md) supports efficient view switching and is similar in appearance to a [Boxes](../Layout%20and%20organization/Boxes.md) combined with a segmented control. Consider using a segmented control to help people switch views in a toolbar or inspector pane.
+**Use a tab view in the main window area — instead of a segmented control — for view switching.** A [Tab views](Tab-views) supports efficient view switching and is similar in appearance to a [Boxes](Boxes) combined with a segmented control. Consider using a segmented control to help people switch views in a toolbar or inspector pane.
 
 ![A screenshot of the macOS Calendar app. The main window area shows a tab view that contains four tabs: Day, Week, Month, and Year. The sidebar shows a segmented control that contains two segments: New and Replied.](https://developer.apple.com/tutorials/images/com.apple.HIG/macos-calendar-tab-view-segmented-control-comparison@2x.png)
 
@@ -90,7 +90,7 @@ When people look at a segmented control that uses icons, the system displays a t
 
 #### Related
 
-[Split views](../Layout%20and%20organization/Split%20views.md)
+[Split views](Split-views)
 
 #### Developer documentation
 

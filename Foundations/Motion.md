@@ -1,4 +1,4 @@
-[Human Interface Guidelines](../Home.md) › [Foundations](../Foundations.md) › **Motion**
+[Human Interface Guidelines](Home) › [Foundations](Foundations) › **Motion**
 
 # Motion
 
@@ -18,7 +18,7 @@ If you design custom motion, follow the guidelines below.
 
 **Add motion purposefully, supporting the experience without overshadowing it.** Don’t add motion for the sake of adding motion. Gratuitous or excessive animation can distract people and may make them feel disconnected or physically uncomfortable.
 
-**Make motion optional.** Not everyone can or wants to experience the motion in your app or game, so it’s essential to avoid using it as the only way to communicate important information. To help everyone enjoy your app or game, supplement visual feedback by also using alternatives like [haptics](../Patterns/Playing%20haptics.md) and [audio](../Patterns/Playing%20audio.md) to communicate.
+**Make motion optional.** Not everyone can or wants to experience the motion in your app or game, so it’s essential to avoid using it as the only way to communicate important information. To help everyone enjoy your app or game, supplement visual feedback by also using alternatives like [haptics](Playing-haptics) and [audio](Playing-audio) to communicate.
 
 ## Providing feedback
 
@@ -74,13 +74,13 @@ SwiftUI provides a powerful and streamlined way to add motion to your app. If yo
 
 #### Related
 
-[Feedback](../Patterns/Feedback.md)
+[Feedback](Feedback)
 
 [Accessibility](https://www.apple.com/accessibility/)
 
-[Spatial layout](Spatial%20layout.md)
+[Spatial layout](Spatial-layout)
 
-[Immersive experiences](Immersive%20experiences.md)
+[Immersive experiences](Immersive-experiences)
 
 #### Developer documentation
 
