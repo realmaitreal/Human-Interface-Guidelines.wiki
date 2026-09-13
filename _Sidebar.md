@@ -23,6 +23,7 @@
     - [Game Center](Game-Center)
     - [iCloud](iCloud)
     - [In-app purchase](In-app-purchase)
+  - [Designing for iPhone Duo](Designing-for-iPhone-Duo)
 - [Foundations](Foundations)
   - [Accessibility](Accessibility)
   - [App icons](App-icons)
