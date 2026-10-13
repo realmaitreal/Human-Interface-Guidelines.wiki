@@ -95,6 +95,29 @@ Review recent additions and updates to design guidance. For more, see [What’s 
 <tr>
 <td valign="top">
 
+<a href="Designing-for-iPhone-Duo"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/platforms-designing-for-iphone-thumbnail@2x.png" alt="A stylized representation of an iPhone Duo frame. The image is tinted green to subtly reflect the green in the original six-color Apple logo." width="100%"></a>  
+**[Designing for iPhone Duo](Designing-for-iPhone-Duo)**  
+An app designed for iPhone Duo adapts seamlessly to both displays, providing a continuous experience as the device opens and closes.
+
+</td>
+<td valign="top">
+
+<a href="Apple-In-App-Purchase"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/technologies-in-app-purchase-thumbnail@2x.png" alt="A sketch of an add button, suggesting the purchase of additional digital assets within an app. The image is tinted blue to subtly reflect the blue in the original six-color Apple logo." width="100%"></a>  
+**[Apple In-App Purchase](Apple-In-App-Purchase)**  
+People can use Apple In-App Purchase to pay for digital goods and services, like premium content and subscriptions, securely within your app.
+
+</td>
+<td valign="top">
+
+<a href="Layout"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-layout-thumbnail@2x.png" alt="A sketch of a small rectangle in the upper-left quadrant of a larger rectangle, suggesting the position of a user interface element within a window. The image is overlaid with rectangular and circular grid lines and is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
+**[Layout](Layout)**  
+A consistent layout that adapts across display sizes, orientations, and multitasking configurations helps people understand and enjoy your app or game on all their devices.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 <a href="Branding"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-branding-thumbnail@2x.png" alt="A sketch of a megaphone, suggesting communication. The image is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
 **[Branding](Branding)**  
 Apps and games express their unique brand identity in ways that make them instantly recognizable while feeling at home on the platform and giving people a consistent experience.
@@ -109,32 +132,9 @@ SharePlay lets people experience activities together from anywhere, whether they
 </td>
 <td valign="top">
 
-<a href="Layout"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/foundations-layout-thumbnail@2x.png" alt="A sketch of a small rectangle in the upper-left quadrant of a larger rectangle, suggesting the position of a user interface element within a window. The image is overlaid with rectangular and circular grid lines and is tinted yellow to subtly reflect the yellow in the original six-color Apple logo." width="100%"></a>  
-**[Layout](Layout)**  
-A consistent layout that adapts across display sizes, orientations, and multitasking configurations helps people understand and enjoy your app or game on all their devices.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-<a href="Menus"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-menus-thumbnail@2x.png" alt="A stylized representation of a menu containing a selected item and displaying a submenu. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
-**[Menus](Menus)**  
-A menu reveals its options when people interact with it, making it a space-efficient way to present commands in your app or game.
-
-</td>
-<td valign="top">
-
 <a href="Siri"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/technologies-siri-thumbnail@2x.png" alt="A sketch of the Siri icon. The image is tinted blue to subtly reflect the blue in the original six-color Apple logo." width="100%"></a>  
 **[Siri](Siri)**  
 People use Siri to help them with the things they need to find, know, or do every day.
-
-</td>
-<td valign="top">
-
-<a href="Snippets"><img src="https://developer.apple.com/tutorials/images/com.apple.HIG/components-snippets-thumbnail@2x.png" alt="A sketch of a snippet. The image is tinted red to subtly reflect the red in the original six-color Apple logo." width="100%"></a>  
-**[Snippets](Snippets)**  
-When someone performs a task with Siri or an App Shortcut, a snippet shows the result or asks for confirmation.
 
 </td>
 </tr>
@@ -164,7 +164,7 @@ When someone performs a task with Siri or an App Shortcut, a snippet shows the r
     - [Inclusion](Inclusion)
     - [Game Center](Game-Center)
     - [iCloud](iCloud)
-    - [In-app purchase](In-app-purchase)
+    - [Apple In-App Purchase](Apple-In-App-Purchase)
   - [Designing for iPhone Duo](Designing-for-iPhone-Duo)
 - [Foundations](Foundations)
   - [Accessibility](Accessibility)
@@ -302,6 +302,7 @@ When someone performs a task with Siri or an App Shortcut, a snippet shows the r
   - [AirPlay](AirPlay)
   - [Always On](Always-On)
   - [App Clips](App-Clips)
+  - [Apple In-App Purchase](Apple-In-App-Purchase)
   - [Apple Pay](Apple-Pay)
   - [Augmented reality](Augmented-reality)
   - [CareKit](CareKit)
@@ -313,7 +314,6 @@ When someone performs a task with Siri or an App Shortcut, a snippet shows the r
   - [iCloud](iCloud)
   - [ID Verifier](ID-Verifier)
   - [iMessage apps and stickers](iMessage-apps-and-stickers)
-  - [In-app purchase](In-app-purchase)
   - [Live Photos](Live-Photos)
   - [Mac Catalyst](Mac-Catalyst)
   - [Machine learning](Machine-learning)
